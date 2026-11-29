@@ -201,6 +201,14 @@
       "chapter": "ascender"
     },
     {
+      "id": "end-wall-glider-apron",
+      "name": "End Wall: Glider Apron",
+      "group": "Upper Habitat",
+      "purpose": "Three electric gliders park on the open apron beside the terrace runway. Walk up to a glider and press G to board. Taxi onto the runway and depart away from the parked aircraft.",
+      "location": "inside",
+      "chapter": "ascender"
+    },
+    {
       "id": "end-wall-helipad",
       "name": "End Wall: Terrace Helipad",
       "group": "Upper Habitat",

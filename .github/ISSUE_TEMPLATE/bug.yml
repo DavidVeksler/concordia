@@ -29,6 +29,6 @@ body:
     id: report
     attributes:
       label: Debug report
-      description: In the simulation, press the backtick key to open the inspector and the tilde key to copy a report. Paste it here.
+      description: In the simulation, press the backtick key to open the inspector and the tilde key to copy a report. Paste it here. (The inspector's Submit bug button files the report and a screenshot for you, without this form.)
     validations:
       required: false
