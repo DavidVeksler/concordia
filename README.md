@@ -1,0 +1,1 @@
+Screenshots attached to in-game bug reports, committed by the bug intake Worker. Not part of the site source.
