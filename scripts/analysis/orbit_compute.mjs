@@ -1,6 +1,6 @@
 // Prints every number /research/data-centers-in-space/ quotes, from the same model the calculator runs
 // (site/js/widgets/orbit-compute-core.mjs). Output: docs/specs/space-data-centers-output.txt.
-// --write-diagrams also regenerates the three page diagrams in site/diagrams/ (oc-*.svg). --check fails if they are stale.
+// --write-diagrams also regenerates the page diagrams in site/diagrams/ (oc-*.svg). --check fails if they are stale.
 // Run: node scripts/analysis/orbit_compute.mjs [--write-diagrams | --check]
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -243,7 +243,35 @@ function costDiagram() {
   return s.replace('0 0 800 __H__', `0 0 800 ${height}`) + '</svg>\n';
 }
 
-const diagrams = { 'oc-radiator-trade.svg': radiatorDiagram(), 'oc-ceiling.svg': ceilingDiagram(), 'oc-cost-stack.svg': costDiagram() };
+function launchCostDiagram() {
+  const cheapLaunch = 200;
+  const scenarios = [
+    [t.launch, rows.today.ratio],
+    [cheapLaunch, oc.evaluate({ ...t, launch: cheapLaunch }).ratio],
+  ];
+  const x0 = 116;
+  const x = (ratio) => x0 + ratio * 72;
+  const desc = scenarios.map(([launch, ratio]) => `At $${n0(launch)} per kilogram, orbital compute costs ${n1(ratio)} times ground compute.`).join(' ');
+  let s = head('ocl', 420, 182, 'Launch price and the cost of orbital compute', `Concordia’s 2026 baseline model, varying only launch price. ${desc}`);
+  s += `  <text x="16" y="23" fill="currentColor" font-size="16" font-weight="600">Orbital compute cost relative to Earth</text>\n`;
+  s += `  <text x="16" y="43" fill="currentColor" font-size="13">Concordia’s 2026 baseline model · per kW-year</text>\n`;
+  for (const [i, [launch, ratio]] of scenarios.entries()) {
+    const y = 66 + i * 37;
+    s += `  <text x="16" y="${y + 16}" fill="currentColor" font-size="14">$${n0(launch)}/kg</text>\n`;
+    s += `  <rect x="${x0}" y="${y}" width="${(x(ratio) - x0).toFixed(1)}" height="22" style="fill:var(--accent, #1f6f86)"/>\n`;
+    s += `  <text x="${(x(ratio) + 8).toFixed(1)}" y="${y + 16}" fill="currentColor" font-size="15" font-weight="600">${n1(ratio)}×</text>\n`;
+  }
+  s += `  <path d="M${x(1)} 59V137" stroke="currentColor" stroke-dasharray="3 3" fill="none"/>\n`;
+  s += `  <text x="${x(1)}" y="157" text-anchor="middle" fill="currentColor" font-size="13">Earth cost (1×)</text>\n`;
+  return s + '</svg>\n';
+}
+
+const diagrams = {
+  'oc-radiator-trade.svg': radiatorDiagram(),
+  'oc-ceiling.svg': ceilingDiagram(),
+  'oc-cost-stack.svg': costDiagram(),
+  'oc-launch-cost.svg': launchCostDiagram(),
+};
 let stale = 0;
 if (args.has('--check')) {
   const lf = (f) => readFileSync(f, 'utf8').replace(/\r\n/g, '\n'); // a CRLF checkout is not stale

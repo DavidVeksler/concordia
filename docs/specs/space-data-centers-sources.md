@@ -1,6 +1,6 @@
 # Space data centers: source ledger
 
-Fact check for the public page "Why build data centers in space". Every figure the page prints must trace to a row here. Access date for every row: 2026-11-14 (SD45 to SD48: 2026-11-15; SD49 to SD51 and CA8: 2026-11-20; SD52 to SD56: 2026-11-21).
+Fact check for the public page on data centers in space. Every figure the page prints must trace to a row here. Access date for every row: 2026-11-14 (SD45 to SD48: 2026-11-15; SD49 to SD51 and CA8: 2026-11-20; SD52 to SD56: 2026-11-21; SD57 and SD58: 2026-11-28).
 
 Status key:
 
@@ -67,6 +67,8 @@ Derived numbers (arithmetic on sourced inputs) are marked "derived" in the note 
 | SD49 | SpaceX AI1: 120 kW average, 150 kW peak, 110 m2 of radiators | VERIFIED-SECONDARY |
 | SD50 | Gallup: 71 % oppose a local AI data center; more than 100 moratoria proposed | VERIFIED-PRIMARY (poll), VERIFIED-SECONDARY (count) |
 | SD51 | Blue Origin Project Sunrise, up to 51,600 satellites | VERIFIED-PRIMARY |
+| SD57 | SpaceX Starmind conditional FCC authorization for up to one million satellites | VERIFIED-PRIMARY |
+| SD58 | AAS and ESO responses on astronomy, collision risk, and atmospheric effects | VERIFIED-PRIMARY |
 | SD52 | GB200 NVL72 rack: 72 Blackwell GPUs, about 120 kW | VERIFIED-PRIMARY |
 | SD53 | NVLink 5: 1.8 TB/s of GPU-to-GPU interconnect per GPU | VERIFIED-PRIMARY |
 | SD54 | A radiator of independent segments loses only the punctured segment (NASA Glenn) | VERIFIED-PRIMARY |
@@ -284,6 +286,19 @@ Derived numbers (arithmetic on sourced inputs) are marked "derived" in the note 
 - **Value found:** "SAT-LOA-20260310-00118 S00830 Blue Origin, LLC / Date filed: 2026-03-19"; "Blue Origin requests authority to deploy and operate a constellation of up to 51,600 satellites ("Project Sunrise") to operate as a data center in space ... in circular, sun-synchronous orbit at altitudes between 500 km and 1,800 km, with each orbital plane containing approximately 300 to 1,000 satellites."
 - **Source:** FCC, Report No. SAT-01992, Applications Accepted for Filing, 2026-04-17. https://docs.fcc.gov/public/attachments/DOC-420864A1.pdf
 - **Status:** VERIFIED-PRIMARY. Access date 2026-11-20.
+
+### SD57. SpaceX Starmind authorization
+
+- **Print:** On 25 November 2026 the FCC conditionally granted authority for up to one million Starmind satellites, with a grant range of 500 to 1,002 km and radio links for backup and emergency telemetry, tracking, and command. The separate request for alternative disposal orbits was deferred.
+- **Milestones:** Condition 10 requires one operational satellite, 10%, 50%, and the full constellation by 25 November of 2033, 2035, 2038, and 2040 respectively. The intermediate counts are 100,000 and 500,000.
+- **Source:** FCC Space Bureau, [DA 26-1273](https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf), grant table, conditions 1, 3–6 and 10, sections III.C–D. The FCC-hosted PDF returned HTTP 403 during verification. The cited copy has the complete order.
+- **Status:** VERIFIED-PRIMARY. Access date 2026-11-28.
+
+### SD58. AAS and ESO on the Starmind decision
+
+- **Print:** The observatories and professional societies warn about optical trails, potential radio and infrared interference, an increase in collision risk, and the cumulative atmospheric effects of launches and reentries. These are attributed concerns.
+- **Sources:** [American Astronomical Society, 25 November 2026](https://aas.org/press/spacex-data-center-fcc-approval) and [European Southern Observatory, 26 November 2026](https://www.eso.org/public/news/eso2614/).
+- **Status:** VERIFIED-PRIMARY. Access date 2026-11-28.
 
 ## Mass and cost
 
@@ -582,11 +597,11 @@ Rows for the section "Inside a compute platform" on `/station/economy/`. Access 
 
 ## Status counts
 
-Figures SD1 to SD56 (SD50 counted once, as VERIFIED-PRIMARY):
+Figures SD1 to SD58 (SD50 counted once, as VERIFIED-PRIMARY):
 
 | Status | Count | IDs |
 | --- | --- | --- |
-| VERIFIED-PRIMARY | 28 | SD1, SD2, SD3, SD5, SD6, SD7, SD8, SD12, SD15, SD16, SD18, SD19, SD20, SD21, SD23, SD27, SD29, SD31, SD34, SD38, SD39, SD42, SD50, SD51, SD52, SD53, SD54, SD56 |
+| VERIFIED-PRIMARY | 30 | SD1, SD2, SD3, SD5, SD6, SD7, SD8, SD12, SD15, SD16, SD18, SD19, SD20, SD21, SD23, SD27, SD29, SD31, SD34, SD38, SD39, SD42, SD50, SD51, SD52, SD53, SD54, SD56, SD57, SD58 |
 | VERIFIED-SECONDARY | 17 | SD9, SD13, SD14, SD17, SD24, SD28, SD32, SD33, SD35, SD40, SD41, SD45, SD46, SD47, SD48, SD49, SD55 |
 | CORRECTED | 9 | SD4, SD10, SD11, SD22, SD25, SD26, SD30, SD36, SD37 |
 | UNVERIFIED | 2 | SD43, SD44 |

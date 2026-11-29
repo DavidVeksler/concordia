@@ -65,7 +65,7 @@ Written `{% name args %}`. Arguments are quoted strings (positional) or `key="va
 | `{% deeper "Title" %} ...Markdown... {% enddeeper %}` | Collapsible "Go deeper: Title" block (equations, tables, exact values). |
 | `{% facts %}` lines `value \| label` `{% endfacts %}` | Stat strip. One stat per line. |
 | `{% eq %} g = w² × r {% endeq %}` | Display equation, monospace, plain Unicode math (no TeX). |
-| `{% diagram "name" %}` or `{% diagram "name" "Caption" %}` | Inlines `site/diagrams/name.svg` (use `currentColor` and CSS vars; include `<title>` and `<desc>`). |
+| `{% diagram "name" %}` or `{% diagram "name" "Caption" %}` | Inlines `site/diagrams/name.svg` (use `currentColor` and CSS vars; include `<title>` and `<desc>`). Add `compact=true` for diagrams with labels legible at phone widths. |
 | `{% widget "name" %}` or `{% widget "name" "fallback text" %}` | Mount point for `site/js/widgets/name.js` with a no-JS fallback paragraph. |
 | `{% video "youtube-id" "Title" %}` or `{% video "youtube-id" "Title" "Caption" %}` | Wide 16:9 YouTube embed in privacy mode (`youtube-nocookie.com`, lazy-loaded) with a "Watch on YouTube" link; llms-full.txt gets the watch URL. |
 | `{% term "word" %}` or `{% term "word" "link text" %}` | Inline link to `/glossary/#word`. |

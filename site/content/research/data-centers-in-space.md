@@ -1,12 +1,12 @@
 ---
-title: "Data centers in space: when do they pay off?"
-h1: "Why build data centers in space?"
+title: "Data Centers in Space: SpaceX Starmind Explained"
+h1: "Can data centers in space compete with Earth?"
 crumb: Data centers in space
-description: "Data centers in space beat the ground only when launch cost, chip prices and the ground's power limits cross clear thresholds. A sourced cost model and calculator show where."
-lead: "For training, rendering and simulation, the results of a computation are small next to the energy used to make them. That makes computing a candidate export from space: it needs electricity, a way to reject heat and a data link. This page sets out the physics and the costs, names the conditions under which orbit beats the ground in one cost model, and gives a calculator to test them."
+description: "The FCC authorized up to one million SpaceX Starmind satellites. See what astronomers warn about and test when orbital data centers could compete with Earth."
+lead: "The FCC authorized SpaceX to deploy up to one million Starmind satellites for AI computing. Astronomers warn that the constellation could disrupt observations. Concordia’s cost model tests what it would take for orbital compute to compete with data centers on Earth."
 nav: science
 order: 52
-updated: 2026-11-22
+updated: 2026-11-28
 hero: dc-pods
 ctaViewpoint: compute-pods
 ctaLabel: Fly into a compute cluster
@@ -26,6 +26,30 @@ related:
   - /why-space/
 ---
 
+[FCC timeline](#spacex-starmind-fcc-approval) · [Astronomy concerns](#starmind-astronomy) · [Cost comparison](#short-answer) · [Calculator](#calculator)
+
+## What did the FCC approve for SpaceX Starmind? {#spacex-starmind-fcc-approval}
+
+On November 25, 2026, the FCC conditionally authorized SpaceX to deploy and operate up to one million Starmind satellites in low Earth orbit, at altitudes of 500 to 1,002 km. The satellites are designed to use optical links. The order authorizes backup and emergency radio links for telemetry, tracking, and command. The FCC deferred a waiver request that would allow disposal into other orbits instead of atmospheric reentry. [FCC order DA 26-1273, grant and conditions 1 and 4](https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf).
+
+The license sets these deadlines for satellites to be in their assigned orbits and operating under the authorization. [FCC order, condition 10](https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf).
+
+| License deadline | Operational satellites |
+| --- | ---: |
+| November 25, 2033 | 1 |
+| November 25, 2035 | 100,000 |
+| November 25, 2038 | 500,000 |
+| November 25, 2040 | 1,000,000 |
+
+## Why are astronomers concerned about a million Starmind satellites? {#starmind-astronomy}
+
+- **Optical and infrared observations.** Sunlit satellites can leave trails in telescope images. The American Astronomical Society (AAS) also warns that waste heat from the satellites could interfere with sensitive infrared observations. The FCC relied on SpaceX’s commitment to coordinate with the National Science Foundation and added no optical astronomy conditions.
+- **Radio astronomy.** AAS warns that both deliberate transmissions and unintended radio emissions can interfere with faint astronomical signals. The order restricts the authorized backup transmissions and requires SpaceX to avoid harmful interference.
+- **Collisions and orbital debris.** More satellites mean more close approaches to track. SpaceX committed to collision avoidance and controlled deorbiting. The order requires twice-yearly reporting on close approaches, mitigation actions, and reentries.
+- **Launch and reentry pollution.** AAS and the European Southern Observatory (ESO) warn about the cumulative atmospheric effects of launching and disposing of a fleet this large. The FCC declined to require further environmental review under the National Environmental Policy Act and noted the FAA’s role in reviewing launch impacts.
+
+[AAS response, November 25](https://aas.org/press/spacex-data-center-fcc-approval) · [ESO response, November 26](https://www.eso.org/public/news/eso2614/) · [FCC order, conditions 3–6 and sections III.C–D](https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf)
+
 {% callout "How to read this page" %}
 The analysis is present-day and sourced; the numbered sources (SD1 and on) are listed in [the method section](#method). Cost ratios are outputs of the page's model for stated inputs, not measured costs. Boxes marked **Fiction** are excerpts from Concordia, a space city set in 2045, and every number in them comes from the calculator's Concordia preset. To test the numbers yourself, [jump to the calculator](#calculator). The screenshots are Concordia's compute field as drawn in the simulation, and each one has a link that flies you to the same view, with the part's card open; [the tour](#see-it) lists them all.
 {% endcallout %}
@@ -36,12 +60,14 @@ Not yet. In this page's baseline model, built from 2026 prices, a kilowatt-year 
 
 The orbital case rests on a property of some computing work. A steel mill or a chip fab ships tonnes of product. A training run, a render or a simulation returns results that are small next to the energy used to compute them, and a laser link can carry them. Not every workload fits: uploading training data, moving model checkpoints and serving interactive users need far more bandwidth, and the model does not price the link. The inputs are electricity, heat rejection and a link. Space supplies the first and makes the second hard.
 
+{% diagram "oc-launch-cost" "Changing only the launch price from $3,000 to $200 per kg cuts the modeled cost of orbital compute from 3.3 to 1.3 times Earth’s. The model uses the Today preset on both runs. This is a sensitivity test for orbital compute generally." compact=true %}
+
+[Test the launch-cost assumption](#calculator). Choose **Today** and change **Launch price to LEO** from $3,000/kg to $200/kg.
+
 ## Who is building data centers in space in 2026? {#state-of-play}
 
-Status on 20 November 2026. This block is dated and is refreshed as the field moves.
-
 - **Starcloud** (formerly Lumen Orbit) launched the 60 kg Starcloud-1 on 2 November 2025 carrying an Nvidia H100, which Nvidia called the first data-center-class GPU in space (SD13, SD14). In February 2026 it applied to the FCC for up to 88,000 satellites in sun-synchronous orbit (SD15).
-- **SpaceX** applied to the FCC on 30 January 2026 for an orbital data center system of up to one million satellites at 500 to 2,000 km (SD16). SpaceX says the system could deliver on the order of 100 kW of power per tonne allocated to computing (SD17). Its first design, AI1, is meant to average 120 kW of computing, 150 kW at peak, on 110 m² of radiators, with prototypes due in early 2027 (SD49). The satellite bus SpaceX flies today, generation by generation, is in the [Starlink satellite anatomy sheet](https://cheatsheets.davidveksler.com/starlink-satellite-anatomy.html?utm_source=concordia&utm_medium=referral&utm_campaign=cheatsheets_crosslink&utm_content=dc-space-state-of-play#v3-size).
+- **SpaceX** received a [conditional FCC authorization for Starmind](#spacex-starmind-fcc-approval) on November 25 (SD57). SpaceX says the system could deliver on the order of 100 kW of power per tonne allocated to computing (SD17). Its first design, AI1, is meant to average 120 kW of computing, 150 kW at peak, on 110 m² of radiators (SD49). The satellite bus SpaceX flies today, generation by generation, is in the [Starlink satellite anatomy sheet](https://cheatsheets.davidveksler.com/starlink-satellite-anatomy.html?utm_source=concordia&utm_medium=referral&utm_campaign=cheatsheets_crosslink&utm_content=dc-space-state-of-play#v3-size).
 - **Blue Origin** applied to the FCC on 19 March 2026 for Project Sunrise, up to 51,600 satellites in sun-synchronous orbit at 500 to 1,800 km (SD51).
 - **Google's Project Suncatcher** plans two prototype satellites with Planet by early 2027. Google estimates that a panel in the right orbit collects up to eight times the energy of one at mid-latitudes on Earth (SD18, SD19).
 - **The critics** argue from today's costs. Engineer Andrew McCalip's public model put a 1 GW orbital facility at about three times the ground cost over five years: $51 billion against $16 billion in the version IEEE Spectrum reported in February 2026, chips excluded (SD22, SD23). Others point to radiator area, radiation, and chips that are obsolete before a satellite pays back (CA1 to CA5). A November 2026 roadmap for the Innovation for Cool Earth Forum, led by David Sandalow at Columbia, finds orbital data centers technically feasible but warns that one gigawatt of its reference satellites would need about one Starship-sized launch a week for as long as it runs (CA8).
@@ -306,6 +332,8 @@ Changelog: 14 November 2026, first version. 14 November 2026, revised: chip life
 - SD49. Daniel Zlatev, "SpaceX lists AI1 satellite cooling specs for Starmind data center in space", Notebookcheck, 11 July 2026: [notebookcheck.net](https://www.notebookcheck.net/SpaceX-details-AI1-satellite-specs-and-cooling-for-Starmind-data-center-in-space.1340218.0.html).
 - SD50. Jeffrey M. Jones, "Americans Oppose AI Data Centers in Their Area", Gallup, 13 May 2026: [news.gallup.com](https://news.gallup.com/poll/709772/americans-oppose-data-centers-area.aspx); Bob Woods, "No one wants AI data centers on Earth. Do they make sense in space?", CNBC, 21 June 2026: [cnbc.com](https://www.cnbc.com/2026/06/21/do-space-based-ai-data-centers-make-economic-sense.html).
 - SD51. FCC, Report No. SAT-01992, 17 April 2026 (Blue Origin, SAT-LOA-20260310-00118, filed 19 March 2026, up to 51,600 satellites): [docs.fcc.gov](https://docs.fcc.gov/public/attachments/DOC-420864A1.pdf).
+- SD57. FCC, Starmind order and authorization, DA 26-1273, 25 November 2026: [FCC order (PDF copy)](https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf).
+- SD58. Responses to the Starmind authorization: [American Astronomical Society, 25 November 2026](https://aas.org/press/spacex-data-center-fcc-approval) and [European Southern Observatory, 26 November 2026](https://www.eso.org/public/news/eso2614/).
 - CA2. Angadh Nanjangud, "No way Starcloud's putting a data centre in space" and "Notes on Google's Space Data Centers", revised July 2026: [angadh.com](https://angadh.com/space-data-centers-1), [angadh.com](https://angadh.com/space-data-centers-2).
 - CA3. Ryan Alimento, "Data Centers Won't Be In Space Anytime Soon", Breakthrough Institute, 17 February 2026: [thebreakthrough.org](https://thebreakthrough.org/issues/energy/data-centers-wont-be-in-space-anytime-soon).
 - CA4. Douglas Natelson, "Data centers in space make no sense to me", nanoscale views, 8 February 2026: [nanoscale.blogspot.com](https://nanoscale.blogspot.com/2026/02/data-centers-in-space-make-no-sense-to.html).
