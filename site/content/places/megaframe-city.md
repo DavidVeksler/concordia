@@ -23,11 +23,11 @@ map: "#vp-megaframe-plate-district"
 
 The frame is pale sintered regolith and steel. Primary piers rise through the ground from roots in the underframe below it, 45 m square at the base, and climb toward the axis in three stages, with ring beams at 625 m, 1,000 m and 1,500 m. From each pier's crown, at 1,000 or 1,500 m, a tension {% term "spoke" %} runs on to a {% term "hub ring" %} at the axis: 120 spokes per rotor, merging in pairs 2,000 m above the ground. Between them, bays 654 m around and 480 m along the rotor hold plates, atria and inhabited bridges.
 
-On a plate at 625 m you weigh about three quarters of your ground weight. Housing, offices, universities and hotels fill the plates up to about 800 m. Higher up, the frame turns to service halls, farms and process vaults, covered in [Upper city farms](/places/upper-city-farms/). Balconies reach further as gravity drops: 40 m at 1 g, 100 m at 0.4 g.
+On a plate at 625 m you weigh about three quarters of your ground weight. The upper megaframe serves industry on all four rotors. Logistics buildings, laboratories, utilities and enclosed growing halls occupy the plates. Higher levels carry specialist process vaults and crop research facilities. [Upper city farms](/places/upper-city-farms/)
 
 {% shot "pl-megaframe-midg" "Piers and ring beams at mid height, with partial decks, bridges and bay infill." %}
 
-The oldest parts of the frame are monumental and repetitive, with large joints and a restrained Art Deco look. Newer infill is organic: retrofits, bridges and converted spaces added over the years since the first residents arrived. Towers wear crowns and spires, and the tallest ones on the plates carry beacons. Nothing on the ground reaches through the sky. Inhabited bridges join the plates, with gate towers at their ends, and on the flat roofs sit penthouses, cooling towers, dishes and glasshouse pavilions. From the street you see only the foot of a pier rising into the sky. The plates sit above the artificial sky, so the second city is hidden from the streets below. From a plate, the upper city on the far side of the rotor hangs overhead.
+The oldest parts of the frame have large joints and a restrained Art Deco look. The industrial blocks have loading shutters, ribbed cladding and high window bands. Trusses under each flush plate connect the deck to the frame, and enclosed service bridges link some of the plates. From the street you see the foot of a pier rising into the artificial sky. From a plate, you can look up and see the frame and facilities on the far side of the rotor.
 
 ## The end walls
 
