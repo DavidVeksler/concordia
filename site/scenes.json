@@ -156,6 +156,12 @@
     "shot": "sc-end-wall-terrace"
   },
   {
+    "viewpoint": "end-wall-glider-apron",
+    "title": "Terrace Airstrip",
+    "blurb": "An open glider apron beside a 188 m runway on the end wall, 246 m above the city. Walk up to one of the three electric gliders and press G to board.",
+    "shot": "sc-terrace-airstrip"
+  },
+  {
     "viewpoint": "end-wall-sky-balcony",
     "title": "Sky balcony on the end wall",
     "blurb": "A garden balcony 342 m up the forward end wall of Rotor 1, about 50 m under the artificial sky. Walk out to the handrail and the whole city lies below you.",

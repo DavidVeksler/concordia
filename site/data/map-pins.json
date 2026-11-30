@@ -60,6 +60,7 @@
   {"id":"low-g-atrium","href":"/explore/?viewpoint=low-g-atrium","section":"rotor-1","x":1625,"y":1840,"s":125,"u":210,"heightM":1699,"g":0.32},
   {"id":"end-wall-foot","href":"/explore/?viewpoint=end-wall-foot","section":"rotor-1","x":3200,"y":930,"s":1700,"u":1120,"heightM":3,"g":0.998},
   {"id":"end-wall-terrace","href":"/explore/?viewpoint=end-wall-terrace","section":"rotor-1","x":3000,"y":880,"s":1500,"u":1170,"heightM":249,"g":0.9},
+  {"id":"end-wall-glider-apron","href":"/explore/?viewpoint=end-wall-glider-apron","section":"rotor-1","x":7083,"y":819,"s":5583,"u":1231,"heightM":248,"g":0.9},
   {"id":"end-wall-sky-balcony","href":"/explore/?viewpoint=end-wall-sky-balcony","section":"rotor-1","x":6592,"y":849,"s":5092,"u":1201,"heightM":344,"g":0.862},
   {"id":"end-wall-axis","href":"/explore/?viewpoint=end-wall-axis","section":"rotor-1","x":3200,"y":1150,"s":1700,"u":900,"heightM":2150,"g":0.14},
   {"id":"axis-station-plaza","href":"/explore/?viewpoint=axis-station-plaza","section":"rotor-1","x":1509,"y":1854,"s":9,"u":196,"heightM":3,"g":0.998},

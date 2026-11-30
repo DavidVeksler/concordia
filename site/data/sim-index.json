@@ -202,11 +202,13 @@
     },
     {
       "id": "end-wall-glider-apron",
-      "name": "End Wall: Glider Apron",
+      "name": "Terrace Airstrip",
       "group": "Upper Habitat",
       "purpose": "Three electric gliders park on the open apron beside the terrace runway. Walk up to a glider and press G to board. Taxi onto the runway and depart away from the parked aircraft.",
       "location": "inside",
-      "chapter": "ascender"
+      "chapter": "ascender",
+      "learnMore": "/places/megaframe-city/#the-terrace-airstrip",
+      "map": "/map/#vp-end-wall-glider-apron"
     },
     {
       "id": "end-wall-helipad",

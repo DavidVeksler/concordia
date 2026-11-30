@@ -39,6 +39,12 @@ Most of the face is near the ground: 64 percent of the disc area lies in the out
 
 Gravity follows the same rule as everywhere: it falls in a straight line with height. The viaduct terrace at 241 m is at about 0.9 g. Two walls are closed: the forward wall of Noordung (Rotor 2) and the aft wall of Bernal (Rotor 3) face each other across the counter-rotating gap, and they are signed COUNTER-ROTATING / CROSS VIA AXIAL SPINE.
 
+### The terrace airstrip
+
+The end wall of Tsiolkovsky has a 188 m runway on a terrace 246 m above the city. Three electric gliders park on the open apron. Walk up to a glider and press G to board.
+
+{% explore viewpoint="end-wall-glider-apron" %}
+
 ## How it works in brief
 
 The frame transfers building loads to the rotor structure. Every building rests on its bay structure and the bay on the primary frame. The frame has two load paths: outward through the pier roots to the rotor's tension bands, because outward is down, and inward through the spokes to the hub rings. [Structure](/science/structure/) explains the pressure vessel, {% term "hoop stress" %} and the frame in detail.

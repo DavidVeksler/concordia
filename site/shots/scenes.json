@@ -108,6 +108,14 @@
     "note": "scene atlas"
   },
   {
+    "id": "sc-terrace-airstrip",
+    "viewpoint": "end-wall-glider-apron",
+    "alt": "Electric gliders parked on a concrete apron beside the terrace runway.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000
+  },
+  {
     "id": "sc-end-wall-sky-balcony",
     "viewpoint": "end-wall-sky-balcony",
     "alt": "A garden balcony high on a tall wall with a handrail and benches, looking down over a city under the sky.",
