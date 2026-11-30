@@ -1127,9 +1127,9 @@
     },
     {
       "id": "metro-beam-625",
-      "name": "Metro Interchange — 625 m Beam Line",
+      "name": "Sky Stop — 625 m Walkways",
       "group": "Infrastructure",
-      "purpose": "The 625 m beam line interchange on the ring beam (docs/30): the platform at 0.75 g with the glazed bore side and the set at the platform.",
+      "purpose": "A 625 m sky stop beside the u = 0 ring beam (docs/specs/upper-access-spec.md A3): the covered concourse, the walkway from the ascender tower and the walkway on to a plate.",
       "location": "inside",
       "chapter": "plaza"
     },

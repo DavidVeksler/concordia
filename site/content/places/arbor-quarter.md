@@ -99,7 +99,7 @@ Streets come in four classes. Arterials have a 36 m right of way, collectors 20 
 
 Gravity band A runs from the ground to 200 m, where weight falls from 1.00 g to 0.92 g. Groundside housing stays in the first 150 m, at 0.94 to 1.0 g. A typical building has five floors and a roof at 17 to 21 m. The tallest ground buildings stay about 30 m below the sky and are capped at 320 m.
 
-The metro has three line types per rotor. The gold circumferential loop runs 5-car sets of 97 m, the teal axial lines run 4-car sets of 78 m, and a silver beam line runs 3-car sets of 58 m inside the 625 m ring beam.
+The metro has two line types per rotor. The gold circumferential loop runs 5-car sets of 97 m, and the teal axial lines run 4-car sets of 78 m.
 {% enddeeper %}
 
 <!-- facts: section 5 -->
