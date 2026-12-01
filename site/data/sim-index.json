@@ -725,7 +725,7 @@
       "id": "spaceport-spoke-lift",
       "name": "Spaceport: the Spoke Lift",
       "group": "Spaceport",
-      "purpose": "Inside a spoke of wheel D, mid-way between the hub and the rim: the glazed lift shafts, the truss and the other wheel turning the other way outside. G at a lift door rides it.",
+      "purpose": "Inside a spoke of wheel D, mid-way between the hub and the rim: the glazed lift shafts, the truss and the other wheel turning the other way outside. G rides the lift on up to the hub.",
       "location": "inside",
       "chapter": "spaceport"
     },
@@ -1345,7 +1345,7 @@
       "id": "aft-service-astronaut",
       "name": "Aft Works — Service Port Astronaut",
       "group": "Exterior",
-      "purpose": "Float beside the astronaut holding station over the inboard end of service berth S1.",
+      "purpose": "Float beside the astronaut inspecting a docking guide arm inside the red hazard ring.",
       "location": "space",
       "chapter": "exterior"
     },
