@@ -1858,6 +1858,78 @@
       "chapter": "counterRotation",
       "learnMore": "/places/industrial-rotor/#how-it-works-in-brief",
       "map": "/map/#vp-industrial-cargo-tug"
+    },
+    {
+      "id": "utility-tug-dock",
+      "name": "Utility Tug: Terrace Dock",
+      "group": "Upper Habitat",
+      "purpose": "The utility tug waits on its dock on rotor 1's terrace deck, 246 m up the end wall beside the helipad: B then 7 boards it, Space lifts off, T flies a route through an oculus to a sky stop or the hub.",
+      "location": "inside",
+      "chapter": "ascender"
+    },
+    {
+      "id": "utility-tug-hub-1",
+      "name": "Utility Tug: Hub Dock, Rotor 1",
+      "group": "Ground to Axis",
+      "purpose": "The tug's axial dock under the hub ring of rotor 1, 160 m from the axis at 0.06 g, where its lock leads to the gap to rotor 2.",
+      "location": "inside",
+      "chapter": "ascender"
+    },
+    {
+      "id": "utility-tug-gap-1",
+      "name": "Utility Tug: ROTOR GAP 1-2 Port",
+      "group": "Ground to Axis",
+      "purpose": "The tug's port on the spine in rotor gap 1-2: vacuum, fans stopped, cold gas only and a 150 m tether (D3).",
+      "location": "inside",
+      "chapter": "axisTransfer"
+    },
+    {
+      "id": "utility-tug-hub-2",
+      "name": "Utility Tug: Hub Dock, Rotor 2",
+      "group": "Ground to Axis",
+      "purpose": "The tug's axial dock under the hub ring of rotor 2, 160 m from the axis at 0.06 g, where its lock leads to the gap to rotor 3.",
+      "location": "inside",
+      "chapter": "ascender"
+    },
+    {
+      "id": "utility-tug-gap-2",
+      "name": "Utility Tug: ROTOR GAP 2-3 Port",
+      "group": "Ground to Axis",
+      "purpose": "The tug's port on the spine in rotor gap 2-3: vacuum, fans stopped, cold gas only and a 150 m tether (D3).",
+      "location": "inside",
+      "chapter": "axisTransfer"
+    },
+    {
+      "id": "utility-tug-hub-3",
+      "name": "Utility Tug: Hub Dock, Rotor 3",
+      "group": "Ground to Axis",
+      "purpose": "The tug's axial dock under the hub ring of rotor 3, 160 m from the axis at 0.06 g, where its lock leads to the gap to rotor 4.",
+      "location": "inside",
+      "chapter": "ascender"
+    },
+    {
+      "id": "utility-tug-gap-3",
+      "name": "Utility Tug: ROTOR GAP 3-4 Port",
+      "group": "Ground to Axis",
+      "purpose": "The tug's port on the spine in rotor gap 3-4: vacuum, fans stopped, cold gas only and a 150 m tether (D3).",
+      "location": "inside",
+      "chapter": "axisTransfer"
+    },
+    {
+      "id": "utility-tug-hub-4",
+      "name": "Utility Tug: Hub Dock, Rotor 4",
+      "group": "Ground to Axis",
+      "purpose": "The tug's axial dock under the hub ring of rotor 4, 160 m from the axis at 0.06 g, where its lock leads to the momentum bay.",
+      "location": "inside",
+      "chapter": "ascender"
+    },
+    {
+      "id": "utility-tug-bay",
+      "name": "Utility Tug: MOMENTUM BAY Port",
+      "group": "Ground to Axis",
+      "purpose": "The tug's port on the spine in momentum bay: vacuum, fans stopped, cold gas only and a 150 m tether (D3).",
+      "location": "inside",
+      "chapter": "axisTransfer"
     }
   ],
   "anchoredViewpoints": [

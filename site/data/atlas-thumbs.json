@@ -23,6 +23,16 @@
     "spaceport-spoke-lift": "th-spaceport-spoke-lift",
     "spaceport-terminus": "th-spaceport-terminus",
     "spine-shelter": "th-spine-shelter",
+    "underframe-catch-layer": "th-underframe-catch-layer",
+    "underframe-entrance": "th-underframe-entrance",
+    "underframe-glass-floor": "th-underframe-glass-floor",
+    "underframe-liner": "th-underframe-liner",
+    "underframe-movement-joint": "th-underframe-movement-joint",
+    "underframe-pier-root": "th-underframe-pier-root",
+    "underframe-reservoir": "th-underframe-reservoir",
+    "underframe-root-vessel": "th-underframe-root-vessel",
+    "underframe-transit": "th-underframe-transit",
+    "underframe-utility": "th-underframe-utility",
     "walk-in-lobby": "th-walk-in-lobby"
   },
   "crops": {

@@ -421,5 +421,95 @@
     "ui": "clean",
     "settleMs": 6000,
     "note": "scene atlas, station map pin, share row (look pass 2 LK14)"
+  },
+  {
+    "id": "th-underframe-entrance",
+    "viewpoint": "underframe-entrance",
+    "alt": "The Beneath Concordia pavilion on a park path: glass walls, a roof on slim columns, the lit stair well inside.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page (gap 1.54 soak card 6)"
+  },
+  {
+    "id": "th-underframe-glass-floor",
+    "viewpoint": "underframe-glass-floor",
+    "alt": "Looking down through the pavilion floor into the stair well and the utility deck below.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page (gap 1.54 soak card 6)"
+  },
+  {
+    "id": "th-underframe-utility",
+    "viewpoint": "underframe-utility",
+    "alt": "The B1 utility deck: a grated aisle between colour-coded pipe mains under the truss of chord A.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page (gap 1.54 soak card 6)"
+  },
+  {
+    "id": "th-underframe-root-vessel",
+    "viewpoint": "underframe-root-vessel",
+    "alt": "A tree root vessel hanging through the ground deck above the B1 aisle.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page (gap 1.54 soak card 6)"
+  },
+  {
+    "id": "th-underframe-transit",
+    "viewpoint": "underframe-transit",
+    "alt": "The B2 walkway beside the freight way, lit cool blue, a freight vehicle on the run.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page (gap 1.54 soak card 6)"
+  },
+  {
+    "id": "th-underframe-reservoir",
+    "viewpoint": "underframe-reservoir",
+    "alt": "An enclosed service-water reservoir in its bay on the B2 transit deck.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page (gap 1.54 soak card 6)"
+  },
+  {
+    "id": "th-underframe-pier-root",
+    "viewpoint": "underframe-pier-root",
+    "alt": "The B3 gallery inside a pier: legs carried down and flaring into root arms onto chord D.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page (gap 1.54 soak card 6)"
+  },
+  {
+    "id": "th-underframe-catch-layer",
+    "viewpoint": "underframe-catch-layer",
+    "alt": "The B3 gallery on chord D with the catch layer cut along it and crush members above.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page (gap 1.54 soak card 6)"
+  },
+  {
+    "id": "th-underframe-movement-joint",
+    "viewpoint": "underframe-movement-joint",
+    "alt": "The bay line beside the pier where the deck opens as the ring grows, with its joint plates and monitor.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page (gap 1.54 soak card 6)"
+  },
+  {
+    "id": "th-underframe-liner",
+    "viewpoint": "underframe-liner",
+    "alt": "The stair foot on the liner, the pressure boundary, with its inspection window.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page (gap 1.54 soak card 6)"
   }
 ]
