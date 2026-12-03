@@ -1861,6 +1861,22 @@
       "map": "/map/#vp-industrial-cargo-tug"
     },
     {
+      "id": "utility-tug-skin-rail",
+      "name": "Utility Tug: Aft Skin Inspection",
+      "group": "Ground to Axis",
+      "purpose": "A clamped, station-powered carriage starts near the axis and reaches the rotor-skin inspection gap from the aft end. B then 7 boards; T inspects and R returns.",
+      "location": "inside",
+      "chapter": "axisTransfer"
+    },
+    {
+      "id": "utility-tug-spine",
+      "name": "Utility Tug: Spine Service Dock",
+      "group": "Ground to Axis",
+      "purpose": "A pressurised zero-gravity inspection dock beside the axial express.",
+      "location": "inside",
+      "chapter": "axisTransfer"
+    },
+    {
       "id": "utility-tug-dock",
       "name": "Utility Tug: Terrace Dock",
       "group": "Upper Habitat",
@@ -1869,10 +1885,18 @@
       "chapter": "ascender"
     },
     {
+      "id": "utility-tug-upper",
+      "name": "Utility Tug: Upper Frame Dock",
+      "group": "Ground to Axis",
+      "purpose": "A launch pad on the megaframe beside an ascender sky stop.",
+      "location": "inside",
+      "chapter": "ascender"
+    },
+    {
       "id": "utility-tug-hub-1",
       "name": "Utility Tug: Hub Dock, Rotor 1",
       "group": "Ground to Axis",
-      "purpose": "The tug's axial dock under the hub ring of rotor 1, 160 m from the axis at 0.06 g, where its lock leads to the gap to rotor 2.",
+      "purpose": "The tug's axial dock under the hub ring of rotor 1, where its lock leads to the gap to rotor 2.",
       "location": "inside",
       "chapter": "ascender"
     },
@@ -1888,7 +1912,7 @@
       "id": "utility-tug-hub-2",
       "name": "Utility Tug: Hub Dock, Rotor 2",
       "group": "Ground to Axis",
-      "purpose": "The tug's axial dock under the hub ring of rotor 2, 160 m from the axis at 0.06 g, where its lock leads to the gap to rotor 3.",
+      "purpose": "The tug's axial dock under the hub ring of rotor 2, where its lock leads to the gap to rotor 3.",
       "location": "inside",
       "chapter": "ascender"
     },
@@ -1904,7 +1928,7 @@
       "id": "utility-tug-hub-3",
       "name": "Utility Tug: Hub Dock, Rotor 3",
       "group": "Ground to Axis",
-      "purpose": "The tug's axial dock under the hub ring of rotor 3, 160 m from the axis at 0.06 g, where its lock leads to the gap to rotor 4.",
+      "purpose": "The tug's axial dock under the hub ring of rotor 3, where its lock leads to the gap to rotor 4.",
       "location": "inside",
       "chapter": "ascender"
     },
@@ -1920,7 +1944,7 @@
       "id": "utility-tug-hub-4",
       "name": "Utility Tug: Hub Dock, Rotor 4",
       "group": "Ground to Axis",
-      "purpose": "The tug's axial dock under the hub ring of rotor 4, 160 m from the axis at 0.06 g, where its lock leads to the momentum bay.",
+      "purpose": "The tug's axial dock under the hub ring of rotor 4, where its lock leads to the momentum bay.",
       "location": "inside",
       "chapter": "ascender"
     },
