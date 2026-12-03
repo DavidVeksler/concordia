@@ -6,6 +6,7 @@
     "Glider",
     "Ground to Axis",
     "Infrastructure",
+    "Underframe",
     "Spaceport",
     "Exterior",
     "Racer",
@@ -1144,7 +1145,7 @@
     {
       "id": "underframe-entrance",
       "name": "Beneath Concordia — Pavilion",
-      "group": "Infrastructure",
+      "group": "Underframe",
       "purpose": "The public pavilion over the stair core beside a megaframe pier (docs/specs/underframe-explorable-spec.md UE3): glass walls, the open stair, the decks seen through the glass floor ring.",
       "location": "inside",
       "chapter": "neighborhood"
@@ -1152,7 +1153,7 @@
     {
       "id": "underframe-glass-floor",
       "name": "Beneath Concordia — Glass Floor",
-      "group": "Infrastructure",
+      "group": "Underframe",
       "purpose": "Looking down through the pavilion's glass floor ring into the lit utility deck: chord A, the aisle and the colour-coded mains (spec section 8, stop 2).",
       "location": "inside",
       "chapter": "neighborhood"
@@ -1160,7 +1161,7 @@
     {
       "id": "underframe-utility",
       "name": "Beneath Concordia — B1 Utility Deck",
-      "group": "Infrastructure",
+      "group": "Underframe",
       "purpose": "The 3 m utility aisle 8.7 m below the park: potable, reclaimed and heat mains, busbar and fibre trays, lamps, equipment tags (spec section 4, B1).",
       "location": "inside",
       "chapter": "neighborhood"
@@ -1168,7 +1169,7 @@
     {
       "id": "underframe-transit",
       "name": "Beneath Concordia — B2 Freight Way",
-      "group": "Infrastructure",
+      "group": "Underframe",
       "purpose": "The B2 walkway beside the freight way, autonomous freight vehicles running the bay (spec section 4, B2).",
       "location": "inside",
       "chapter": "neighborhood"
@@ -1176,7 +1177,7 @@
     {
       "id": "underframe-reservoir",
       "name": "Beneath Concordia — Reservoir",
-      "group": "Infrastructure",
+      "group": "Underframe",
       "purpose": "An enclosed service-water reservoir in its structural bay on the transit deck, seen from the freight walkway.",
       "location": "inside",
       "chapter": "neighborhood"
@@ -1184,7 +1185,7 @@
     {
       "id": "underframe-pier-root",
       "name": "Beneath Concordia — Pier Root",
-      "group": "Infrastructure",
+      "group": "Underframe",
       "purpose": "The B3 gallery inside a pier: its legs carried down through the decks and flaring into root arms onto chord D (spec section 4, B3).",
       "location": "inside",
       "chapter": "neighborhood"
@@ -1192,7 +1193,7 @@
     {
       "id": "underframe-catch-layer",
       "name": "Beneath Concordia — Catch Layer",
-      "group": "Infrastructure",
+      "group": "Underframe",
       "purpose": "The root deck gallery on chord D, the catch layer cut along it and the crush members above (drawn, not sized: U5 is not met).",
       "location": "inside",
       "chapter": "neighborhood"
@@ -1200,7 +1201,7 @@
     {
       "id": "underframe-movement-joint",
       "name": "Beneath Concordia — Movement Joint",
-      "group": "Infrastructure",
+      "group": "Underframe",
       "purpose": "The bay line beside the pier where the deck opens about 2.2 m as the ring is pressurised and spun (rotor-wall-derived growthPerBayM).",
       "location": "inside",
       "chapter": "neighborhood"
@@ -1208,7 +1209,7 @@
     {
       "id": "underframe-liner",
       "name": "Beneath Concordia — Liner Window",
-      "group": "Infrastructure",
+      "group": "Underframe",
       "purpose": "The foot of the stair core: the 1.2 mm corrugated liner, the pressure boundary, through its inspection window (spec section 4, liner).",
       "location": "inside",
       "chapter": "neighborhood"
@@ -1216,7 +1217,7 @@
     {
       "id": "underframe-root-vessel",
       "name": "Beneath Concordia — Tree Root Vessel",
-      "group": "Infrastructure",
+      "group": "Underframe",
       "purpose": "A tree's root vessel hanging through the ground deck into the utility deck, the chord A members cut round it (UF3 c).",
       "location": "inside",
       "chapter": "neighborhood"
