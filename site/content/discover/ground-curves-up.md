@@ -1,5 +1,6 @@
 ---
-title: Why does the ground curve upward?
+title: "Walk a street that climbs into the sky"
+h1: "Walk a street that climbs into the sky"
 question: Why does the ground curve upward?
 discover: true
 description: "Walk straight along a Concordia street and the ground climbs ahead of you, yet it never feels like a hill. Find out why the floor is the inside of a cylinder and where the ring brings you back."
@@ -10,6 +11,8 @@ updated: 2026-10-13
 related:
   - /science/artificial-gravity/
   - /science/moving-around/
+ogImage: /site/toys/ground-curves-up-og.jpg
+ogImageAlt: "Walk a street that climbs into the sky: a toy from Concordia, a city in space"
 ---
 
 ## Predict

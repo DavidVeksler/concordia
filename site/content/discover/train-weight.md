@@ -1,5 +1,6 @@
 ---
-title: Can a train change your weight?
+title: "Ride a train that changes your weight"
+h1: "Ride a train that changes your weight"
 question: Can a train change your weight?
 discover: true
 description: "On Concordia the ring metro changes how much you weigh. Ride against the spin at 100 km/h and you drop to 0.66 g; ride with it and you gain a third. See the Coriolis effect in a train car."
@@ -10,6 +11,8 @@ updated: 2026-10-13
 related:
   - /science/moving-around/
   - /science/artificial-gravity/
+ogImage: /site/toys/train-weight-og.jpg
+ogImageAlt: "Ride a train that changes your weight: a toy from Concordia, a city in space"
 ---
 
 ## Predict

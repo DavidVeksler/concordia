@@ -1,7 +1,7 @@
 ---
-title: "Games: fly, race and drive in a space habitat"
-h1: "Four ways to move through Concordia"
-crumb: Games
+title: "Things to do in a space city: fly, drive, play"
+h1: "Things to do"
+crumb: Things to do
 description: "Fly a glider inside a spinning city, race a rocket round the hull, take the Concordia shuttle off its berth or drive the Roadster on a floor that weighs you by speed. Free in the browser."
 lead: "Concordia is a place to fly and drive as well as to walk. A glider over the city, a rocket racer outside the hull, the 64 m Earth shuttle and an electric sports car on the rotor floor all run on the same physics the station is built on, in your browser, with no install."
 nav: games
@@ -17,6 +17,8 @@ related:
   - /science/getting-there/
   - /places/spaceport/
 ---
+
+## Four ways to move through Concordia {#vehicles}
 
 <nav class="games-index" aria-label="Vehicles"><a href="#glider">Glider</a><a href="#racer">Rocket racer</a><a href="#shuttle">Concordia shuttle</a><a href="#roadster">Roadster</a><a href="#controls">Controls</a></nav>
 
@@ -99,6 +101,19 @@ What to try:
 <p class="game-actions"><a class="btn btn--primary" href="/explore/?mode=explore&roadster=drive">Take the Roadster out · 3D</a><a class="btn btn--ghost" href="/science/driving/">Why speed changes your weight</a></p>
 
 Four bays hold two cars each, on the hero street, at Brook Park and on two points of the ring arterials, and more are parked along the streets. Walk up to one and press G to get in; G again when nearly stopped gets you out. From anywhere, B opens the vehicle picker and 5 puts you in the nearest car.
+
+## Six toys {#toys}
+
+Each one is a question with a number you can change, and a place in the city where you can stand and see it.
+
+{% cards discover %}
+/discover/ground-curves-up/ | Walk a street that climbs into the sky
+/discover/train-weight/ | Ride a train that changes your weight
+/discover/above-the-sky/ | Ride up through the sky and get lighter
+/discover/cooling-in-vacuum/ | Cool a city of a million in vacuum
+/discover/hull-breach/ | Hole the hull and time the leak
+/discover/why-not-spin/ | Try to turn a spinning space station
+{% endcards %}
 
 ## Controls {#controls}
 

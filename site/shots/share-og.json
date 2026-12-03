@@ -1,0 +1,72 @@
+[
+  {
+    "id": "og-aft-end-far",
+    "viewpoint": "aft-end-far",
+    "alt": "A ribbed station end face with red rim lights, a central tower and tall masts against black space.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "fovScale": 0.45,
+    "note": "share preview only (growth G3): sc-aft-end-far framed tighter"
+  },
+  {
+    "id": "og-hauler-tow",
+    "viewpoint": "hauler-tow",
+    "alt": "A long truss with two solar wings and a thruster plate, towing a metal asteroid cinched in a net bag, against black space.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "fovScale": 0.38,
+    "note": "share preview only (growth G3): sc-hauler-tow framed tighter"
+  },
+  {
+    "id": "og-post-launch-home",
+    "viewpoint": "post-launch-home",
+    "alt": "A huge armoured station receding behind a departing craft against black space.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "fovScale": 0.45,
+    "note": "share preview only (growth G3): sc-post-launch-home framed tighter"
+  },
+  {
+    "id": "og-exterior-25km-silhouette",
+    "viewpoint": "exterior-25km-silhouette",
+    "alt": "A sunlit station silhouette from far off, with radiator banks and a port on the end against black space.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "fovScale": 0.5,
+    "note": "share preview only (growth G3): sc-exterior-25km-silhouette framed tighter"
+  },
+  {
+    "id": "og-exterior-yard-through-cage",
+    "viewpoint": "exterior-yard-through-cage",
+    "alt": "A view through a gridded cage of frames and ribs to a large spacecraft in a yard.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "fovScale": 0.6,
+    "note": "share preview only (growth G3): sc-exterior-yard-through-cage framed tighter"
+  },
+  {
+    "id": "og-exterior-port-frame",
+    "viewpoint": "exterior-port-frame",
+    "alt": "A huge circular port frame with spokes, pier rings and a terminal structure at its centre.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "fovScale": 0.7,
+    "note": "share preview only (growth G3): sc-exterior-port-frame framed tighter"
+  },
+  {
+    "id": "og-shuttle-bay-external",
+    "viewpoint": "shuttle-bay-external",
+    "alt": "An ivory shuttle parked on the launch track beside blue edge lights, floodlight masts and a bay sign on the station hull.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "fovScale": 0.6,
+    "note": "share preview only (growth G3): sc-shuttle-bay-external framed tighter"
+  }
+]

@@ -1,14 +1,61 @@
 ---
-title: "Concordia 2045: a rotating space city you can walk in 3D"
-h1: Concordia 2045
-description: "Concordia is a rotating space city at Earth-Moon L5, descended from the O'Neill cylinder: four rotor cities, a shipyard and a spaceport on a 21 km axis. Learn how it works, then walk its streets."
-lead: "Walk the streets of a space city that spins at Earth-Moon L5, as far from Earth as the Moon, then ride from Earth-normal weight to weightlessness."
-hero: film-end-lookback
+title: "Concordia: a city in space you can visit in your browser"
+h1: A city in space. Come inside.
+description: "Concordia is a city in space you can visit from your browser: walk, drive and fly through a 21 km rotating world built on real physics. Free, with no download or account."
+lead: "Concordia, 2045. A million people, 384,400 km from Earth. Walk it, drive it, fly it. Free, in your browser."
+hero: home-beach
 nav: home
-updated: 2026-10-13
+updated: 2026-12-02
 ---
 
+## Where to?
+
+Each one opens the city at that spot.
+
+{% destinations %}
+lakeside | Walk the lakeside | Look up. The far shore is overhead. | Walk · 1 min | /explore/?mode=explore&viewpoint=look-lake-boats | sc-look-lake-boats
+roadster | Drive the Roadster | Go against the spin and you get lighter. | Drive | /explore/?mode=explore&roadster=drive | gm-roadster-cockpit
+glider | Glide under the sky | A sailplane inside a space station. | Fly | /explore/?viewpoint=glider-take-off | gm-glider-cockpit
+sky-ride | Ride through the sky | The elevator goes through the ceiling. | Ride | /explore/?viewpoint=artificial-sky-breakthrough | pl-sky-breakthrough
+racer | Race round the hull | A rocket, a fuel gauge, 12.9 km. | Fly | /explore/?viewpoint=racer-pit | sci-racer-closeup
+home | Come home | A family's house, every door open. | Walk | /explore/?mode=story&chapter=home | jr-home
+spaceport | The spaceport | Where the ships to Earth leave. | Walk | /explore/?viewpoint=spaceport-rim-street | sc-spaceport-rim-street
+whole | See it whole | 21 km, from outside. | Look | /explore/?viewpoint=complete-habitat | sc-complete-habitat
+{% enddestinations %}
+
+## The film {#the-film}
+
+{% video "mm8N9qUu4BQ" "Concordia" "A 2:40 visit, rendered from the simulation." id="film" %}
+
+## Is this real?
+
+It is a design, worked out. The physics is real and the numbers are checked.
+
+{% facts %}
+21 km | end to end
+1.0 g | at street level
+100 s | per turn
+1 million | design population
+{% endfacts %}
+
+[How it works →](/science/)
+
+## Life aboard
+
+Paintings made from the simulation.
+
+{% paintings P02 P04 P18 %}
+
+{% band "Take the full tour" "A narrated day, from a kitchen table to Earth. {{tourMinutes}} minutes." %}
+Start the tour | /explore/?mode=story&chapter=home | hero_cta:tour
+Follow new places | #follow |
+{% endband %}
+
+{% follow %}
+
 {% whatsnew %}
+
+
 
 ## What is Concordia
 
@@ -62,11 +109,5 @@ People have lived in orbit since 1971. Concordia is the fifth step in that line,
 ## Questions worth asking
 
 Why does the ground curve up? Does a train change your weight? What happens in a hull breach? [Six discoveries](/discover/) take one question each: guess first, then stand in the place and change the number.
-
-## Step inside
-
-The simulation runs in your browser. Start in the family's house, ride the ascender through the artificial sky, float through the shipyard, or fly the whole 21 km yourself in [a glider, a rocket racer or the shuttle](/games/). In Story mode the guided tour takes about {{tourMinutes}} minutes. In Explore mode you go where you like, and in Engineer mode overlays show the gravity, momentum, power and heat behind what you see.
-
-{% explore chapter="home" label="Step inside the family's home" %} {% explore viewpoint="complete-habitat" label="See the whole station" %}
 
 <!-- facts: sections 1, 2 -->

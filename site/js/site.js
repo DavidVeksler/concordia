@@ -49,9 +49,12 @@
     if (reduce) heroVideo.remove();
     else { heroVideo.muted = true; var started = heroVideo.play(); if (started && started.catch) started.catch(function () { /* blocked: the poster stays */ }); }
   }
-  var heroTour = document.getElementById('hero-tour');
+  // Home hero, concept A (growth G2 4.7). A device the 3D world refuses gets the film as the primary button, "Look around" -> /scenes/, the note
+  // with "Send me the link" (share sheet, else copy the Step inside URL) and "Read the tour" -> /journey/. The checks below mirror src/fallback.ts
+  // (hasWebGL2, isTouchOnly), and site:check fails if the two drift apart.
+  var heroStep = document.getElementById('hero-step');
   var heroNote = document.getElementById('hero-note');
-  if (heroTour && heroNote) {
+  if (heroStep && heroNote) {
     var mm = function (q) { return typeof window.matchMedia === 'function' && window.matchMedia(q).matches; };
     var webgl2 = false;
     try {
@@ -61,19 +64,56 @@
     var touchOnly = mm('(pointer: coarse)') && mm('(hover: none)') && navigator.maxTouchPoints > 0 && !mm('(any-pointer: fine)');
     var why = !webgl2 ? 'no-webgl2' : touchOnly ? 'touch-only' : '';
     if (why) {
-      var label = heroTour.querySelector('[data-tour-label]');
-      var minutes = heroTour.querySelector('[data-tour-min]');
-      heroTour.setAttribute('href', '/journey/');
-      if (label) label.textContent = 'Read the tour';
-      if (minutes) minutes.remove();
-      heroNote.textContent = why === 'no-webgl2'
-        ? 'This browser has no WebGL 2, so the 3D world cannot run here. The tour reads here instead.'
-        : 'The 3D world is built for a mouse and keyboard. On this device the tour reads here instead.';
+      var film = document.getElementById('hero-film');
+      var look = document.getElementById('hero-look');
+      var read = document.getElementById('hero-read');
+      var noteText = document.getElementById('hero-note-text');
+      var lead = document.querySelector('[data-lead-full]');
+      heroStep.hidden = true;
+      if (film) { film.classList.remove('btn--ghost'); film.classList.add('btn--primary'); }
+      if (look) { look.hidden = false; look.setAttribute('href', '/look/'); }
+      // G12: the beach panorama is the phone's first interaction, above the film; the poster picture behind the text steps aside.
+      var heroPano = document.querySelector('.hero__pano');
+      if (heroPano) {
+        heroPano.hidden = false;
+        import('/site/js/pano.js').then(function (m) { m.mount(heroPano); }).catch(function () { /* the poster stays */ });
+      }
+      if (read) read.hidden = false;
+      // The lead's first two sentences only: "Concordia, 2045. A million people, 384,400 km from Earth."
+      if (lead) { var two = lead.textContent.match(/^(.*?\.\s.*?Earth\.)/); if (two) lead.textContent = two[1]; }
+      if (noteText) noteText.textContent = why === 'no-webgl2'
+        ? 'This browser has no WebGL 2, so the 3D city cannot run here.'
+        : 'The full 3D city runs best on a computer.';
       heroNote.hidden = false;
       var hero = document.querySelector('[data-hero]');
       if (hero) hero.setAttribute('data-hero', why);
     }
+    var send = document.getElementById('hero-send');
+    var sent = document.getElementById('hero-sent');
+    if (send) {
+      send.addEventListener('click', function () {
+        var url = new URL(heroStep.getAttribute('href'), location.href).href;
+        var done = function (text) { if (sent) sent.textContent = text; };
+        if (navigator.share) { navigator.share({ title: 'Concordia', text: 'A city in space you can walk through. Open it on a computer.', url: url }).catch(function () { /* dismissed */ }); return; }
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function () { done('Link copied'); }, function () { done(url); });
+        else done(url);
+      });
+    }
   }
+
+  // "Watch the film (2:40)": scroll to the embed and start it in place (the link's #film anchor is the no-JS path).
+  Array.prototype.forEach.call(document.querySelectorAll('[data-film-play]'), function (link) {
+    link.addEventListener('click', function (e) {
+      var target = document.getElementById('film');
+      var frame = target && target.querySelector('iframe');
+      if (!frame) return;
+      e.preventDefault();
+      if (!/autoplay=1/.test(frame.src)) frame.src = frame.src + (frame.src.indexOf('?') < 0 ? '?' : '&') + 'autoplay=1';
+      frame.setAttribute('loading', 'eager');
+      target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+      try { frame.focus({ preventScroll: true }); } catch (err) { /* old browsers */ }
+    });
+  });
 
   // Floating "Jump to the calculator" button: shown until the calculator itself is on screen, then hidden (and kept out of the tab order).
   var calcJump = document.querySelector('[data-calc-jump]');

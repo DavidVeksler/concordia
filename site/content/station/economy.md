@@ -7,6 +7,7 @@ lead: "Concordia's two billion tonnes took ten years to build using self-replica
 nav: station
 order: 6
 hero: st-solar-infrastructure
+ogShot: pl-capital-exchange
 updated: 2026-11-21
 related:
   - /why-space/

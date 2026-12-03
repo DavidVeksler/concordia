@@ -145,6 +145,10 @@ Numbers and claims across the site carry a small tag that says what kind of clai
 
 Concordia is designed and built by [David Veksler](https://davidveksler.com). It is his personal project: it is unfunded, and no company or institution is behind it. The source of this site and the issue tracker are public: [concordia on GitHub](https://github.com/DavidVeksler/concordia). Corrections and questions go there as issues.
 
+## Privacy {#privacy}
+
+The site counts anonymous events, such as a page visit or pressing Enter in the simulation, with no cookies and no personal data, keeps them for about three months, and sends nothing at all when your browser asks not to be tracked.
+
 ## Credits and licence
 
 The code is released under the MIT licence. Bundled models, textures, sounds and imagery carry their own licences and are credited on their own pages.

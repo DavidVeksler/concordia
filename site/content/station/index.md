@@ -7,6 +7,7 @@ lead: "Concordia is a space city in the Earth-Moon L5 region, 384,400 km from Ea
 nav: station
 order: 1
 hero: film-end-lookback
+ogShot: og-exterior-25km-silhouette
 updated: 2026-10-10
 related:
   - /station/generations/

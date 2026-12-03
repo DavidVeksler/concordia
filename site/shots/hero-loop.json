@@ -1,12 +1,10 @@
 {
-  "note": "Shot list for the home hero loop (docs/specs/discovery-engagement-spec.md 3.2), read by scripts/site/build-hero-loop.mjs. Not a shot registry: build, check and capture-shots skip this file. Frames are the raw 60 fps launch-film renders in F:/HabitatVideo/<frames>/ (R9700, no captions). from and len are seconds into the clip. Each shot has one recognisable foreground object and one impossible background relationship; the last shot fades back into the first so the loop has no seam.",
-  "width": 1280,
-  "height": 720,
+  "note": "Shot list for the home hero loop, read by scripts/site/build-hero-loop.mjs. Not a shot registry: build, check and capture-shots skip this file. Since growth G2 (docs/specs/growth-g2-home-page-spec.md section 5) one 8 s shot at south-shore-beach, the Step inside arrival: render its frames with  node scripts/wsl-gpu.mjs scripts/video/render-shot.mjs --shots scripts/site/hero-loop.shots.json --shot site-hero-beach --frames 240 --size 1600x900 --no-audio  (30 fps PNGs in F:/HabitatVideo/site-hero-beach), then encode with  HABITAT_VIDEO_DIR=/mnt/f/HabitatVideo node scripts/site/build-hero-loop.mjs  (WSL) or plain node on Windows. The camera drifts out and back, and the last 0.8 s fades into the first, so the loop has no seam. The previous three-shot loop (street, ascender sky, hull pull-back) is in git history.",
+  "width": 1600,
+  "height": 900,
   "fps": 30,
   "fade": 0.8,
   "shots": [
-    { "id": "street-ring", "frames": "S05-street-neighbor", "from": 0, "len": 5.5, "foreground": "ascender tower beside the road", "background": "the street keeps climbing past the horizon into the sky" },
-    { "id": "ascender-sky", "frames": "S10-ascender-sky", "from": 1, "len": 6.5, "foreground": "the ascender cab frame", "background": "the sky is lit machinery, with the far side of the rotor behind it" },
-    { "id": "hull-pullback", "clip": ".visual-qa/launch-exterior/pullback.mp4", "from": 1, "len": 7, "foreground": "the ring face", "background": "the whole station along its axis" }
+    { "id": "beach", "frames": "site-hero-beach", "fps": 30, "from": 0, "len": 8, "foreground": "parasols, loungers and people on the sand", "background": "the lake and the far side of the city rising up the curve overhead" }
   ]
 }

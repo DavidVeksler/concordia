@@ -1,5 +1,6 @@
 ---
-title: What is above the sky?
+title: "Ride up through the sky and get lighter"
+h1: "Ride up through the sky and get lighter"
 question: What is above the sky?
 discover: true
 description: "From the street the sky looks like a sky. Ride the ascender through it at 450 m and it turns into lit machinery, with the rest of the rotor opening out above. See what hangs across the interior."
@@ -10,6 +11,8 @@ updated: 2026-10-13
 related:
   - /science/light-and-sky/
   - /places/ascenders-and-sky/
+ogImage: /site/toys/above-the-sky-og.jpg
+ogImageAlt: "Ride up through the sky and get lighter: a toy from Concordia, a city in space"
 ---
 
 ## Predict

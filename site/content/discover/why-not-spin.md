@@ -1,5 +1,6 @@
 ---
-title: Why doesn't the whole station spin?
+title: "Try to turn a spinning space station"
+h1: "Try to turn a spinning space station"
 question: Why doesn't the whole station spin?
 discover: true
 description: "Concordia's four city rotors spin, yet the station holds still. Their spins cancel in pairs, which spares it a gyroscope's resistance. See what turning the station would cost without that."
@@ -10,6 +11,8 @@ updated: 2026-10-13
 related:
   - /science/counter-rotation/
   - /places/axis-and-spine/
+ogImage: /site/toys/why-not-spin-og.jpg
+ogImageAlt: "Try to turn a spinning space station: a toy from Concordia, a city in space"
 ---
 
 ## Predict

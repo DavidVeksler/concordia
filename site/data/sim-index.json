@@ -5,6 +5,7 @@
     "Upper Habitat",
     "Glider",
     "Ground to Axis",
+    "Utility Tug",
     "Infrastructure",
     "Underframe",
     "Spaceport",
@@ -1210,7 +1211,7 @@
       "id": "underframe-liner",
       "name": "Beneath Concordia — Liner Window",
       "group": "Underframe",
-      "purpose": "The foot of the stair core: the 1.2 mm corrugated liner, the pressure boundary, through its inspection window (spec section 4, liner).",
+      "purpose": "The foot of the stair core: look down through the framed glass opening in the landing at the 1.2 mm corrugated liner, the pressure boundary (spec section 4, liner).",
       "location": "inside",
       "chapter": "neighborhood"
     },
@@ -1863,7 +1864,7 @@
     {
       "id": "utility-tug-skin-rail",
       "name": "Utility Tug: Aft Skin Inspection",
-      "group": "Ground to Axis",
+      "group": "Utility Tug",
       "purpose": "A clamped, station-powered carriage starts near the axis and reaches the rotor-skin inspection gap from the aft end. B then 7 boards; T inspects and R returns.",
       "location": "inside",
       "chapter": "axisTransfer"
@@ -1871,15 +1872,15 @@
     {
       "id": "utility-tug-spine",
       "name": "Utility Tug: Spine Service Dock",
-      "group": "Ground to Axis",
-      "purpose": "A pressurised zero-gravity inspection dock beside the axial express.",
+      "group": "Utility Tug",
+      "purpose": "A pressurised zero-gravity inspection dock beside the axial express. B then 7 boards.",
       "location": "inside",
       "chapter": "axisTransfer"
     },
     {
       "id": "utility-tug-dock",
       "name": "Utility Tug: Terrace Dock",
-      "group": "Upper Habitat",
+      "group": "Utility Tug",
       "purpose": "The utility tug waits on its dock on rotor 1's terrace deck, 246 m up the end wall beside the helipad: B then 7 boards it, Space lifts off, T flies a route through an oculus to a sky stop or the hub.",
       "location": "inside",
       "chapter": "ascender"
@@ -1887,8 +1888,8 @@
     {
       "id": "utility-tug-upper",
       "name": "Utility Tug: Upper Frame Dock",
-      "group": "Ground to Axis",
-      "purpose": "A launch pad on the megaframe beside an ascender sky stop.",
+      "group": "Utility Tug",
+      "purpose": "A launch pad on the megaframe beside an ascender sky stop. B then 7 boards.",
       "location": "inside",
       "chapter": "ascender"
     },

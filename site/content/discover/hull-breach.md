@@ -1,5 +1,6 @@
 ---
-title: What happens when the hull is holed?
+title: "Hole the hull and time the leak"
+h1: "Hole the hull and time the leak"
 question: What happens when the hull is holed?
 discover: true
 description: "A hole in the hull of a rotor holding 45 million tonnes of air sounds like a disaster. For a hole a metre square it is a slow leak measured in weeks. See why, and what stops it sooner."
@@ -10,6 +11,8 @@ updated: 2026-10-13
 related:
   - /science/safety/
   - /science/structure/
+ogImage: /site/toys/hull-breach-og.jpg
+ogImageAlt: "Hole the hull and time the leak: a toy from Concordia, a city in space"
 ---
 
 ## Predict

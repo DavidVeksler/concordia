@@ -1,5 +1,6 @@
 ---
-title: How does a city cool itself in vacuum?
+title: "Cool a city of a million in vacuum"
+h1: "Cool a city of a million in vacuum"
 question: How does a city cool itself in vacuum?
 discover: true
 description: "A city of a million people makes about 40 GW of waste heat, and space has no air to carry it away. Concordia sheds it as light from radiators. See why hotter panels need far less area."
@@ -10,6 +11,8 @@ updated: 2026-10-13
 related:
   - /science/power-and-heat/
   - /places/exterior/
+ogImage: /site/toys/cooling-in-vacuum-og.jpg
+ogImageAlt: "Cool a city of a million in vacuum: a toy from Concordia, a city in space"
 ---
 
 ## Predict

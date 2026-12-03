@@ -1,13 +1,27 @@
 ---
 title: How Concordia works
+h1: What would it take for a million people to live in space?
 crumb: How it works
+heroWidget: spin-calculator
+heroWidgetFallback: "A calculator for the spin a city needs: Concordia's radius is 2,500 m, and 1 g there takes 0.598 turns per minute, 100.4 s per turn."
+
 description: "The science and engineering behind Concordia, from spin gravity and shielding to air, power and transport. Each page starts with no math and goes deeper for students and engineers."
-lead: "Gravity from spin, shielding from rock, air from plants and power from sunlight. These pages explain each system in plain language, then show the numbers."
+lead: "Start with weight. Spin a cylinder and its floor presses up on you; change the radius or the spin and watch what 1 g costs. Then five more questions, each with a page, a thing to try and a place to stand."
 hero: film-counter-rotation
 nav: science
 order: 1
 updated: 2026-10-10
 ---
+
+## Five questions
+
+{% questions %}
+Why do you weigh anything at all? | /science/artificial-gravity/ | a train that changes your weight | /discover/train-weight/ | a street that climbs into the sky | /explore/?viewpoint=residential-street
+What keeps the radiation and the rocks out? | /science/radiation-and-debris/ | hole the hull and time the leak | /discover/hull-breach/ | on the hull, outside | /explore/?viewpoint=exterior-hull-close
+How do you light a city with no sun overhead? | /science/light-and-sky/ | ride up through the sky | /discover/above-the-sky/ | where the elevator breaks through | /explore/?viewpoint=artificial-sky-breakthrough
+Where does a million people's heat go? | /science/power-and-heat/ | cool a city in vacuum | /discover/cooling-in-vacuum/ | among the radiators | /explore/?viewpoint=radiator-field
+Why doesn't the whole station spin? | /science/counter-rotation/ | try to turn a space station | /discover/why-not-spin/ | the whole station, momentum shown | /explore/?viewpoint=complete-habitat&overlay=momentum
+{% endquestions %}
 
 These pages explain the physics and engineering of Concordia's systems at city scale, with calculations for each.
 
