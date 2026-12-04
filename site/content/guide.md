@@ -46,6 +46,8 @@ Movement changes with where you are. On the rotor floor you **walk**. Anywhere e
 
 Near Earth, the Moon or the Sun, release the movement keys for a second and the view captures an orbit. Any movement key resumes free flight. The sun, Earth and Moon keep their true apparent sizes: Earth is 1.9 degrees across and the Moon and Sun about 0.5.
 
+A game controller works in every mode. The [controller guide](/controller/) lists every button.
+
 Flying out through a rotor end wall leaves the city. The rotor floor itself is solid.
 
 ## Interface levels
