@@ -1,6 +1,7 @@
 {
   "_": "Atlas rows with no site scene: viewpoint -> shot id (site/shots/views.json). make-atlas-thumbs.mjs cuts public/site/atlas/<viewpoint>.avif from the shot; src/main.ts shows a thumbnail for these rows instead of the glyph tile. Every atlas row needs one: npm run atlas-thumbs:check (gap 1.38).",
   "thumbs": {
+    "aft-service-astronaut": "th-aft-service-astronaut",
     "compute-downlink": "th-compute-downlink",
     "compute-field": "th-compute-field",
     "earth-skyhook-hub": "th-earth-skyhook-hub",

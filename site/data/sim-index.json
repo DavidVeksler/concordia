@@ -808,6 +808,38 @@
       "map": "/map/#vp-spaceport-pier"
     },
     {
+      "id": "lantern-berth",
+      "name": "Guard Berth G1: Lantern",
+      "group": "Spaceport",
+      "purpose": "The response cutter CC-01 Lantern at its permanent berth beside pier P1, from the +z side and the open-port end: bow arms folded, two Patrol cassettes aboard, the gangway to the ventral boarding port, the pier clamps and the cassette rack beyond the bow (docs/specs/cutter-spec.md 10.1).",
+      "location": "space",
+      "chapter": "spaceport"
+    },
+    {
+      "id": "lantern-berth-bow",
+      "name": "Guard Berth G1: Bow Work Face (QA)",
+      "group": "Spaceport",
+      "purpose": "QA: the Lantern from ahead and the -y side, 116 m off: bow work face with the folded arms, cupola, docking ring, the rack beyond.",
+      "location": "space",
+      "chapter": "spaceport"
+    },
+    {
+      "id": "lantern-berth-gangway",
+      "name": "Guard Berth G1: Gangway and Clamps (QA)",
+      "group": "Spaceport",
+      "purpose": "QA: side-on to the water gap between pier truss and hull: the telescoping gangway to the boarding port and the two pier clamps on the ventral lugs.",
+      "location": "space",
+      "chapter": "spaceport"
+    },
+    {
+      "id": "lantern-berth-rack",
+      "name": "Guard Berth G1: Cassette Rack (QA)",
+      "group": "Spaceport",
+      "purpose": "QA: the rack on pier cells 8 to 10 ahead of the bow with six full cassettes and the crane, from the +z side.",
+      "location": "space",
+      "chapter": "spaceport"
+    },
+    {
       "id": "passenger-launcher-interior",
       "name": "Passenger Launcher Interior",
       "group": "Spaceport",

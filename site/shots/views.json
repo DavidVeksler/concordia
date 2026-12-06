@@ -511,5 +511,14 @@
     "ui": "clean",
     "settleMs": 6000,
     "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page (gap 1.54 soak card 6)"
+  },
+  {
+    "id": "th-aft-service-astronaut",
+    "viewpoint": "aft-service-astronaut",
+    "alt": "A suited astronaut floating beside a red-tipped docking guide arm at the aft service port, inspecting its service head against a black sky.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 8000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page; settle covers the eva-hero.glb load"
   }
 ]
