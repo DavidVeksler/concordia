@@ -844,7 +844,7 @@
       "name": "Lantern: Bridge",
       "group": "Spaceport",
       "purpose": "The commander couch on the bridge of CC-01 Lantern: the 2 m tactical table below, pilot and sensors ahead at their consoles, the wraparound screens, six suited crew, orange grab rails. Under thrust down is aft (docs/specs/cutter-spec.md section 9).",
-      "location": "space",
+      "location": "inside",
       "chapter": "spaceport"
     },
     {
@@ -852,7 +852,7 @@
       "name": "Lantern: Bridge from Forward (QA)",
       "group": "Spaceport",
       "purpose": "QA: the deck from its forward rim, looking aft: the commander, engineer, rescue coordinator and drone operator facing us in their helmets, the table, the aft hatch.",
-      "location": "space",
+      "location": "inside",
       "chapter": "spaceport"
     },
     {
@@ -860,7 +860,7 @@
       "name": "Lantern: Bridge from the Engineer Side (QA)",
       "group": "Spaceport",
       "purpose": "QA: from the rescue coordinator side across the deck: pilot and sensors in profile, the tactical table, the engineer console.",
-      "location": "space",
+      "location": "inside",
       "chapter": "spaceport"
     },
     {
