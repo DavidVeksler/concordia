@@ -520,5 +520,32 @@
     "ui": "clean",
     "settleMs": 8000,
     "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page; settle covers the eva-hero.glb load"
+  },
+  {
+    "id": "th-lantern-berth",
+    "viewpoint": "lantern-berth",
+    "alt": "The response cutter Lantern at Guard berth G1 beside pier P1: bow arms folded, two cassettes aboard, the gangway and the cassette rack.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 8000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page; captured by scripts/cutter-bridge-views.mjs for the 2026-12-05 bridge card"
+  },
+  {
+    "id": "th-lantern-bridge",
+    "viewpoint": "lantern-bridge",
+    "alt": "The Lantern's bridge from the commander's couch: the round tactical table, the wraparound screens, suited crew at their stations, orange grab rails.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 8000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page; captured by scripts/cutter-bridge-views.mjs for the 2026-12-05 bridge card"
+  },
+  {
+    "id": "th-lantern-conn",
+    "viewpoint": "lantern-conn",
+    "alt": "The view from the Lantern's conn cupola over the dorsal hull and the berth beyond.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 8000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page; captured by scripts/cutter-bridge-views.mjs for the 2026-12-05 bridge card"
   }
 ]

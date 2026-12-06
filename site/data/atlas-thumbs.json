@@ -1,6 +1,9 @@
 {
   "_": "Atlas rows with no site scene: viewpoint -> shot id (site/shots/views.json). make-atlas-thumbs.mjs cuts public/site/atlas/<viewpoint>.avif from the shot; src/main.ts shows a thumbnail for these rows instead of the glyph tile. Every atlas row needs one: npm run atlas-thumbs:check (gap 1.38).",
   "thumbs": {
+    "lantern-berth": "th-lantern-berth",
+    "lantern-bridge": "th-lantern-bridge",
+    "lantern-conn": "th-lantern-conn",
     "aft-service-astronaut": "th-aft-service-astronaut",
     "compute-downlink": "th-compute-downlink",
     "compute-field": "th-compute-field",
@@ -11,6 +14,7 @@
     "earth-transfer-station": "th-earth-transfer-station",
     "glider-over-city": "th-glider-over-city",
     "glider-take-off": "th-glider-take-off",
+    "lantern-berth": "th-lantern-berth",
     "next-station-yard": "th-next-station-yard",
     "racer-pit": "th-racer-pit",
     "shuttle-a03": "th-shuttle-a03",
@@ -54,6 +58,12 @@
       0.389,
       0.25,
       0.267
+    ],
+    "lantern-berth": [
+      0.28,
+      0.29,
+      0.48,
+      0.51
     ],
     "sat-night-side": [
       0.3125,
