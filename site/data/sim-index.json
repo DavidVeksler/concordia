@@ -864,6 +864,38 @@
       "chapter": "spaceport"
     },
     {
+      "id": "lantern-bridge-high",
+      "name": "Lantern: Bridge from the Ceiling (QA)",
+      "group": "Spaceport",
+      "purpose": "QA: the composition of the trailer shots S131 and S145, from high under the bulkhead looking down at the table and the pilot, sensors and commander couches (card LT9).",
+      "location": "inside",
+      "chapter": "spaceport"
+    },
+    {
+      "id": "lantern-bridge-couch",
+      "name": "Lantern: Pilot Couch Close (QA)",
+      "group": "Spaceport",
+      "purpose": "QA: the pilot acceleration couch and console from behind the commander shoulder: contoured pad, headrest, harness, armrest controllers, the suited pilot, the framed screen (card LT9).",
+      "location": "inside",
+      "chapter": "spaceport"
+    },
+    {
+      "id": "lantern-bridge-side",
+      "name": "Lantern: Pilot Couch in Profile (QA)",
+      "group": "Spaceport",
+      "purpose": "QA: the pilot couch and the suited pilot seen from the right, level, to judge the seat fit, the helmet and the hands on the controllers (card LT9).",
+      "location": "inside",
+      "chapter": "spaceport"
+    },
+    {
+      "id": "lantern-bridge-wall",
+      "name": "Lantern: Bridge Wall and Hatch (QA)",
+      "group": "Spaceport",
+      "purpose": "QA: the aft wall: padded liner between the ribs, conduit, handholds, the pressure hatch and the round port, the drone consoles (card LT9).",
+      "location": "inside",
+      "chapter": "spaceport"
+    },
+    {
       "id": "lantern-conn",
       "name": "Lantern: Conn Cupola",
       "group": "Spaceport",
