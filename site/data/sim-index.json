@@ -808,6 +808,14 @@
       "map": "/map/#vp-spaceport-pier"
     },
     {
+      "id": "lantern-boarding",
+      "name": "Lantern: Boarding Route",
+      "group": "Spaceport",
+      "purpose": "From the east end of the gate hall, float into the P1 trunk. Follow the G1 boarding passage around two bends and through the round hatch into the Lantern bridge.",
+      "location": "inside",
+      "chapter": "spaceport"
+    },
+    {
       "id": "lantern-berth",
       "name": "Guard Berth G1: Lantern",
       "group": "Spaceport",

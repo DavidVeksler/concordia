@@ -16,6 +16,8 @@ Concordia is 21 km long. Four city rotors sit aft, Ehricke (the industrial rotor
 
 {% map "side" %}
 
+Guard berth G1 is beside the spaceport's Pier P1. The boarding route starts inside the gate hall. {% explore viewpoint="lantern-boarding" %}
+
 ## From drum to map {#unroll}
 
 The plan on the drum wall and the flat map below are the same drawing. Lengths along the floor never change as it unrolls, so a lake keeps its shape and every pin keeps its place. Scroll through the animation or press play.

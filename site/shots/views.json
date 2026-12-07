@@ -522,6 +522,15 @@
     "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page; settle covers the eva-hero.glb load"
   },
   {
+    "id": "th-lantern-boarding",
+    "viewpoint": "lantern-boarding",
+    "alt": "The ribbed P1 trunk leads from the spaceport gate hall to the Lantern boarding lock.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 8000,
+    "note": "Atlas thumbnail for the Lantern boarding route."
+  },
+  {
     "id": "th-lantern-berth",
     "viewpoint": "lantern-berth",
     "alt": "The response cutter Lantern at Guard berth G1 beside pier P1: bow arms folded, two cassettes aboard, the gangway and the cassette rack.",

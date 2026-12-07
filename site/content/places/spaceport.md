@@ -68,6 +68,8 @@ After the lounge you ride the lift up and transfer by carousel to the common hal
 
 A 50 m pressurized collar leads from the last gates to the Pier P1 boarding lock. P1's 288 m truss runs alongside its freighter. The two longer cargo piers have their own freight handling route.
 
+Follow the G1 signs from the P1 lock to board the response cutter Lantern. Float through the pier passage and the gangway, then through the round hatch onto the bridge. {% explore viewpoint="lantern-boarding" %}
+
 {% shot "pl-spaceport-pier" "A freighter alongside Pier P1 inside the station’s forward cage." %}
 
 {% shot "sci-shipyard-close" "Nearby, the zero-g shipyard: Meridian 04 held in her capture rings, with tension lines spread to the yard frame." %}
