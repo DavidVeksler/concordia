@@ -22,15 +22,15 @@ map: "#vp-spaceport-hero"
 
 ## A passenger’s next stop
 
-The axial express ends beside the terminal. Step out of the middle car and float straight through the open emergency lock. The concourse runs through the hubs of both lounge wheels and on to the coach gates, courier docks and passenger pier.
+The axial express ends inside the transfer hall, one room 44 m tall with the train's berth in its upper part and the spaceport shuttle's two tubes along its floor. Step out of the middle car and the hall opens below the platform edge. Float 16 m down to the shuttle doors for the gate hall, the freighter at Pier P1 or the response cutter Lantern, or follow the hall into the spindle, which runs through the hubs of both lounge wheels to the coach gates and courier docks.
 
-{% shot "pl-spaceport-hero" "The lounge wheels and compact gate hall meet Pier P1 through a short glazed collar." %}
+{% shot "pl-spaceport-hero" "The lounge wheels and the compact gate hall, with the shuttle's tubes running out along Pier P1." %}
 
 ## What you see
 
-The round lock frames a view into the zero-g concourse. Windows show the station truss and the two wheels, while grab rails and light strips give passengers a reference as they float. The common hall connects local carousel doors for Wheel A and Wheel D. Follow the hall straight through if you're headed to a gate.
+From the platform edge you look down the hall at the shuttle's tubes and their round doors. Grab rails and light strips run along the shell and give passengers a reference as they float, and the arrival bay frames a view out toward Wheel A. At the east end a cone leads into the spindle, with local carousel doors for Wheel A and Wheel D. Follow it straight through if you're headed to a gate.
 
-{% shot "pl-spaceport-terminal" "The zero-g concourse with the axial train visible through its curved side windows." %}
+{% shot "pl-spaceport-terminal" "The transfer hall: the axial train's berth above and the spaceport shuttle's tubes below." %}
 
 ### Two wheels, one gravity ladder
 

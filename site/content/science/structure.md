@@ -45,15 +45,11 @@ Nothing dropped inside a rotor lands faster than 157 m/s, even from the axis. {%
 
 {% widget "wall-cutaway" "A 3D model of the rotor wall loads here when you tap Open. It needs JavaScript; the section drawing above shows the same layers to scale." %}
 
-Each rotor has a public stair down beside a megaframe pier. Walk the one in Tsiolkovsky (Rotor 1) in the simulation, from the pavilion to the window in the liner:
+Each rotor has a public stair down beside a megaframe pier. Walk the one in Tsiolkovsky (Rotor 1) in the simulation, from the pavilion down to the freight way:
 
 {% explore viewpoint="underframe-entrance" label="Pavilion and stair" %}
 {% explore viewpoint="underframe-utility" label="B1 utility deck" %}
 {% explore viewpoint="underframe-transit" label="B2 freight way" %}
-{% explore viewpoint="underframe-pier-root" label="Pier root" %}
-{% explore viewpoint="underframe-root-vessel" label="Tree root vessel" %}
-{% explore viewpoint="underframe-catch-layer" label="Catch layer" %}
-{% explore viewpoint="underframe-liner" label="Liner window" %}
 
 ## The megaframe and its spokes {#the-megaframe}
 

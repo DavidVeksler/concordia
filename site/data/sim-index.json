@@ -637,7 +637,7 @@
       "id": "passenger-terminal",
       "name": "Passenger Spaceport Terminal",
       "group": "Spaceport",
-      "purpose": "Show Concordia passenger arrivals, terminal identity signage, zero-g public infrastructure, and docking views.",
+      "purpose": "The transfer hall: the axial train's berth above, the spaceport shuttle's two tubes below, and the cone into the spindle.",
       "location": "inside",
       "chapter": "spaceport",
       "learnMore": "/places/spaceport/#what-you-see",
@@ -675,7 +675,7 @@
       "id": "spaceport-arrival",
       "name": "Spaceport Arrival Face",
       "group": "Spaceport",
-      "purpose": "The middle-car exit looking through the platform windows toward Wheel A and the port.",
+      "purpose": "The middle-car exit looking out over the platform edge and down the transfer hall to the shuttle stop.",
       "location": "inside",
       "chapter": "spaceport",
       "learnMore": "/places/spaceport/#what-you-see",
@@ -685,7 +685,7 @@
       "id": "spaceport-concourse",
       "name": "Spaceport Concourse A",
       "group": "Spaceport",
-      "purpose": "The inbound gallery and the habitat entry control desks.",
+      "purpose": "The transfer stop under the middle car: the shuttle doors and the platform edge above.",
       "location": "inside",
       "chapter": "spaceport",
       "learnMore": "/places/spaceport/#what-you-see",
@@ -811,7 +811,7 @@
       "id": "lantern-boarding",
       "name": "Lantern: Boarding Route",
       "group": "Spaceport",
-      "purpose": "From the east end of the gate hall, float into the P1 trunk. Follow the G1 boarding passage around two bends and through the round hatch into the Lantern bridge.",
+      "purpose": "In the gate hall at the spaceport shuttle's outbound door. G boards the next pod to the Lantern stop; from its door the spur and gangway lead into the bridge.",
       "location": "inside",
       "chapter": "spaceport"
     },
@@ -1256,14 +1256,6 @@
       "chapter": "neighborhood"
     },
     {
-      "id": "underframe-glass-floor",
-      "name": "Beneath Concordia — Glass Floor",
-      "group": "Underframe",
-      "purpose": "Looking down through the pavilion's glass floor ring into the lit utility deck: chord A, the aisle and the colour-coded mains (spec section 8, stop 2).",
-      "location": "inside",
-      "chapter": "neighborhood"
-    },
-    {
       "id": "underframe-utility",
       "name": "Beneath Concordia — B1 Utility Deck",
       "group": "Underframe",
@@ -1276,54 +1268,6 @@
       "name": "Beneath Concordia — B2 Freight Way",
       "group": "Underframe",
       "purpose": "The B2 walkway beside the freight way, autonomous freight vehicles running the bay (spec section 4, B2).",
-      "location": "inside",
-      "chapter": "neighborhood"
-    },
-    {
-      "id": "underframe-reservoir",
-      "name": "Beneath Concordia — Reservoir",
-      "group": "Underframe",
-      "purpose": "An enclosed service-water reservoir in its structural bay on the transit deck, seen from the freight walkway.",
-      "location": "inside",
-      "chapter": "neighborhood"
-    },
-    {
-      "id": "underframe-pier-root",
-      "name": "Beneath Concordia — Pier Root",
-      "group": "Underframe",
-      "purpose": "The B3 gallery inside a pier: its legs carried down through the decks and flaring into root arms onto chord D (spec section 4, B3).",
-      "location": "inside",
-      "chapter": "neighborhood"
-    },
-    {
-      "id": "underframe-catch-layer",
-      "name": "Beneath Concordia — Catch Layer",
-      "group": "Underframe",
-      "purpose": "The root deck gallery on chord D, the catch layer cut along it and the crush members above (drawn, not sized: U5 is not met).",
-      "location": "inside",
-      "chapter": "neighborhood"
-    },
-    {
-      "id": "underframe-movement-joint",
-      "name": "Beneath Concordia — Movement Joint",
-      "group": "Underframe",
-      "purpose": "The bay line beside the pier where the deck opens about 2.2 m as the ring is pressurised and spun (rotor-wall-derived growthPerBayM).",
-      "location": "inside",
-      "chapter": "neighborhood"
-    },
-    {
-      "id": "underframe-liner",
-      "name": "Beneath Concordia — Liner Window",
-      "group": "Underframe",
-      "purpose": "The foot of the stair core: look down through the framed glass opening in the landing at the 1.2 mm corrugated liner, the pressure boundary (spec section 4, liner).",
-      "location": "inside",
-      "chapter": "neighborhood"
-    },
-    {
-      "id": "underframe-root-vessel",
-      "name": "Beneath Concordia — Tree Root Vessel",
-      "group": "Underframe",
-      "purpose": "A tree's root vessel hanging through the ground deck into the utility deck, the chord A members cut round it (UF3 c).",
       "location": "inside",
       "chapter": "neighborhood"
     },
