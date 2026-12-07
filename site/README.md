@@ -81,7 +81,7 @@ Add `<!-- facts: section N -->` near dense numeric passages so reviewers can tra
 
 ## Generated
 
-`/updates/` (git log, grouped by day, model pills), `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, breadcrumbs, previous/next within a
+`/updates/` (git log, grouped by day, model pills), `/sitemap/` (every indexable page, grouped like the header), `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, breadcrumbs, previous/next within a
 section, hub grids, JSON-LD (WebSite, TechArticle, CollectionPage, BreadcrumbList, DefinedTermSet). The home page (`content/index.md`) gets the hero loop
 (`public/site/media/hero-loop.mp4/.webm` + `hero-poster.webp`, falling back to the `hero` shot, then a gradient; a three-shot loop rebuilt by `node scripts/site/build-hero-loop.mjs` from the raw launch-film frames, shots listed in `site/shots/hero-loop.json`), the guided-tour and free-exploration buttons (`tourMinutes` in `site.config.json`; `{{tourMinutes}}` in a page, and `{{stat:<key>}}` for the model counts of `scripts/site/model-stats.mjs`), the six-questions strip (`{% cards discover %}`) and a "New aboard" block (`{% whatsnew %}`, `site/data/whats-new.json`). The commit changelog lives only at `/updates/`.
 Any shot with `public/site/media/<id>-loop.mp4` (and optional `.webm`) renders as a muted looping `<video>` over its still (the still stays as poster and reduced-motion fallback). Today only `st-district-skyline`: `node scripts/site/build-skyline-loop.mjs` renders it from `scripts/site/skyline-loop.shots.json` (render mode on the R9700) and encodes it.
