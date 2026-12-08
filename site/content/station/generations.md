@@ -53,7 +53,7 @@ By the late 2030s the first stations spun. They are small rings a few hundred me
 
 {% shot "pl-spaceport-lounge" "A descendant of generation 4: at the spaceport a wheel turns at 2 rpm and gives waiting passengers a full 1 g street." %}
 
-{% explore viewpoint="spaceport-lounge" %}
+{% explore viewpoint="spaceport-rim-street" %}
 
 Their descendants still turn at the spaceport, where two counter-rotating wheels spin at 2 rpm and give waiting passengers lunar, Mars and Earth gravity (0.166, 0.38 and 1.00 g) at three radii. The construction rings themselves were towed 200 km out after the fourth rotor reached full spin in 2044, and they now turn at the next build site, where the yards have started the next station.
 

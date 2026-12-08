@@ -634,16 +634,6 @@
       "map": "/map/#vp-shipyard-tank-bay"
     },
     {
-      "id": "passenger-terminal",
-      "name": "Passenger Spaceport Terminal",
-      "group": "Spaceport",
-      "purpose": "The train capsule from the +z platform: the axial train at its berth and, at the middle car, the hatch down the well to the shuttle.",
-      "location": "inside",
-      "chapter": "spaceport",
-      "learnMore": "/places/spaceport/#what-you-see",
-      "map": "/map/#vp-passenger-terminal"
-    },
-    {
       "id": "spaceport-hero",
       "name": "Spaceport: the Gate Flower",
       "group": "Spaceport",
@@ -654,28 +644,10 @@
       "map": "/map/#vp-spaceport-hero"
     },
     {
-      "id": "spaceport-wheel-gap",
-      "name": "Spaceport: Between the Wheels",
-      "group": "Spaceport",
-      "purpose": "Looking down on the 50 m gap between the lounge wheels: the two hub drums face to face, their chevrons pointing opposite ways as they turn against each other at a relative 96 m/s at the rims.",
-      "location": "inside",
-      "chapter": "spaceport",
-      "learnMore": "/places/spaceport/#the-gap",
-      "map": "/map/#vp-spaceport-wheel-gap"
-    },
-    {
-      "id": "spaceport-axial-bay",
-      "name": "Spaceport Axial Bay",
-      "group": "Spaceport",
-      "purpose": "The landside transfer vestibule looking into the green spindle passage.",
-      "location": "inside",
-      "chapter": "spaceport"
-    },
-    {
       "id": "spaceport-arrival",
-      "name": "Spaceport Arrival Face",
+      "name": "Spaceport: Train Arrival",
       "group": "Spaceport",
-      "purpose": "The middle-car exit looking along the +z platform toward the arrival bay window.",
+      "purpose": "The axial express at its port berth, seen from the platform. G at the middle car boards the train back toward the habitat; the hatch beside it leads down to the shuttle.",
       "location": "inside",
       "chapter": "spaceport",
       "learnMore": "/places/spaceport/#what-you-see",
@@ -683,33 +655,23 @@
     },
     {
       "id": "spaceport-concourse",
-      "name": "Spaceport Concourse A",
+      "name": "Spaceport: the Shuttle Stop",
       "group": "Spaceport",
-      "purpose": "The transfer stop under the middle car: the shuttle doors and the platform edge above.",
+      "purpose": "The stop under the train: G at the round door rides the spaceport shuttle to the wheels, the gates or pier P1.",
       "location": "inside",
       "chapter": "spaceport",
       "learnMore": "/places/spaceport/#what-you-see",
       "map": "/map/#vp-spaceport-concourse"
     },
     {
-      "id": "spaceport-gate",
-      "name": "Spaceport Gate A03",
+      "id": "spaceport-axial-bay",
+      "name": "Spaceport: the Axis Corridor",
       "group": "Spaceport",
-      "purpose": "A gate seen from inside the gate hall: the gate board and the queue, then the round neck out to the collar, the boarding bridge and a docked passenger craft.",
+      "purpose": "The narrow corridor on the station axis: handlines to pull along, the two shuttle tubes and, between the wheels, glass on both sides.",
       "location": "inside",
       "chapter": "spaceport",
       "learnMore": "/places/spaceport/#what-you-see",
-      "map": "/map/#vp-spaceport-gate"
-    },
-    {
-      "id": "spaceport-lounge",
-      "name": "Spaceport Rotating Lounges",
-      "group": "Spaceport",
-      "purpose": "Stand in the departures lounge of wheel D at full gravity: the deck, the tables and planters, the vault and the windows on the gap, the street rising ahead.",
-      "location": "inside",
-      "chapter": "spaceport",
-      "learnMore": "/places/spaceport/#the-street-that-curves-up",
-      "map": "/map/#vp-spaceport-lounge"
+      "map": "/map/#vp-spaceport-axial-bay"
     },
     {
       "id": "spaceport-rim-street",
@@ -732,6 +694,62 @@
       "map": "/map/#vp-spaceport-star-floor"
     },
     {
+      "id": "spaceport-wheel-gap",
+      "name": "Spaceport: Between the Wheels",
+      "group": "Spaceport",
+      "purpose": "Looking down on the 50 m gap between the lounge wheels: the two hub drums face to face, their chevrons pointing opposite ways as they turn against each other at a relative 96 m/s at the rims.",
+      "location": "inside",
+      "chapter": "spaceport",
+      "learnMore": "/places/spaceport/#the-gap",
+      "map": "/map/#vp-spaceport-wheel-gap"
+    },
+    {
+      "id": "passenger-terminal",
+      "name": "Spaceport: the Gate Hall Terminal",
+      "group": "Spaceport",
+      "purpose": "The one wide room of the port: duty-free and dining bays round the wall, the coach gates and small-craft ports, and the shuttle running through the middle.",
+      "location": "inside",
+      "chapter": "spaceport",
+      "learnMore": "/places/spaceport/#what-you-see",
+      "map": "/map/#vp-passenger-terminal"
+    },
+    {
+      "id": "spaceport-gate",
+      "name": "Spaceport: Gate A03",
+      "group": "Spaceport",
+      "purpose": "A coach gate from inside the gate hall: the queue, the gate board and the round neck out to the docked passenger craft.",
+      "location": "inside",
+      "chapter": "spaceport",
+      "learnMore": "/places/spaceport/#what-you-see",
+      "map": "/map/#vp-spaceport-gate"
+    },
+    {
+      "id": "spaceport-pier",
+      "name": "Spaceport: Pier P1",
+      "group": "Spaceport",
+      "purpose": "Pier P1 on the station axis: the shuttle tubes in its truss, the cutter Lantern on one side and a freighter on the other.",
+      "location": "space",
+      "chapter": "spaceport",
+      "learnMore": "/places/spaceport/#piers-and-the-propellant-farm",
+      "map": "/map/#vp-spaceport-pier"
+    },
+    {
+      "id": "spaceport-lounge",
+      "name": "Spaceport Rotating Lounges",
+      "group": "Spaceport",
+      "purpose": "Stand in the departures lounge of wheel D at full gravity: the deck, the tables and planters, the vault and the windows on the gap, the street rising ahead.",
+      "location": "inside",
+      "chapter": "spaceport"
+    },
+    {
+      "id": "spaceport-luna-ring",
+      "name": "Spaceport: the Luna Ring",
+      "group": "Spaceport",
+      "purpose": "The hub ring of wheel D at 0.166 g (lunar gravity): the floor curving up ahead like a bowl, the windows on both sides, the stair to the carousel door overhead.",
+      "location": "inside",
+      "chapter": "spaceport"
+    },
+    {
       "id": "spaceport-spoke-lift",
       "name": "Spaceport: the Spoke Lift",
       "group": "Spaceport",
@@ -748,44 +766,10 @@
       "chapter": "spaceport"
     },
     {
-      "id": "spaceport-luna-ring",
-      "name": "Spaceport: the Luna Ring",
-      "group": "Spaceport",
-      "purpose": "The hub ring of wheel D at 0.166 g (lunar gravity): the floor curving up ahead like a bowl, the windows on both sides, the stair to the carousel door overhead.",
-      "location": "inside",
-      "chapter": "spaceport",
-      "learnMore": "/places/spaceport/#two-wheels-one-gravity-ladder",
-      "map": "/map/#vp-spaceport-luna-ring"
-    },
-    {
       "id": "spaceport-carousel",
       "name": "Spaceport: the Carousel Chamber",
       "group": "Spaceport",
       "purpose": "Inside a carousel chamber at wheel D, where a visitor is spun up or down between the stationary spindle and the wheel in 60 s at under 0.01 g. G at a carousel portal in the common hall boards it.",
-      "location": "inside",
-      "chapter": "spaceport"
-    },
-    {
-      "id": "spaceport-terminus",
-      "name": "Spaceport: the Terminus Drum",
-      "group": "Spaceport",
-      "purpose": "Alongside the axial express at its stationary port berth. G at the middle car boards the train toward the habitat.",
-      "location": "inside",
-      "chapter": "spaceport"
-    },
-    {
-      "id": "spaceport-rim-street-a",
-      "name": "Spaceport: the Rising Street, Wheel A",
-      "group": "Spaceport",
-      "purpose": "The deck of wheel A, the arrivals wheel, at 1 g looking spinward: the same street as wheel D, spinning the other way.",
-      "location": "inside",
-      "chapter": "spaceport"
-    },
-    {
-      "id": "spaceport-gate-hall",
-      "name": "Spaceport: the Gate Hall",
-      "group": "Spaceport",
-      "purpose": "The gate hall from its west cap: the handlines and net rings, the checkpoint ring, the round necks to the gates at the cross cells and the trunk door at the far end, then the apron.",
       "location": "inside",
       "chapter": "spaceport"
     },
@@ -796,16 +780,6 @@
       "purpose": "Outside, aft of the gate hall: the tug cradles of the apron and the racer dock R1 above them. B opens the vehicle picker near R1.",
       "location": "space",
       "chapter": "spaceport"
-    },
-    {
-      "id": "spaceport-pier",
-      "name": "Spaceport External Pier",
-      "group": "Spaceport",
-      "purpose": "Pier P1 on the station axis with a freighter alongside, tugs and the passenger trunk behind it.",
-      "location": "space",
-      "chapter": "spaceport",
-      "learnMore": "/places/spaceport/#piers-and-the-propellant-farm",
-      "map": "/map/#vp-spaceport-pier"
     },
     {
       "id": "spaceport-freighter-access",
@@ -4253,8 +4227,8 @@
       "title": "Comfort lounges",
       "blurb": "Two counter-rotating wheels turn at 2 rpm, 460 m across. Their decks give full Earth gravity for restaurants and quiet rooms; the hubs give lunar gravity.",
       "href": "/places/spaceport/#how-it-works-in-brief",
-      "map": "/map/#vp-spaceport-lounge",
-      "viewpoint": "spaceport-lounge",
+      "map": "/map/#vp-spaceport-rim-street",
+      "viewpoint": "spaceport-rim-street",
       "zones": [
         "spaceport"
       ],
@@ -4273,8 +4247,8 @@
       "title": "Comfort lounges",
       "blurb": "Two counter-rotating wheels turn at 2 rpm, 460 m across. Their decks give full Earth gravity for restaurants and quiet rooms; the hubs give lunar gravity.",
       "href": "/places/spaceport/#how-it-works-in-brief",
-      "map": "/map/#vp-spaceport-lounge",
-      "viewpoint": "spaceport-lounge",
+      "map": "/map/#vp-spaceport-rim-street",
+      "viewpoint": "spaceport-rim-street",
       "zones": [
         "spaceport"
       ],
@@ -4290,8 +4264,8 @@
     {
       "id": "arrival-face",
       "group": "arrival-face",
-      "title": "Arrival face",
-      "blurb": "The arrival face reads WELCOME TO CONCORDIA. Beyond it the axis hall runs to the wheels, where health, customs and security stand in full gravity.",
+      "title": "Train arrival",
+      "blurb": "The axial express ends here in its own capsule. A hatch in the platform leads down to the shuttle, which runs the axis corridor to the wheels and the gates.",
       "href": "/places/spaceport/#what-you-see",
       "map": "/map/#vp-spaceport-arrival",
       "viewpoint": "spaceport-arrival",
@@ -4299,7 +4273,7 @@
         "spaceport"
       ],
       "rangeM": [
-        20,
+        10,
         800
       ],
       "priority": 2

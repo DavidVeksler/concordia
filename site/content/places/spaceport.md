@@ -11,7 +11,7 @@ spec:
   - "counter-rotating lounge wheels at 2 rpm"
   - "wheel deck, 223.6 m from the axis"
   - "coach berths, A01 to A04"
-updated: 2026-11-28
+updated: 2026-12-07
 related:
   - /places/shipyard/
   - /places/axis-and-spine/
@@ -28,9 +28,19 @@ The axial express ends in its own narrow capsule. Under the middle car a hatch i
 
 ## What you see
 
-From the platform edge you look down the hall at the shuttle's tubes and their round doors. Grab rails and light strips run along the shell and give passengers a reference as they float, and the arrival bay frames a view out toward Wheel A. At the east end a cone leads into the spindle, with local carousel doors for Wheel A and Wheel D. Follow it straight through if you're headed to a gate.
+The express stands beside its platform with the car windows lit. Below it, at the foot of the well, round doors open into the shuttle's pods.
 
-{% shot "pl-spaceport-terminal" "The train capsule over the transfer well, with the axis corridor and the shuttle's tubes below." %}
+{% shot "sc-spaceport-arrival" "The axial express at its port berth, beside the platform." %}
+
+{% shot "sc-spaceport-concourse" "A shuttle door at the stop under the train." %}
+
+East of the stop the corridor narrows the port to what a passenger needs: the shuttle's two tubes, four handlines and room to fly over and under them. Fins branch off to the carousel doors of Wheel A and Wheel D, and between the wheels both flanks are glass.
+
+{% shot "sc-spaceport-axial-bay" "The axis corridor, with the shuttle's tubes along its middle." %}
+
+The corridor opens into the gate hall, 38 m across. It is the terminal: departure and arrival boards at the entrance, duty-free and dining bays round the wall, and gates at both ends.
+
+{% shot "pl-spaceport-terminal" "The gate hall terminal: shop and dining bays round the wall, in zero g." %}
 
 ### Two wheels, one gravity ladder
 
@@ -62,7 +72,7 @@ The two wheels turn against each other 50 m apart, at a relative 96 m/s at their
 
 ### Gates and coaches
 
-After the lounge you ride the lift up and transfer by carousel to the common hall. Its last 140 m serve four coach berths, A01 to A04, and four courier docks, S1 to S4. Round necks connect the hall to the berth frames. Coaches approach through the open port, stop over the berth and slide radially inward. A tug tows Earth-bound coaches to the launch sled on the hull. Moon flights depart on their own thrusters.
+After the lounge you ride the lift up, transfer by carousel to the corridor and go on to the gate hall. It serves four coach berths, A01 to A04, and four courier docks, S1 to S4. Round necks connect the hall to the berth frames. Coaches approach through the open port, stop over the berth and slide radially inward. A tug tows Earth-bound coaches to the launch sled on the hull. Moon flights depart on their own thrusters.
 
 ### Piers and the propellant farm
 
@@ -116,7 +126,7 @@ The propellant farm begins about 11,420 m along the station, at least 355 m outs
 
 ## Visit
 
-{% explore viewpoint="spaceport-hero" %} {% explore viewpoint="passenger-terminal" %} {% explore viewpoint="spaceport-luna-ring" %} {% explore viewpoint="spaceport-rim-street" %} {% explore viewpoint="spaceport-star-floor" %} {% explore viewpoint="spaceport-wheel-gap" %} {% explore viewpoint="spaceport-gate" %} {% explore viewpoint="spaceport-pier" %}
+{% explore viewpoint="spaceport-hero" %} {% explore viewpoint="spaceport-arrival" %} {% explore viewpoint="spaceport-concourse" %} {% explore viewpoint="spaceport-axial-bay" %} {% explore viewpoint="passenger-terminal" %} {% explore viewpoint="spaceport-rim-street" %} {% explore viewpoint="spaceport-star-floor" %} {% explore viewpoint="spaceport-wheel-gap" %} {% explore viewpoint="spaceport-gate" %} {% explore viewpoint="spaceport-pier" %}
 
 ## Nearby
 

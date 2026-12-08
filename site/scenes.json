@@ -378,39 +378,39 @@
     "shot": "sc-metro-lift-arbor"
   },
   {
-    "viewpoint": "passenger-terminal",
-    "title": "Spaceport axis hall",
-    "blurb": "The zero-g arrival hall on the station axis. Shops on the deck, riders on the handlines and the spindle opening at the far end are the first look at Concordia for visiting passengers.",
-    "shot": "sc-passenger-terminal"
-  },
-  {
     "viewpoint": "spaceport-arrival",
-    "title": "Head of the axis hall",
-    "blurb": "Looking back along the axis hall to the arch where the express arrives: the WELCOME TO CONCORDIA board, ribs, handline lamps and net rings, with the first shops on the deck.",
+    "title": "Train arrival",
+    "blurb": "The axial express at its port berth: lit cars beside the platform, and a hatch at the middle car that leads down to the spaceport shuttle.",
     "shot": "sc-spaceport-arrival"
   },
   {
     "viewpoint": "spaceport-concourse",
-    "title": "Axis hall, east end",
-    "blurb": "The far end of the axis hall, where handline riders drift toward the spindle and the two lounge wheels beyond it.",
+    "title": "The shuttle stop",
+    "blurb": "The foot of the transfer well, 18 m below the train: a round shuttle door, a pod behind the glass and signs for the wheels, the gates and pier P1.",
     "shot": "sc-spaceport-concourse"
+  },
+  {
+    "viewpoint": "spaceport-axial-bay",
+    "title": "The axis corridor",
+    "blurb": "A corridor 16 m across on the station axis. Four handlines run past the two shuttle tubes, with glass on both sides between the lounge wheels.",
+    "shot": "sc-spaceport-axial-bay"
+  },
+  {
+    "viewpoint": "passenger-terminal",
+    "title": "The gate hall terminal",
+    "blurb": "The one wide room of the spaceport: duty-free and dining bays round the wall, handlines through the middle and gates at both ends, all in zero g.",
+    "shot": "sc-passenger-terminal"
   },
   {
     "viewpoint": "spaceport-gate",
     "title": "Gate A03",
-    "blurb": "Gate A03 in the gate hall: the boarding board and plate beside the neck, travellers waiting in zero g, and the round neck running 31 m out to the docked coach. Coach berths A01 to A04 sit at the points of a cross.",
+    "blurb": "Gate A03 in the gate hall: travellers waiting in zero g beside the round neck that runs 31 m out to the docked coach. Coach berths A01 to A04 sit at the points of a cross.",
     "shot": "sc-spaceport-gate"
   },
   {
-    "viewpoint": "spaceport-lounge",
-    "title": "Wheel D lounge",
-    "blurb": "The departures lounge on the 1 g deck of wheel D: restaurants and shops along a street that climbs into the vault.",
-    "shot": "sc-spaceport-lounge"
-  },
-  {
     "viewpoint": "spaceport-pier",
-    "title": "External pier",
-    "blurb": "Pier P1 on the outer face of the end bulkhead, with a freighter alongside, tugs working and the axial aperture beyond.",
+    "title": "Pier P1",
+    "blurb": "Pier P1 on the station axis: the shuttle tubes in its truss, the response cutter Lantern on one side and a freighter on the other.",
     "shot": "sc-spaceport-pier"
   },
   {
@@ -430,12 +430,6 @@
     "title": "The Star Floor",
     "blurb": "A glazed bay in the deck of wheel D. Look down through the bronze mullions into space; the wheel turns once every 30 seconds, so the view keeps moving.",
     "shot": "sc-spaceport-star-floor"
-  },
-  {
-    "viewpoint": "spaceport-luna-ring",
-    "title": "The lunar ring",
-    "blurb": "The hub ring at 0.166 g. The floor curves up on both sides, a stair leads down toward the deck, and a dropped coin lands 29.7 cm from where you let go.",
-    "shot": "sc-spaceport-luna-ring"
   },
   {
     "viewpoint": "spaceport-wheel-gap",

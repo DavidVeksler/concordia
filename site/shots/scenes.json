@@ -424,7 +424,7 @@
   {
     "id": "sc-passenger-terminal",
     "viewpoint": "passenger-terminal",
-    "alt": "The axis hall of the spaceport in zero g: shops on the deck, riders on the handlines and the spindle opening ahead.",
+    "alt": "The gate hall in zero g: shop and dining bays round the curved wall, handlines and floating travellers, with the shuttle tubes overhead.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -433,7 +433,7 @@
   {
     "id": "sc-spaceport-arrival",
     "viewpoint": "spaceport-arrival",
-    "alt": "The axis hall looking back at the WELCOME TO CONCORDIA board over the arch, past handlines, net rings and riders.",
+    "alt": "The train platform on the station axis with the axial express berthed beside it, its car windows lit.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -442,7 +442,16 @@
   {
     "id": "sc-spaceport-concourse",
     "viewpoint": "spaceport-concourse",
-    "alt": "The east end of the axis hall: ribs, handline riders and the round opening that leads to the lounge wheels.",
+    "alt": "A spaceport shuttle door and pod behind glass, under a Spaceport Shuttle sign.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-spaceport-axial-bay",
+    "viewpoint": "spaceport-axial-bay",
+    "alt": "The narrow axis corridor: two shuttle tubes along its middle, handlines overhead and glazed flanks ahead.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -451,16 +460,7 @@
   {
     "id": "sc-spaceport-gate",
     "viewpoint": "spaceport-gate",
-    "alt": "Gate A03 and its round neck: the boarding board and plate, travellers waiting beside them and the long neck out to the docked coach.",
-    "overlay": null,
-    "ui": "clean",
-    "settleMs": 4000,
-    "note": "scene atlas"
-  },
-  {
-    "id": "sc-spaceport-lounge",
-    "viewpoint": "spaceport-lounge",
-    "alt": "The departures lounge on the 1 g deck of wheel D: tables, lamps and travellers along a street that rises into the vault.",
+    "alt": "A round gate neck in the wall of the gate hall, running out to a docked coach, with travellers waiting around it.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -469,7 +469,7 @@
   {
     "id": "sc-spaceport-pier",
     "viewpoint": "spaceport-pier",
-    "alt": "A long truss pier on the outside of the end face with a freighter and tugs alongside.",
+    "alt": "Pier P1 from outside: a long truss with the cutter Lantern on the near side and a loaded freighter beyond.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
