@@ -9,7 +9,7 @@ hero: gm-glider-cockpit
 ctaViewpoint: glider-take-off
 ctaLabel: Start with the glider · 3D
 schema: WebPage
-updated: 2026-11-22
+updated: 2026-12-07
 related:
   - /science/gliding/
   - /science/racing/
@@ -21,6 +21,8 @@ related:
 ## Four ways to move through Concordia {#vehicles}
 
 <nav class="games-index" aria-label="Vehicles"><a href="#glider">Glider</a><a href="#racer">Rocket racer</a><a href="#shuttle">Concordia shuttle</a><a href="#roadster">Roadster</a><a href="#controls">Controls</a></nav>
+
+<p class="game-actions"><a class="btn btn--primary btn--lg" href="/explore/?mode=explore&viewpoint=residential-street&garage=open">Open the vehicle hangar · 3D</a></p>
 
 {% facts %}
 120 kg | the glider with its pilot, on a 16 m² wing | design
@@ -79,7 +81,7 @@ Two ways out:
 
 <p class="game-actions"><a class="btn btn--primary" href="/explore/?viewpoint=shuttle-a03">Fly from the dock · 3D</a><a class="btn" href="/explore/?viewpoint=shuttle-rail">Launch from the rail</a><a class="btn btn--ghost" href="/science/getting-there/">The real trip to Earth</a></p>
 
-At the dock or the rail, press B to launch. From anywhere in Space mode, B opens the vehicle picker: 1 for the racer, 2 for the shuttle at the dock, 3 for the shuttle on the rail.
+At the dock or the rail, press B to launch. From anywhere in Space mode, B opens the vehicle hangar: 1 for the racer, 2 for the shuttle at the dock, 3 for the shuttle on the rail.
 
 ## Roadster: a sports car on a spinning floor {#roadster}
 
@@ -100,7 +102,7 @@ What to try:
 
 <p class="game-actions"><a class="btn btn--primary" href="/explore/?mode=explore&roadster=drive">Take the Roadster out · 3D</a><a class="btn btn--ghost" href="/science/driving/">Why speed changes your weight</a></p>
 
-Four bays hold two cars each, on the hero street, at Brook Park and on two points of the ring arterials, and more are parked along the streets. Walk up to one and press G to get in; G again when nearly stopped gets you out. From anywhere, B opens the vehicle picker and 5 puts you in the nearest car.
+Four bays hold two cars each, on the hero street, at Brook Park and on two points of the ring arterials, and more are parked along the streets. Walk up to one and press G to get in; G again when nearly stopped gets you out. From anywhere, B opens the vehicle hangar and 5 puts you in the nearest car.
 
 ## Six toys {#toys}
 
@@ -133,7 +135,7 @@ The racer and the shuttle share one layout. The glider flies like a small aircra
 | R | drop the ball | hold to relaunch |
 | T | assisted / manual | assisted / manual |
 | Y | cockpit / chase view | cockpit / chase view |
-| B | board or stow | launch, or open the picker |
+| B | board or stow | launch, or open the hangar |
 
 The Roadster uses W and S to accelerate and brake, A and D to steer, Space for the handbrake, Shift for launch mode, E for traction thrust, T for assisted or manual, Y to change view, O for headlights and G to get in or out.
 
