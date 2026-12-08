@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "seed": 20261006,
   "cityHashes": {
     "rotor0": "69e94f71a0951c9d",
     "rotor0_buildings": "a2eef4fa3525d62c",
     "rotor0_props": "917b37eff6e627c4",
     "rotor0_frontage": "7357f597d289cd61",
-    "rotor0_greenery": "f6e586e106fb03d4",
+    "rotor0_greenery": "d03654b09584243e",
     "rotor0_water": "8e70baaa457a93f5",
-    "rotor0_planting": "45f3c83b04f3a7d9",
+    "rotor0_planting": "8658b041aefcaa08",
     "rotor0_activityVerts": "1a8631b4a5f4effd",
     "rotor0_activityRoutes": "4aafc84cee28786c",
     "rotor0_activity": "2963c918c4e86007",
@@ -81,7 +81,7 @@
     "rotor3_elevatedTrees": "29ddbe0d9747af74"
   },
   "buildings": 46003,
-  "groundTrees": 417184,
+  "groundTrees": 417182,
   "elevatedTrees": 39352,
-  "trees": 456536
+  "trees": 456534
 }
