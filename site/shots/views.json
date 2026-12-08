@@ -459,6 +459,24 @@
     "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page; settle covers the eva-hero.glb load"
   },
   {
+    "id": "th-spaceport-freighter-access",
+    "viewpoint": "spaceport-freighter-access",
+    "alt": "The glazed access tube from the spaceport shuttle ends at the freighter transfer hatch on pier P1.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 8000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
+  },
+  {
+    "id": "th-spaceport-freighter-bridge",
+    "viewpoint": "spaceport-freighter-bridge",
+    "alt": "The freighter's flight deck, with cargo and navigation screens round the conn.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 8000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
+  },
+  {
     "id": "th-lantern-boarding",
     "viewpoint": "lantern-boarding",
     "alt": "The ribbed P1 trunk leads from the spaceport gate hall to the Lantern boarding lock.",
