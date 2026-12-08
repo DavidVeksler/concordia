@@ -22,7 +22,7 @@ map: "#vp-spaceport-hero"
 
 ## A passenger’s next stop
 
-The axial express ends inside the transfer hall, one room 44 m tall with the train's berth in its upper part and the spaceport shuttle's two tubes along its floor. Step out of the middle car and the hall opens below the platform edge. Float 16 m down to the shuttle doors for the gate hall, the freighter at Pier P1 or the response cutter Lantern, or follow the hall into the spindle, which runs through the hubs of both lounge wheels to the coach gates and courier docks.
+The axial express ends in its own narrow capsule. Under the middle car a hatch in each platform opens into a short well, and below it runs the axis corridor, 16 m across, with the spaceport shuttle's two tubes along its middle. Float 18 m down to the shuttle doors for the wheels, the gates, the freighter at Pier P1 or the response cutter Lantern, or pull yourself along the corridor's handlines past the hubs of both lounge wheels to the gate hall, the one wide room on the axis.
 
 {% shot "pl-spaceport-hero" "The lounge wheels and the compact gate hall, with the shuttle's tubes running out along Pier P1." %}
 
@@ -30,7 +30,7 @@ The axial express ends inside the transfer hall, one room 44 m tall with the tra
 
 From the platform edge you look down the hall at the shuttle's tubes and their round doors. Grab rails and light strips run along the shell and give passengers a reference as they float, and the arrival bay frames a view out toward Wheel A. At the east end a cone leads into the spindle, with local carousel doors for Wheel A and Wheel D. Follow it straight through if you're headed to a gate.
 
-{% shot "pl-spaceport-terminal" "The transfer hall: the axial train's berth above and the spaceport shuttle's tubes below." %}
+{% shot "pl-spaceport-terminal" "The train capsule over the transfer well, with the axis corridor and the shuttle's tubes below." %}
 
 ### Two wheels, one gravity ladder
 

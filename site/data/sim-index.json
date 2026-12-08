@@ -904,6 +904,14 @@
       "chapter": "spaceport"
     },
     {
+      "id": "lantern-bridge-windows",
+      "name": "Lantern: Exterior Camera Displays (QA)",
+      "group": "Spaceport",
+      "purpose": "QA: both exterior camera displays and their bezels above the aft stations.",
+      "location": "inside",
+      "chapter": "spaceport"
+    },
+    {
       "id": "lantern-conn",
       "name": "Lantern: Conn Cupola",
       "group": "Spaceport",
