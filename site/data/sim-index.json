@@ -109,6 +109,30 @@
       "chapter": "neighborhood"
     },
     {
+      "id": "verdure-birds",
+      "name": "Arbor Brook: Grove Birds (QA)",
+      "group": "Residential",
+      "purpose": "Verdure card VD4: the glen grove of Arbor Brook at 07:30 local, a pair of songbirds hopping in the grass under the trees 3.5 m away, the glen path and the grove behind. Capture view with no site page (scripts/park-birds-views.mjs --from 75768 --plan, view glen-hop-0, places it).",
+      "location": "inside",
+      "chapter": "neighborhood"
+    },
+    {
+      "id": "verdure-park-ground",
+      "name": "Arbor Brook: Meadow Ground at 0.5 m (QA)",
+      "group": "Residential",
+      "purpose": "Verdure card VD3: the meadow lawn of the brook park from 0.5 m, looking downstream, for the near ground kit (tufts, clover, wildflowers). Capture view with no site page (scripts/verdure-ground-views.mjs park-lawn-05).",
+      "location": "inside",
+      "chapter": "neighborhood"
+    },
+    {
+      "id": "verdure-brook-bank",
+      "name": "Arbor Brook: Bank at 0.5 m (QA)",
+      "group": "Residential",
+      "purpose": "Verdure card VD3: the meadow reach bank of Arbor Brook from 0.5 m along the water, for the bank planting (waterline stones, reeds, yellow flag iris). Capture view with no site page (scripts/verdure-ground-views.mjs brook-bank-05).",
+      "location": "inside",
+      "chapter": "neighborhood"
+    },
+    {
       "id": "district-skyline",
       "name": "District Skyline",
       "group": "Residential",
@@ -1539,7 +1563,7 @@
       "id": "racer-pit",
       "name": "Racer Dock (R1)",
       "group": "Racer",
-      "purpose": "The two-seat racer on its level launch table on the spaceport apron (about 10,285 m along the spine, 205 m above the axis), with the ready room, lock tower, boarding gangway, umbilical arms and latches it launches from; it lifts off the dock and leaves through the forward port. Press B, then 1, to launch.",
+      "purpose": "The two-seat racer on its level launch table on the spaceport apron (about 10,285 m along the spine, 205 m above the axis), with the ready room, lock tower, boarding gangway, umbilical arms and latches it launches from; it lifts off the dock and leaves through the forward port. Press B, then 3, to launch.",
       "location": "space",
       "chapter": "exterior"
     },
@@ -1547,7 +1571,7 @@
       "id": "shuttle-a03",
       "name": "Shuttle Dock (Gate A03)",
       "group": "Shuttle",
-      "purpose": "The Concordia shuttle at its berth on gate A03 of the passenger spaceport, nose to the terminal. B then 2 launches it: the arms open, the stack backs out onto the outbound lane and turns, and the controls are yours (docs/specs/flyable-shuttle-spec.md).",
+      "purpose": "The Concordia shuttle at its berth on gate A03 of the passenger spaceport, nose to the terminal. B then 7 launches it: the arms open, the stack backs out onto the outbound lane and turns, and the controls are yours (docs/specs/flyable-shuttle-spec.md).",
       "location": "space",
       "chapter": "exterior"
     },
@@ -1555,7 +1579,7 @@
       "id": "shuttle-rail",
       "name": "Shuttle Launch Rail (Sled)",
       "group": "Shuttle",
-      "purpose": "The Concordia shuttle on the mass-driver sled at the staging point of the launch rail. B then 3 launches it at 1.5 g to the release speed; the controls are yours at the end of the rail (docs/specs/flyable-shuttle-spec.md).",
+      "purpose": "The Concordia shuttle on the mass-driver sled at the staging point of the launch rail. B then 9 launches it at 1.5 g to the release speed; the controls are yours at the end of the rail (docs/specs/flyable-shuttle-spec.md).",
       "location": "space",
       "chapter": "exterior"
     },
@@ -1911,7 +1935,7 @@
       "id": "utility-tug-skin-rail",
       "name": "Utility Tug: Aft Skin Inspection",
       "group": "Utility Tug",
-      "purpose": "A clamped, station-powered carriage starts near the axis and reaches the rotor-skin inspection gap from the aft end. B then 7 boards; T inspects and R returns.",
+      "purpose": "A clamped, station-powered carriage starts near the axis and reaches the rotor-skin inspection gap from the aft end. B then 4 boards; T inspects and R returns.",
       "location": "inside",
       "chapter": "axisTransfer"
     },
@@ -1919,7 +1943,7 @@
       "id": "utility-tug-spine",
       "name": "Utility Tug: Spine Service Dock",
       "group": "Utility Tug",
-      "purpose": "A pressurised zero-gravity inspection dock beside the axial express. B then 7 boards.",
+      "purpose": "A pressurised zero-gravity inspection dock beside the axial express. B then 4 boards.",
       "location": "inside",
       "chapter": "axisTransfer"
     },
@@ -1927,7 +1951,7 @@
       "id": "utility-tug-dock",
       "name": "Utility Tug: Terrace Dock",
       "group": "Utility Tug",
-      "purpose": "The utility tug waits on its dock on rotor 1's terrace deck, 246 m up the end wall beside the helipad: B then 7 boards it, Space lifts off, T flies a route through an oculus to a sky stop or the hub.",
+      "purpose": "The utility tug waits on its dock on rotor 1's terrace deck, 246 m up the end wall beside the helipad: B then 4 boards it, Space lifts off, T flies a route through an oculus to a sky stop or the hub.",
       "location": "inside",
       "chapter": "ascender"
     },
@@ -1935,7 +1959,7 @@
       "id": "utility-tug-upper",
       "name": "Utility Tug: Upper Frame Dock",
       "group": "Utility Tug",
-      "purpose": "A launch pad on the megaframe beside an ascender sky stop. B then 7 boards.",
+      "purpose": "A launch pad on the megaframe beside an ascender sky stop. B then 4 boards.",
       "location": "inside",
       "chapter": "ascender"
     },
