@@ -808,6 +808,22 @@
       "map": "/map/#vp-spaceport-pier"
     },
     {
+      "id": "spaceport-freighter-access",
+      "name": "Freighter: Bay 3 Access Tube",
+      "group": "Spaceport",
+      "purpose": "The return-line shuttle spur at Pier P1. G at the transfer hatch boards the freighter.",
+      "location": "inside",
+      "chapter": "spaceport"
+    },
+    {
+      "id": "spaceport-freighter-bridge",
+      "name": "Freighter: Bridge",
+      "group": "Spaceport",
+      "purpose": "The freighter’s flight deck. G flies the ship at the conn or returns to the access tube at the aft hatch.",
+      "location": "inside",
+      "chapter": "spaceport"
+    },
+    {
       "id": "lantern-boarding",
       "name": "Lantern: Boarding Route",
       "group": "Spaceport",
