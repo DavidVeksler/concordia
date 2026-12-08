@@ -55,7 +55,7 @@ David Veksler designed it and directs the work. AI coding agents write much of t
 
 ## Film {#film}
 
-A 2 minute 40 second film of the guided tour, in 4K: [watch on YouTube](https://www.youtube.com/watch?v=3KhoQ9hV94o). There is no voice-over.
+A 3 minute film of the guided tour, in 1440p: [watch on YouTube](https://www.youtube.com/watch?v=3KhoQ9hV94o). There is no voice-over. More films, from the vehicles to the Lantern drill, are on [the channel](https://www.youtube.com/@DavidVeksler).
 
 ## Images {#images}
 

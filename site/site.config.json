@@ -15,8 +15,8 @@
   },
   "summary": "Concordia is the first fifth-generation space habitat: four rotating cities, a partial-gravity industrial rotor, a shipyard and a spaceport strung along a 21 km axis at the Earth-Moon L5 region, home to about 400,000 people and built for a million. This site is its visitor guide and engineering primer, written as if it were 2045, with a live three-dimensional simulation you can walk through. The physics is real and the numbers come from the project's engineering specification; the 2045 history is a speculative design.",
   "follow": {
-    "note": "Follow links (growth G16, links only). youtube: the channel URL, empty until David sets it (the YouTube link then opens the film).",
-    "youtube": "",
+    "note": "Follow links (growth G16, links only). youtube: the channel URL (set 2026-12-07); film: the trailer embedded on the home page.",
+    "youtube": "https://www.youtube.com/@DavidVeksler",
     "film": "3KhoQ9hV94o",
     "x": "https://x.com/HeroicLife",
     "xHandle": "@HeroicLife",
