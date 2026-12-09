@@ -101,7 +101,7 @@
   {"id":"spaceport-concourse","href":"/explore/?viewpoint=spaceport-concourse","section":"side","x":697.9,"y":169.9,"xM":9747,"yM":4,"heightM":0,"g":0},
   {"id":"spaceport-axial-bay","href":"/explore/?viewpoint=spaceport-axial-bay","section":"side","x":702.8,"y":169.8,"xM":9893,"yM":6,"heightM":0,"g":0},
   {"id":"passenger-terminal","href":"/explore/?viewpoint=passenger-terminal","section":"side","x":709,"y":170.3,"xM":10078,"yM":-8,"heightM":0,"g":0},
-  {"id":"spaceport-gate","href":"/explore/?viewpoint=spaceport-gate","section":"side","x":708.7,"y":170.2,"xM":10071,"yM":-6,"heightM":0,"g":0},
+  {"id":"spaceport-gate","href":"/explore/?viewpoint=spaceport-gate","section":"side","x":708.4,"y":170.2,"xM":10062,"yM":-7,"heightM":0,"g":0},
   {"id":"spaceport-pier","href":"/explore/?viewpoint=spaceport-pier","section":"side","x":714.1,"y":166.8,"xM":10232,"yM":95,"heightM":0,"g":0},
   {"id":"spaceport-hero","href":"/explore/?viewpoint=spaceport-hero","section":"side","x":720.4,"y":170,"xM":10420,"yM":0,"heightM":0,"g":0},
   {"id":"spaceport-rim-street","href":"/explore/?viewpoint=spaceport-rim-street","section":"side","x":705.2,"y":174.6,"xM":9965,"yM":-137,"heightM":0,"g":0},

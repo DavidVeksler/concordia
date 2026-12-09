@@ -38,7 +38,7 @@ East of the stop the corridor narrows the port to what a passenger needs: the sh
 
 {% shot "sc-spaceport-axial-bay" "The axis corridor, with the shuttle's tubes along its middle." %}
 
-The corridor opens into the gate hall, 38 m across. It is the terminal: departure and arrival boards at the entrance, duty-free and dining bays round the wall, and gates at both ends.
+The corridor opens into the gate hall, 38 m across, the place for the last twenty minutes. It is laid out like a clock, so you can read it from the entrance: you wait at the top, on padded perches under a ceiling picture of a galaxy cluster; you look out through the glass at the sides; you arrive along blue handlines on the lower right and leave along amber ones on the lower left; and you buy at the bottom, where rounded counters hand over what you ordered on the wheel, a drink in a sealed pouch or a bento box. In zero g nothing is sold that could spill or crumble, and everyone holds something: a line, a rail, a perch or a foot loop. One board at the entrance lists the departures and arrivals.
 
 {% shot "pl-spaceport-terminal" "The gate hall terminal: shop and dining bays round the wall, in zero g." %}
 
@@ -52,7 +52,7 @@ You enter by a **carousel**. A chamber at the stationary end is boarded at rest 
 
 ### The street that curves up
 
-The deck is a street 1.4 km round, inside a tube 24 m high. The street follows the inside of the wheel and curves upward ahead. Fifty metres ahead the floor is 5.6 m above your feet, and a hundred metres ahead it is 22 m up, so the street climbs into the vault in front of you and the people walking it seem to hang above. Shops, restaurants, a family area, security and the boarding hall line the deck. Sleeping cabins sit below it in the keel.
+The deck is a street 1.4 km round, inside a tube 24 m high. The street follows the inside of the wheel and curves upward ahead. Fifty metres ahead the floor is 5.6 m above your feet, and a hundred metres ahead it is 22 m up, so the street climbs into the vault in front of you and the people walking it seem to hang above. Each wheel has six sectors, one for each spoke, and each lift door on the lunar ring is signed with the one sector it goes to. Wheel A is for arriving and staying: the arrivals hall, health checks, customs, a hotel lobby, the hotel and a recovery clinic for people coming back from low gravity. Wheel D is for leaving and eating: the departures hall, a market, a food hall and restaurants, the Star Floor, a lounge for long voyages and the crew base. Two terraces run along both sides of each street, with dining and rooms above the shops, and they stop at every spoke for a tall bay of windows that looks out at the other wheel. Sleeping cabins sit below the street in the keel, inside the shield and without windows.
 
 {% shot "sc-spaceport-rim-street" "Wheel D's deck looking spinward: the street rising into the vault, with travellers walking in 1 g." %}
 
@@ -72,7 +72,11 @@ The two wheels turn against each other 50 m apart, at a relative 96 m/s at their
 
 ### Gates and coaches
 
-After the lounge you ride the lift up, transfer by carousel to the corridor and go on to the gate hall. It serves four coach berths, A01 to A04, and four courier docks, S1 to S4. Round necks connect the hall to the berth frames. Coaches approach through the open port, stop over the berth and slide radially inward. A tug tows Earth-bound coaches to the launch sled on the hull. Moon flights depart on their own thrusters.
+After the lounge you ride the lift up, transfer by carousel to the corridor and go on to the gate hall. It serves four coach berths, A01 to A04, and four courier docks, S1 to S4. Round necks connect the hall to the berth frames, and each coach neck is its waiting room: 88 perches along its 31 m in three boarding groups, with the coach in view through the port at the end. The courier necks are small lounges where an officer clears you at your couch. Coaches approach through the open port, stop over the berth and slide radially inward. A tug tows Earth-bound coaches to the launch sled on the hull. Moon flights depart on their own thrusters.
+
+### Bags and freight
+
+You never carry a bag through the port. You drop it at your rotor's axis station, where you are also screened, and it travels the freight way to the hold. Containers come through the cargo piers to a freight house in the drum at the end of the spine, with its own track and locks; bags, mail and medicine run to the gate hall on a sealed locker line along the keel. Goods and people never share a door.
 
 ### Piers and the propellant farm
 
@@ -102,6 +106,8 @@ The port is stationary and weightless where ships dock, and rotating only where 
 0.38 g | Mars landing, 85 m out
 0.166 g | lunar hub ring, 37 m out
 4 | coach berths, A01 to A04
+10,000 | passenger movements a day at the design population
+2 | terraces along each wheel's street
 50 m | pressure collar to the P1 boarding lock
 {% endfacts %}
 
@@ -126,7 +132,7 @@ The propellant farm begins about 11,420 m along the station, at least 355 m outs
 
 ## Visit
 
-{% explore viewpoint="spaceport-hero" %} {% explore viewpoint="spaceport-arrival" %} {% explore viewpoint="spaceport-concourse" %} {% explore viewpoint="spaceport-axial-bay" %} {% explore viewpoint="passenger-terminal" %} {% explore viewpoint="spaceport-rim-street" %} {% explore viewpoint="spaceport-star-floor" %} {% explore viewpoint="spaceport-wheel-gap" %} {% explore viewpoint="spaceport-gate" %} {% explore viewpoint="spaceport-pier" %}
+{% explore viewpoint="spaceport-hero" %} {% explore viewpoint="spaceport-arrival" %} {% explore viewpoint="spaceport-concourse" %} {% explore viewpoint="spaceport-axial-bay" %} {% explore viewpoint="passenger-terminal" %} {% explore viewpoint="spaceport-rim-street" %} {% explore viewpoint="spaceport-star-floor" %} {% explore viewpoint="spaceport-wheel-gap" %} {% explore viewpoint="spaceport-gate" %} {% explore viewpoint="spaceport-lounge" %} {% explore viewpoint="spaceport-pier" %}
 
 ## Nearby
 

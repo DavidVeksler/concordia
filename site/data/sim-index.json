@@ -731,17 +731,33 @@
       "id": "passenger-terminal",
       "name": "Spaceport: the Gate Hall Terminal",
       "group": "Spaceport",
-      "purpose": "The one wide room of the port: duty-free and dining bays round the wall, the coach gates and small-craft ports, and the shuttle running through the middle.",
+      "purpose": "The one wide room of the port, laid out as a clock: perches on the crown, the glazed flanks, the blue arriving lines and the amber departing lines on the lower sides, the market pods in the keel, the coach gates and small-craft ports, and the shuttle running through the middle.",
       "location": "inside",
       "chapter": "spaceport",
       "learnMore": "/places/spaceport/#what-you-see",
       "map": "/map/#vp-passenger-terminal"
     },
     {
+      "id": "spaceport-gate-hall",
+      "name": "Spaceport: the gate hall clock plan",
+      "group": "Spaceport",
+      "purpose": "QA (interior programme IP1): down the gate hall from the west plaza: perches on the crown, the market in the keel, the blue and amber lines on their sides, the flanks clear.",
+      "location": "inside",
+      "chapter": "spaceport"
+    },
+    {
+      "id": "spaceport-gate-neck",
+      "name": "Spaceport: down the A03 neck",
+      "group": "Spaceport",
+      "purpose": "QA (interior programme IP2): the earlier spaceport-gate composition, straight down the A03 neck from the hall: the holdroom perches in their three boarding groups and the coach beyond.",
+      "location": "inside",
+      "chapter": "spaceport"
+    },
+    {
       "id": "spaceport-gate",
       "name": "Spaceport: Gate A03",
       "group": "Spaceport",
-      "purpose": "A coach gate from inside the gate hall: the queue, the gate board and the round neck out to the docked passenger craft.",
+      "purpose": "A coach gate from the keel side of the coach ring: the A03 neck as its holdroom, perches in three boarding groups out to the docked coach, and the market pods on the keel.",
       "location": "inside",
       "chapter": "spaceport",
       "learnMore": "/places/spaceport/#what-you-see",
@@ -761,7 +777,47 @@
       "id": "spaceport-lounge",
       "name": "Spaceport Rotating Lounges",
       "group": "Spaceport",
-      "purpose": "Stand in the departures lounge of wheel D at full gravity: the deck, the tables and planters, the vault and the windows on the gap, the street rising ahead.",
+      "purpose": "Stand in sector D3, the table, of wheel D at full gravity: the tables and planters under the first terrace, the suites above, the vault and its mural, the street rising ahead.",
+      "location": "inside",
+      "chapter": "spaceport"
+    },
+    {
+      "id": "spaceport-freight-house",
+      "name": "Spaceport: the freight house",
+      "group": "Spaceport",
+      "purpose": "QA (interior programme IP7): inside the freight house under the cargo line in the terminus drum: the container racking and stacker cranes, the rooms on the floor, the receiving shafts.",
+      "location": "inside",
+      "chapter": "spaceport"
+    },
+    {
+      "id": "spaceport-a-cabins",
+      "name": "Spaceport: Wheel A walk-in cabins (A5)",
+      "group": "Spaceport",
+      "purpose": "QA (interior programme IP6): the hotel sector of wheel A: three walk-in day cabins under the first terrace, their doors open on the street. Walk in.",
+      "location": "inside",
+      "chapter": "spaceport"
+    },
+    {
+      "id": "spaceport-a-health",
+      "name": "Spaceport: Wheel A health (A2)",
+      "group": "Spaceport",
+      "purpose": "QA (interior programme IP6): sector A2, health: screening and isolation suites.",
+      "location": "inside",
+      "chapter": "spaceport"
+    },
+    {
+      "id": "spaceport-d-market",
+      "name": "Spaceport: Wheel D market (D2)",
+      "group": "Spaceport",
+      "purpose": "QA (interior programme IP5): sector D2, the market, from just past its spoke-foot bay: shops under the first terrace, suites above.",
+      "location": "inside",
+      "chapter": "spaceport"
+    },
+    {
+      "id": "spaceport-d-crew",
+      "name": "Spaceport: Wheel D crew base (D6)",
+      "group": "Spaceport",
+      "purpose": "QA (interior programme IP5): sector D6, crew and operations: briefing, then the crew bunks.",
       "location": "inside",
       "chapter": "spaceport"
     },
