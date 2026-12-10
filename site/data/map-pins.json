@@ -139,7 +139,7 @@
   {"id":"aft-thruster-ring","href":"/explore/?viewpoint=aft-thruster-ring","section":"off","edge":"aft","xM":-10900,"radiusM":2566},
   {"id":"aft-observatory-exterior","href":"/explore/?viewpoint=aft-observatory-exterior","section":"off","edge":"aft","xM":-11160,"radiusM":274},
   {"id":"aft-observatory-interior","href":"/explore/?viewpoint=aft-observatory-interior","section":"off","edge":"aft","xM":-10874,"radiusM":210},
-  {"id":"post-launch-home","href":"/explore/?viewpoint=post-launch-home","section":"off","edge":"out","xM":0,"radiusM":30806},
+  {"id":"post-launch-home","href":"/explore/?viewpoint=post-launch-home","section":"off","edge":"forward","xM":13789,"radiusM":11570},
   {"id":"earth-moon-context","href":"/explore/?viewpoint=earth-moon-context","section":"off","edge":"out","xM":-8730,"radiusM":33889},
   {"id":"look-market-gardens","href":"/explore/?viewpoint=look-market-gardens","section":"rotor-3","x":6300,"y":2050,"s":4800,"u":0,"heightM":250,"g":0.899},
   {"id":"look-lake-boats","href":"/explore/?viewpoint=look-lake-boats","section":"rotor-2","x":4150,"y":2200,"s":2650,"u":-150,"heightM":30,"g":0.987},

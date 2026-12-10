@@ -894,6 +894,14 @@
       "chapter": "spaceport"
     },
     {
+      "id": "lantern-berth-tele",
+      "name": "Guard Berth G1: Lantern, Long Lens",
+      "group": "Spaceport",
+      "purpose": "The Lantern at berth G1 through a 25 degree lens from 240 m, the pier truss and the port behind it, side-lit (phase 66).",
+      "location": "space",
+      "chapter": "spaceport"
+    },
+    {
       "id": "lantern-berth-bow",
       "name": "Guard Berth G1: Bow Work Face (QA)",
       "group": "Spaceport",
@@ -1081,7 +1089,15 @@
       "id": "exterior-intro",
       "name": "Exterior Hero — Complete Habitat",
       "group": "Exterior",
-      "purpose": "Opening composition with the entire habitat, Earth, and Moon in view.",
+      "purpose": "Opening composition: low over the sunlit hull beside a rotor belt, the shell running out of frame toward the Earth.",
+      "location": "space",
+      "chapter": "exterior"
+    },
+    {
+      "id": "exterior-intro-wide",
+      "name": "Exterior QA — Opening, Whole Station (before XR2)",
+      "group": "Exterior",
+      "purpose": "The opening pose before the exterior realism pass: the entire habitat centred on black from 35.9 km, Earth and Moon in view.",
       "location": "space",
       "chapter": "exterior"
     },
@@ -1405,7 +1421,7 @@
       "id": "sat-fleet-hero",
       "name": "Satellite Fleet — Opening Shot",
       "group": "Exterior",
-      "purpose": "The opening-shot camera (the exterior-intro pose) with the fleet around the station; V2 is in frame, P1 is not (see sat-fleet-hero-p1).",
+      "purpose": "Platform V2 in the foreground, 500 m off, with the station 21 km beyond it: its sunshade, the drum and the cage (XR2; P1 is in sat-fleet-hero-p1).",
       "location": "space",
       "chapter": "exterior"
     },
@@ -1413,7 +1429,7 @@
       "id": "sat-fleet-hero-p1",
       "name": "Satellite Fleet — Opening Shot With P1",
       "group": "Exterior",
-      "purpose": "The opening-shot position turned toward P1 so that the station and the power platform share the frame, at a flash of the P1 bus strobe (docs/37 SAT16).",
+      "purpose": "Power platform P1 in the foreground, its array edge within 500 m, with the aft face of the station beyond, at a flash of the P1 bus strobe (docs/37 SAT16; XR2).",
       "location": "space",
       "chapter": "exterior"
     },
