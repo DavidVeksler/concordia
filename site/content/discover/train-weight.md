@@ -3,11 +3,11 @@ title: "Ride a train that changes your weight"
 h1: "Ride a train that changes your weight"
 question: Can a train change your weight?
 discover: true
-description: "On Concordia the ring metro changes how much you weigh. Ride against the spin at 100 km/h and you drop to 0.66 g; ride with it and you gain a third. See the Coriolis effect in a train car."
+description: "Ride Concordia’s ring metro and feel about 33% lighter against the spin and 35% heavier with it than on the platform. Try the interactive gravity calculator."
 lead: "On Concordia the ring metro changes how much you weigh without changing where you stand. Ride against the spin at 100 km/h and you weigh 0.66 g. Ride with it at 90 km/h and you weigh 1.33 g."
 hero: jr-metro
 order: 2
-updated: 2026-10-13
+updated: 2026-12-10
 related:
   - /science/moving-around/
   - /science/artificial-gravity/
@@ -22,7 +22,7 @@ More
 Less
 The same
 ---
-Less. Standing on the platform you weigh 0.98 g. Against the spin at 100 km/h you weigh 0.66 g, a third lighter, so a 70 kg rider feels like 46 kg.
+Less. Standing on the platform you weigh 0.98 g. Against the spin at 100 km/h you weigh 0.66 g, about 33% lighter than on the platform. A 70 kg rider feels as heavy as a 46 kg person on Earth.
 {% endpredict %}
 
 ## Observe
@@ -39,7 +39,7 @@ Weight is the push of the floor, and the floor pushes you around a circle. How h
 
 The effect has a name, the {% term "Coriolis effect" %}, and a size: 2ωv, which is 3.5 m/s² or 0.36 g at 100 km/h. A small term in v²/r gives some of it back. The axial lines run along the spin axis instead of around it, so they do not change your speed around the circle and you weigh 0.98 g on all of them. {% basis "design" %}
 
-The chosen speeds limit the change in apparent weight. Rings run 100 km/h antispinward and 90 km/h spinward, so riders get a lighter ride one way and a heavier one the other, never more than a third off. {% basis "design" %}
+Compared with standing on the platform, riders feel about 33% lighter against the spin at 100 km/h and 35% heavier with it at 90 km/h. The spinward load is 1.33 g, below the 1.35 g design cap. {% basis "design" %}
 
 {% deeper "The weight equation" %}
 A rider at rail radius r moves at v along the ring, with the floor turning at ω.
