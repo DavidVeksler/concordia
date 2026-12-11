@@ -1138,6 +1138,22 @@
       "chapter": "exterior"
     },
     {
+      "id": "exterior-spaceport-tower",
+      "name": "Exterior QA: Approach Control Tower",
+      "group": "Exterior",
+      "purpose": "The approach control tower on the port frame from 200 m forward of it, inside the ring: the glazed cab on its stem, lit, looking out along the approach (docs/specs/constant-bearing-models-spec.md M3).",
+      "location": "space",
+      "chapter": "exterior"
+    },
+    {
+      "id": "exterior-spaceport-tower-far",
+      "name": "Exterior QA: Control Tower from 2 km",
+      "group": "Exterior",
+      "purpose": "The control tower from 2 km forward of the port: it should read as the place that watches (docs/specs/constant-bearing-models-spec.md M3).",
+      "location": "space",
+      "chapter": "exterior"
+    },
+    {
       "id": "exterior-port-frame",
       "name": "Exterior QA: Open Port Frame",
       "group": "Exterior",
