@@ -1,31 +1,31 @@
 {
   "rotor-1-tex.webp": {
     "svg": "rotor-1.svg",
-    "svgSha": "a300082bb45c",
+    "svgSha": "d401be33146b",
     "width": 4096,
     "height": 652,
-    "bytes": 207206,
+    "bytes": 207256,
     "quality": 86
   },
   "rotor-2-tex.webp": {
     "svg": "rotor-2.svg",
-    "svgSha": "41d0bfab469a",
+    "svgSha": "e1ed3d64b85f",
     "width": 4096,
     "height": 652,
-    "bytes": 214494,
+    "bytes": 214570,
     "quality": 86
   },
   "rotor-3-tex.webp": {
     "svg": "rotor-3.svg",
-    "svgSha": "0f838eb6ddfa",
+    "svgSha": "7d4e0c417c3e",
     "width": 4096,
     "height": 652,
-    "bytes": 219380,
+    "bytes": 219528,
     "quality": 86
   },
   "rotor-4-tex.webp": {
     "svg": "rotor-4.svg",
-    "svgSha": "1273320fa269",
+    "svgSha": "064e7c3ac720",
     "width": 4096,
     "height": 652,
     "bytes": 219890,

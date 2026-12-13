@@ -862,6 +862,22 @@
       "chapter": "spaceport"
     },
     {
+      "id": "spaceport-tower-access",
+      "name": "P1 Control Tower Lift",
+      "group": "Spaceport",
+      "purpose": "From the outbound shuttle door, follow the glazed spur to the lift. G rides to approach control.",
+      "location": "inside",
+      "chapter": "spaceport"
+    },
+    {
+      "id": "spaceport-control-room",
+      "name": "P1 Approach Control",
+      "group": "Spaceport",
+      "purpose": "Behind the control desks above the pier. G returns to the shuttle spur.",
+      "location": "inside",
+      "chapter": "spaceport"
+    },
+    {
       "id": "spaceport-freighter-access",
       "name": "Freighter: Bay 3 Access Tube",
       "group": "Spaceport",
@@ -1141,7 +1157,7 @@
       "id": "exterior-spaceport-tower",
       "name": "Exterior QA: Approach Control Tower",
       "group": "Exterior",
-      "purpose": "The approach control tower on the port frame from 200 m forward of it, inside the ring: the glazed cab on its stem, lit, looking out along the approach (docs/specs/constant-bearing-models-spec.md M3).",
+      "purpose": "The approach control tower on P1 from the forward quarter: the glazed cab on its stem, lit, looking out along the approach (docs/specs/constant-bearing-models-spec.md M3).",
       "location": "space",
       "chapter": "exterior"
     },
