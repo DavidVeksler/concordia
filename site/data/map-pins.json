@@ -118,7 +118,7 @@
   {"id":"exterior-port-frame","href":"/explore/?viewpoint=exterior-port-frame","section":"off","edge":"forward","xM":16000,"radiusM":2358},
   {"id":"exterior-yard-through-cage","href":"/explore/?viewpoint=exterior-yard-through-cage","section":"side","x":642.7,"y":251.2,"xM":8100,"yM":-2426,"heightM":0,"g":0},
   {"id":"exterior-25km-silhouette","href":"/explore/?viewpoint=exterior-25km-silhouette","section":"off","edge":"forward","xM":16000,"radiusM":28133},
-  {"id":"exterior-propellant-farm","href":"/explore/?viewpoint=exterior-propellant-farm","section":"off","edge":"forward","xM":13300,"radiusM":2667},
+  {"id":"exterior-propellant-farm","href":"/explore/?viewpoint=exterior-propellant-farm","section":"side","x":733.1,"y":237.6,"xM":10800,"yM":-2020,"heightM":0,"g":0},
   {"id":"radiator-field","href":"/explore/?viewpoint=radiator-field","section":"side","x":364.8,"y":72.6,"xM":-200,"yM":2908,"heightM":0,"g":0},
   {"id":"comms-dish-station","href":"/explore/?viewpoint=comms-dish-station","section":"side","x":130.5,"y":73,"xM":-7200,"yM":2898,"heightM":0,"g":0},
   {"id":"defence-forward-battery","href":"/explore/?viewpoint=defence-forward-battery","section":"side","x":707.3,"y":149.7,"xM":10028,"yM":606,"heightM":0,"g":0},
