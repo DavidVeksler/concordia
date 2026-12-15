@@ -242,7 +242,7 @@
   {
     "id": "pl-spaceport-terminal",
     "viewpoint": "passenger-terminal",
-    "alt": "The gate hall terminal in zero g: duty-free and dining bays round the wall, handlines and travellers, with the shuttle tubes overhead.",
+    "alt": "The gate hall in zero g: duty-free and pharmacy pick-up kiosks, service masts, strapped luggage and travellers on handlines under the shuttle tubes.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -269,7 +269,7 @@
   {
     "id": "pl-propellant-farm",
     "viewpoint": "exterior-propellant-farm",
-    "alt": "Foil spheres and storable tanks of the propellant farm sit under sunshades with radiators and transfer lines, outside the station body.",
+    "alt": "The propellant farm under its work lights: two white storage tanks and four gold spheres behind round sunshades, inside the dark port frame.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -350,7 +350,7 @@
   {
     "id": "pl-capital-exchange",
     "viewpoint": "capital-exchange",
-    "alt": "A domed stone market hall behind a columned portico with a name board, across a plaza in the dense civic quarter of Noordung.",
+    "alt": "A domed stone market hall with a name board over its arched portico, across a street with a blossom tree in Noordung.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,

@@ -11,7 +11,7 @@
   {
     "id": "sc-groundside-park",
     "viewpoint": "groundside-park",
-    "alt": "A grassy lakeside park with a path to the water, low housing on both sides and the distant city curving up.",
+    "alt": "A lakeside park with a pale path between blossom trees and the distant city curving up beyond the water.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -101,7 +101,7 @@
   {
     "id": "sc-end-wall-terrace",
     "viewpoint": "end-wall-terrace",
-    "alt": "A terrace on a tall wall with a balustrade, trailing vines, a glazed hall and a train track above the city.",
+    "alt": "A terrace on a tall wall of windows, with a balustrade, clipped hedges and trailing vines high above the city.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -424,7 +424,7 @@
   {
     "id": "sc-passenger-terminal",
     "viewpoint": "passenger-terminal",
-    "alt": "The gate hall in zero g: shop and dining bays round the curved wall, handlines and floating travellers, with the shuttle tubes overhead.",
+    "alt": "The gate hall in zero g: pick-up kiosks, service masts, strapped luggage and travellers on handlines under the shuttle tubes.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -622,7 +622,7 @@
   {
     "id": "sc-exterior-propellant-farm",
     "viewpoint": "exterior-propellant-farm",
-    "alt": "A cluster of foil-covered spherical tanks with sunshades, radiators and transfer lines on the outer face.",
+    "alt": "Two white storage tanks and four gold foil spheres behind round sunshades, lit by work lights inside a dark truss frame.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,

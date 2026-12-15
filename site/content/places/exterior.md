@@ -48,7 +48,7 @@ Four sites guard the station: two forward and two aft. Radar fences, an 85 m tra
 
 Seven craft fly free of the hull. P1 is a tethered solar farm 7 km aft. P2 and P3 are formation-flying power platforms that send power by a microwave link. V1 and V2 are volatiles depots. R1 is the Earth relay and S1 is the forward sentinel. The overlay shows them: {% explore viewpoint="complete-habitat" overlay="satellites" label="Satellites overlay" %}
 
-{% shot "sci-exterior-intro" "Concordia from a distance with the Moon at upper right. Seven craft fly free of the hull, from the tethered solar farm to the Earth relay." %}
+{% shot "sci-exterior-intro" "Concordia from ahead of the open port frame. The arrays at right are part of the compute field, which flies free of the hull." %}
 
 ## Key numbers
 

@@ -220,7 +220,7 @@
   {
     "id": "sci-exterior-intro",
     "viewpoint": "exterior-intro",
-    "alt": "Concordia from a distance with the Moon at upper right and small satellites flying free of the hull.",
+    "alt": "Concordia seen from ahead of its open port frame, the spine running back into the hull and solar arrays flying free at right.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -274,7 +274,7 @@
   {
     "id": "sci-park-noon",
     "viewpoint": "groundside-park",
-    "alt": "A lakeside park at noon: bright grass, a pale path and the far side of the city overhead in full light.",
+    "alt": "A lakeside park at noon: lawn, blossom trees, a pale path and the far side of the city overhead.",
     "overlay": null,
     "skytime": 12,
     "ui": "clean",

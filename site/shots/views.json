@@ -2,7 +2,7 @@
   {
     "id": "sc-rotor2-civic-street",
     "viewpoint": "rotor2-civic-street",
-    "alt": "A paved street with a stately stone frontage on the left, a green square ahead and a tower district on the horizon.",
+    "alt": "An open green lawn edged with blossom trees, with a lake and the far side of the city curving up beyond.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -11,7 +11,7 @@
   {
     "id": "sc-rotor2-lakeshore",
     "viewpoint": "rotor2-lakeshore",
-    "alt": "A lakeside promenade with reeds and a bench at the water and the plan of the upper city hanging overhead.",
+    "alt": "A lakeside promenade with reeds and a jetty, sailboats on the water and the city climbing the curve behind.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -20,7 +20,7 @@
   {
     "id": "sc-rotor2-crowned-towers",
     "viewpoint": "rotor2-crowned-towers",
-    "alt": "Copper-crowned towers and spires seen from above, with megaframe ribs and the far side of the curved world beyond.",
+    "alt": "Stone towers with stepped and gabled crowns seen from above, with megaframe ribs and the far side of the curved world beyond.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -38,7 +38,7 @@
   {
     "id": "sc-rotor3-lakeside-promenade",
     "viewpoint": "rotor3-lakeside-promenade",
-    "alt": "A lakeside path with a resident walking, towers across the water and the upper city overhead.",
+    "alt": "Open lake water ringed by blossom trees, with lift towers and the upper city rising beyond.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -56,7 +56,7 @@
   {
     "id": "sc-rotor4-core-canyon",
     "viewpoint": "rotor4-core-canyon",
-    "alt": "A narrow street between tall arched stone frontages running into the dense center of a district.",
+    "alt": "A lawn and street under a dense row of plane trees, with stone frontages and pink blossom behind them.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -101,7 +101,7 @@
   {
     "id": "sc-capital-exchange",
     "viewpoint": "capital-exchange",
-    "alt": "A domed stone market hall behind a columned portico with a name board, across a plaza in a dense civic quarter.",
+    "alt": "A domed stone market hall with a name board over its arched portico, across a street in a dense civic quarter.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -146,7 +146,7 @@
   {
     "id": "ms-lakeside-promenade",
     "viewpoint": "rotor3-lakeside-promenade",
-    "alt": "A resident stands on a lakeside path beside reeds and open water while the upper city rises overhead, towers hanging over the far shore.",
+    "alt": "Open lake water ringed by blossom trees, with lift towers and the curved city rising beyond the far shore.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -155,7 +155,7 @@
   {
     "id": "ms-lakeshore",
     "viewpoint": "rotor2-lakeshore",
-    "alt": "Reeds and a shingle shore in the foreground, a calm lake beyond, and the curved upper city with its lift towers filling the sky overhead.",
+    "alt": "Reeds and a jetty at a stone shore, sailboats on a calm lake, and the curved city with its lift towers rising behind.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -335,7 +335,7 @@
   {
     "id": "sc-look-airship",
     "viewpoint": "look-airship",
-    "alt": "A cream and yellow airship in the air above parks, lakes and the megaframe piers of the first rotor.",
+    "alt": "A maroon and cream airship in the air above parks, lakes and the megaframe piers of the first rotor.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 6000,
@@ -443,7 +443,7 @@
   {
     "id": "th-lantern-conn",
     "viewpoint": "lantern-conn",
-    "alt": "The view from the Lantern's conn cupola over the dorsal hull and the berth beyond.",
+    "alt": "The Lantern's conn cupola at its berth: a docking display at left and the spaceport control tower beyond the glass.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 8000,

@@ -6,7 +6,7 @@
     "overlay": null,
     "ui": "clean",
     "settleMs": 5000,
-    "fovScale": 0.45,
+    "fovScale": 0.9,
     "note": "share preview only (growth G3): sc-aft-end-far framed tighter"
   },
   {
@@ -26,7 +26,7 @@
     "overlay": null,
     "ui": "clean",
     "settleMs": 5000,
-    "fovScale": 0.45,
+    "fovScale": 0.9,
     "note": "share preview only (growth G3): sc-post-launch-home framed tighter"
   },
   {

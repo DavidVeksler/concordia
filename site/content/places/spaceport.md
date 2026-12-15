@@ -40,7 +40,7 @@ East of the stop the corridor narrows the port to what a passenger needs: the sh
 
 The corridor opens into the gate hall, 38 m across, the place for the last twenty minutes. It is laid out like a clock, so you can read it from the entrance: you wait at the top, on padded perches under a ceiling picture of a galaxy cluster; you look out through the glass at the sides; you arrive along blue handlines on the lower right and leave along amber ones on the lower left; and you buy at the bottom, where rounded counters hand over what you ordered on the wheel, a drink in a sealed pouch or a bento box. In zero g nothing is sold that could spill or crumble, and everyone holds something: a line, a rail, a perch or a foot loop. One board at the entrance lists the departures and arrivals.
 
-{% shot "pl-spaceport-terminal" "The gate hall terminal: shop and dining bays round the wall, in zero g." %}
+{% shot "pl-spaceport-terminal" "The gate hall in zero g: travellers pull along handlines past the pick-up kiosks, and luggage rides strapped to racks on the wall." %}
 
 ### Two wheels, one gravity ladder
 
@@ -88,9 +88,9 @@ Follow the G1 signs from the P1 lock to board the response cutter Lantern. Float
 
 {% shot "sci-shipyard-close" "Nearby, the zero-g shipyard: Meridian 04 held in her capture rings, with tension lines spread to the yard frame." %}
 
-Beyond the piers, outside the station body, is the propellant farm: two liquid hydrogen spheres, two liquid oxygen spheres and two storable-propellant cylinders under sunshades, with cryocoolers that re-liquefy the boil-off. It sits clear of the approach lane and well away from the city's pressure vessels, so a tank failure cannot reach a home.
+Out past the piers' roots, in an open bay of the port frame, is the propellant farm: two liquid hydrogen spheres, two liquid oxygen spheres and two storable-propellant cylinders under sunshades, with cryocoolers that re-liquefy the boil-off. It sits clear of the approach lane and well away from the city's pressure vessels, so a tank failure cannot reach a home.
 
-{% shot "pl-propellant-farm" "Foil spheres and storable tanks of the propellant farm under sunshades, with radiators and transfer lines." %}
+{% shot "pl-propellant-farm" "The propellant farm in the port frame. The white tanks hold storable propellant; the four discs are sunshades that keep the Sun off the gold cryogenic spheres behind them, which are lit by work lights." %}
 
 ## How it works in brief
 
@@ -125,7 +125,7 @@ The carousel has eight chambers of 24 people. A 60 s ramp keeps the sideways pus
 
 The express stops at station x 9,750 m. The coach bank sits at x 10,075 m and the courier bank at x 10,163 m. P1 begins at x 10,230 m. A coach approaches along a corridor 400 m from the axis, then closes radially to the berth frame mouth at 137 m. Its collar sits 52 m from the axis.
 
-The propellant farm begins about 11,420 m along the station, at least 355 m outside the 1,500 m approach cylinder and about 1.4 km beyond the nearest defence battery. The farm holds spheres of 16 m radius (hydrogen) and 12 m radius (oxygen), and cylinders of 6 m radius.
+The propellant farm stands inside the depth of the port frame, 10,370 to 10,470 m along the station and at least 1,950 m from the axis, so it is clear of the 1,500 m approach cylinder and 2.2 km from the nearest forward defence battery. The farm holds spheres of 16 m radius (hydrogen) and 12 m radius (oxygen), and cylinders of 6 m radius.
 {% enddeeper %}
 
 <!-- facts: Spaceport section and the propellant farm -->

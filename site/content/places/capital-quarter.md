@@ -20,7 +20,7 @@ related:
 map: "#vp-capital-exchange"
 ---
 
-## The Exchange and its plaza
+## The Exchange and its quarter
 
 {% shot "art-capital" "An image-to-image material and lighting study of the Exchange, using its actual Three.js view as the reference. Charter Hall and the Court occupy separate sites." %}
 
@@ -34,11 +34,11 @@ Three halls stand out. Each has a name board over its portico, set in capitals, 
 
 ## The Exchange
 
-A domed market hall behind a portico, with a colonnade on its own plaza. Energy and compute for the whole station are priced and traded here. Concordia sells energy and computing capacity from its solar platforms, transmitting results to Earth as light. The [economy page](/station/economy/#what-concordia-sells) explains the output and revenue from these services.
+A domed market hall behind an arched portico on the street, with a colonnade on the plaza at its back. Energy and compute for the whole station are priced and traded here. Concordia sells energy and computing capacity from its solar platforms, transmitting results to Earth as light. The [economy page](/station/economy/#what-concordia-sells) explains the output and revenue from these services.
 
-{% shot "pl-capital-exchange" "The Exchange: a domed market hall behind a columned portico, across its plaza." %}
+{% shot "pl-capital-exchange" "The Exchange: a domed market hall behind an arched portico, seen from across the street." %}
 
-{% explore viewpoint="capital-exchange" label="Stand on the plaza" %}
+{% explore viewpoint="capital-exchange" label="Stand in front of it" %}
 
 ## Charter Hall
 
