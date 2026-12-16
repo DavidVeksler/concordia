@@ -12,6 +12,7 @@ related:
   - /about/
   - /station/
   - /guide/
+stepIn: complete-habitat
 ---
 
 ## The short version {#short}

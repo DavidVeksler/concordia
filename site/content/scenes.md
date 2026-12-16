@@ -10,6 +10,7 @@ related:
   - /journey/
   - /guide/
   - /places/
+banner: sc-end-wall-sky-balcony
 ---
 
 Pick a card and press **Open this view**. The simulation loads at that camera position in Explore mode. From there you can walk, fly or press `M` to choose another view.

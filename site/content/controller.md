@@ -11,6 +11,7 @@ related:
   - /guide/
   - /games/
   - /journey/
+banner: sc-rotor3-rooftop-panorama
 ---
 
 ## Set up

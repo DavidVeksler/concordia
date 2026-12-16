@@ -25,7 +25,7 @@
       var noteText = document.getElementById('hero-note-text');
       var lead = document.querySelector('[data-lead-full]');
       heroStep.hidden = true;
-      if (film) { film.classList.remove('btn--ghost'); film.classList.add('btn--primary'); }
+      if (film) { film.classList.add('btn--primary'); }
       if (look) { look.hidden = false; look.setAttribute('href', '/look/'); }
       // G12: the beach panorama is the phone's first interaction, above the film; the poster picture behind the text steps aside.
       var heroPano = document.querySelector('.hero__pano');

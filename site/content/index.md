@@ -12,6 +12,7 @@ video:
   uploaded: 2026-12-03
   seconds: 181
 updated: 2026-12-15
+stepIn: residential-street
 ---
 
 ## Where to?

@@ -9,6 +9,7 @@ related:
   - /journey/
   - /scenes/
   - /science/
+banner: sc-axis-station-plaza
 ---
 
 ## Three ways in

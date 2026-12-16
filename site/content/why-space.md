@@ -13,6 +13,7 @@ related:
   - /science/materials/
   - /science/getting-there/
   - /places/shipyard/
+stepIn: zero-g-shipyard
 ---
 
 ## Sunlight all day

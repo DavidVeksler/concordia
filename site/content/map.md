@@ -8,6 +8,7 @@ type: map
 schema: CollectionPage
 order: 5
 related: [/station/, /places/, /scenes/]
+stepIn: complete-habitat
 ---
 
 ## The whole station {#side-view}

@@ -11,6 +11,7 @@ related:
   - /science/artificial-gravity/
   - /places/aft-works/
   - /places/exterior/
+banner: sc-solar-infrastructure
 ---
 
 ## Power from the Sun

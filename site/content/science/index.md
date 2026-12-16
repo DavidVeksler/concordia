@@ -2,16 +2,18 @@
 title: How Concordia works
 h1: What would it take for a million people to live in space?
 crumb: How it works
-heroWidget: spin-calculator
-heroWidgetFallback: "A calculator for the spin a city needs: Concordia's radius is 2,500 m, and 1 g there takes 0.598 turns per minute, 100.4 s per turn."
-
 description: "The science and engineering behind Concordia, from spin gravity and shielding to air, power and transport. Each page starts with no math and goes deeper for students and engineers."
 lead: "Start with weight. Spin a cylinder and its floor presses up on you; change the radius or the spin and watch what 1 g costs. Then five more questions, each with a page, a thing to try and a place to stand."
 hero: film-counter-rotation
 nav: science
 order: 1
 updated: 2026-10-10
+stepIn: counter-rotation-gallery
 ---
+
+## Set the spin
+
+{% widget "spin-calculator" "A calculator for the spin a city needs: Concordia's radius is 2,500 m, and 1 g there takes 0.598 turns per minute, 100.4 s per turn." %}
 
 ## Five questions
 

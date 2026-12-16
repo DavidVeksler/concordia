@@ -1,0 +1,108 @@
+/* Concordia public site: faces, papers, type, buttons (docs/specs/redesign/12-public-site.md section 8.2; docs/design-language.md).
+   The parts in this folder are joined in name order into /site/css/site.css by scripts/site/style.mjs, which puts the design tokens they use
+   in front. No colour literal belongs here: a colour is a token or a mix of tokens. */
+
+/* Self-hosted (SIL Open Font License 1.1). font-display: optional: a face that is late is not swapped in, so nothing moves. The fallbacks carry
+   the web font's metrics, for the same reason. */
+@font-face { font-family: 'Jost'; font-style: normal; font-weight: 600; font-display: optional; src: url(/site/fonts/jost-600.woff2) format('woff2'); }
+@font-face { font-family: 'Jost Fallback'; src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('LiberationSans'); size-adjust: 102.58%; ascent-override: 104.31%; descent-override: 36.56%; line-gap-override: 0%; }
+@font-face { font-family: 'DM Mono'; font-style: normal; font-weight: 400; font-display: optional; src: url(/site/fonts/dm-mono-latin-ext-aFTU7PB1QT.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'DM Mono'; font-style: normal; font-weight: 400; font-display: optional; src: url(/site/fonts/dm-mono-latin-aFTU7PB1QT.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Mono'; font-style: normal; font-weight: 500; font-display: optional; src: url(/site/fonts/dm-mono-latin-ext-aFTR7PB1QT.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'DM Mono'; font-style: normal; font-weight: 500; font-display: optional; src: url(/site/fonts/dm-mono-latin-aFTR7PB1QT.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 400 600; font-display: optional; src: url(/site/fonts/dm-sans-latin-ext-rP2Yp2ywxg.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 400 600; font-display: optional; src: url(/site/fonts/dm-sans-latin-rP2Yp2ywxg.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Sans Fallback'; src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('LiberationSans'); size-adjust: 104.96%; ascent-override: 94.32%; descent-override: 29.53%; line-gap-override: 0%; }
+@font-face { font-family: 'DM Mono Fallback'; src: local('Courier New'), local('CourierNewPSMT'), local('Liberation Mono'), local('LiberationMono'); size-adjust: 99.98%; ascent-override: 99.02%; descent-override: 31.01%; line-gap-override: 0%; }
+
+/* Two papers. Night is the interface's basalt; day is the printed guide's ivory. */
+:root {
+  color-scheme: dark;
+  --ink: color-mix(in srgb, var(--c-basalt) 45%, black);
+  --bg: color-mix(in srgb, var(--c-basalt) 76%, black);
+  --surface: var(--c-basalt);
+  --surface-2: color-mix(in srgb, var(--c-ivory) 7%, var(--c-basalt));
+  --text: var(--c-ivory);
+  --muted: color-mix(in srgb, var(--c-regolith-grey) 50%, var(--c-aluminium));
+  --accent: var(--c-bronze-polish);
+  --accent-2: var(--c-verdigris-light);
+  --rule: rgb(var(--c-ivory-rgb) / 0.2);
+  --edge: var(--c-bronze-shade);
+  --on-accent: var(--c-basalt);
+  --shade: rgb(var(--c-basalt-rgb) / 0.94);
+  --shadow: 0 10px 30px rgb(var(--c-basalt-rgb) / 0.5);
+  --font-head: 'Jost', 'Jost Fallback', system-ui, sans-serif;
+  --font-body: 'DM Sans', 'DM Sans Fallback', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'DM Mono', 'DM Mono Fallback', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  /* one scale */
+  --fs-0: 0.8125rem; --fs-1: 0.9375rem; --fs-2: 1.0625rem; --fs-3: 1.25rem; --fs-4: 1.5rem;
+  --fs-5: clamp(1.5rem, 1.2rem + 1.1vw, 2rem); --fs-6: clamp(1.75rem, 1.3rem + 2vw, 2.75rem); --fs-7: clamp(2.125rem, 1.4rem + 3.1vw, 4rem);
+  --gutter: 16px;
+  --prose: 66ch;
+  --wide: 1200px;
+  --header-h: 60px;
+  --twin: linear-gradient(var(--edge) 0 0) 0 0 / 100% var(--hairline) no-repeat, linear-gradient(var(--edge) 0 0) 0 calc(var(--hairline) + var(--twin-px)) / 100% var(--hairline) no-repeat;
+}
+@media (min-width: 760px) { :root { --gutter: 32px; } }
+@media (prefers-color-scheme: light) { :root:not([data-theme]) { 
+  color-scheme: light;
+  --bg: color-mix(in srgb, var(--c-ivory) 45%, white); --surface: color-mix(in srgb, var(--c-ivory) 18%, white); --surface-2: color-mix(in srgb, var(--c-ivory) 74%, white);
+  --text: var(--c-basalt); --muted: color-mix(in srgb, var(--c-basalt) 80%, var(--c-regolith-grey));
+  --accent: color-mix(in srgb, var(--c-bronze-shade) 68%, var(--c-basalt)); --accent-2: color-mix(in srgb, var(--c-verdigris) 58%, var(--c-basalt));
+  --rule: rgb(var(--c-basalt-rgb) / 0.2); --edge: var(--c-bronze); --on-accent: color-mix(in srgb, var(--c-ivory) 18%, white);
+  --shade: color-mix(in srgb, var(--c-ivory) 45%, white); --shadow: 0 10px 30px rgb(var(--c-basalt-rgb) / 0.16);
+ } }
+:root[data-theme='light'] { 
+  color-scheme: light;
+  --bg: color-mix(in srgb, var(--c-ivory) 45%, white); --surface: color-mix(in srgb, var(--c-ivory) 18%, white); --surface-2: color-mix(in srgb, var(--c-ivory) 74%, white);
+  --text: var(--c-basalt); --muted: color-mix(in srgb, var(--c-basalt) 80%, var(--c-regolith-grey));
+  --accent: color-mix(in srgb, var(--c-bronze-shade) 68%, var(--c-basalt)); --accent-2: color-mix(in srgb, var(--c-verdigris) 58%, var(--c-basalt));
+  --rule: rgb(var(--c-basalt-rgb) / 0.2); --edge: var(--c-bronze); --on-accent: color-mix(in srgb, var(--c-ivory) 18%, white);
+  --shade: color-mix(in srgb, var(--c-ivory) 45%, white); --shadow: 0 10px 30px rgb(var(--c-basalt-rgb) / 0.16);
+ }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--header-h) + 16px); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 var(--fs-2)/1.6 var(--font-body); overflow-wrap: break-word; }
+img, svg, video { max-width: 100%; height: auto; }
+a { color: var(--accent); text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+::selection { background: var(--accent); color: var(--on-accent); }
+h1, h2, h3, h4 { font-family: var(--font-head); font-weight: var(--sign-weight); line-height: 1.2; margin: 2rem 0 0.75rem; text-wrap: balance; }
+h1 { font-size: var(--fs-6); line-height: 1.12; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 1rem; }
+h2 { font-size: var(--fs-5); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 3.5rem; }
+h3 { font-size: var(--fs-3); line-height: 1.3; }
+h4 { font-size: var(--fs-2); }
+p, ul, ol, dl { margin: 0 0 1.15em; }
+li { margin-bottom: 0.4em; }
+hr { border: 0; height: 4px; background: var(--twin); margin: 3rem 0; }
+code, pre, kbd { font-family: var(--font-mono); font-size: 0.92em; }
+code { background: var(--surface-2); padding: 0.1em 0.35em; }
+.muted { color: var(--muted); }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.skip-link { position: absolute; left: 8px; top: -80px; z-index: 100; background: var(--accent-2); color: var(--on-accent); padding: 0.6em 1em; }
+.skip-link:focus { top: 8px; }
+.wrap { width: 100%; max-width: calc(var(--wide) + 2 * var(--gutter)); margin-inline: auto; padding-inline: var(--gutter); }
+.lead { font-size: var(--fs-3); line-height: 1.5; margin: 0 0 1rem; }
+/* Caps label: tags, kickers, table heads. */
+.label { font: var(--sign-weight) var(--fs-0)/1.4 var(--font-head); letter-spacing: var(--track-sign); text-transform: uppercase; color: var(--muted); margin: 0 0 0.5rem; }
+
+/* Buttons: one filled, one outlined. */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5em; min-height: 46px; padding: 0.5em 1.3em; border: 1px solid var(--accent);
+  color: var(--text); background: transparent; font: 600 var(--fs-1)/1.2 var(--font-body); text-decoration: none; cursor: pointer;
+}
+.btn:hover { background: var(--surface-2); border-color: var(--text); }
+.btn--primary { background: var(--accent-2); border-color: var(--accent-2); color: var(--on-accent); }
+.btn--primary:hover { background: var(--text); border-color: var(--text); color: var(--bg); }
+.btn--lg { min-height: 52px; padding-inline: 1.6em; font-size: var(--fs-2); }
+.icon-btn { display: inline-grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: transparent; color: var(--text); cursor: pointer; }
+.icon-btn:hover { background: var(--surface-2); }
+.link-btn { font: inherit; font-weight: 600; color: var(--accent); background: none; border: 0; padding: 0.4em 0; min-height: 44px; text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
+/* The explore link in running text: an ordinary link led by the chevron. */
+.pill { font-weight: 600; }
+.pill--explore::before { content: ''; display: inline-block; width: 0.7em; height: 0.7em; margin-right: 0.35em; background: currentColor; -webkit-mask: var(--chevron-mask) center / contain no-repeat; mask: var(--chevron-mask) center / contain no-repeat; }
+.pill__lead { font-weight: 400; }
+.pill--model, .count { font: 500 var(--fs-0)/1.3 var(--font-mono); color: var(--muted); }

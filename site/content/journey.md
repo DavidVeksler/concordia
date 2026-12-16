@@ -9,6 +9,7 @@ related:
   - /science/artificial-gravity/
   - /places/
   - /guide/
+stepIn: chapter:home
 ---
 
 The family is a father, a mother, a teenager, a daughter and a son. They live in the end house of a two-storey row in the Arbor Quarter. A house on 1 g ground marks a well-off family: most people on Concordia live in apartments, and the city's 1 g ground goes to parks, civic buildings and premium housing. The room where they eat is seven metres by six, with a glass wall across the front and five chairs around the table. Today a neighbor walks them to the Arbor metro station, and from there the route is the one every passenger takes: the metro, the ascender, the spine, the spaceport and the launcher.

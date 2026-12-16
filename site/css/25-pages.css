@@ -1,0 +1,82 @@
+/* What a single page type adds to the shared components. */
+
+/* home */
+.dest-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); }
+@media (max-width: 520px) { .dest-grid { grid-template-columns: 1fr 1fr; gap: 1.5rem 0.9rem; } .dest-grid .card__title { font-size: var(--fs-2); } .dest-grid .card__label { letter-spacing: 0.06em; } }
+.band { margin: 3.5rem 0; padding-top: 1.25rem; background: var(--twin); }
+.content .band__title { margin: 0 0 0.5rem; padding: 0; background: none; }
+.band__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.25rem 0 0; }
+.new-aboard, .discover-strip, .content .follow { margin: 3rem 0; }
+
+/* places */
+.gallery-group__blurb { color: var(--muted); }
+
+/* journey */
+.chapter { margin: 3.5rem 0; }
+.chapter__title { display: flex; gap: 0.6em; align-items: baseline; }
+.chapter__num { flex: none; color: var(--accent-2); font: 500 0.9em/1 var(--font-mono); }
+.chapter__start { margin: 1.25rem 0 0; }
+.chapter-list { list-style: none; padding: 0 !important; counter-reset: ch; }
+.chapter-list li { counter-increment: ch; display: flex; gap: 0.8rem; }
+.chapter-list li::before { content: counter(ch); font: 500 var(--fs-1)/1.8 var(--font-mono); color: var(--accent-2); min-width: 1.4em; }
+
+/* art and games */
+.art-index, .games-index { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-bottom: 2rem; }
+.art-index a, .games-index a { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--fs-1); }
+.art-section { scroll-margin-top: 5rem; }
+.art-grid { display: grid; gap: 2.5rem 1.5rem; }
+@media (min-width: 760px) { .art-grid { grid-template-columns: 1fr 1fr; } }
+.art-card { margin: 0; min-width: 0; scroll-margin-top: 5rem; }
+.art-feature { margin: 1.5rem 0 2.5rem; }
+.figure.art-card figcaption, .figure.art-feature figcaption { display: block; }
+.art-card figcaption strong, .art-feature figcaption strong { display: block; color: var(--text); font: var(--sign-weight) var(--fs-3)/1.3 var(--font-head); }
+.art-caption { display: block; margin-top: 0.25rem; }
+.art-links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+.art-links a { display: inline-flex; align-items: center; min-height: 36px; }
+.game-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.5rem 0; }
+
+/* discoveries */
+.discover { counter-reset: dstep; }
+.discover > h2 { counter-increment: dstep; display: flex; align-items: baseline; gap: 0.6em; }
+.discover > h2::before { content: counter(dstep); color: var(--accent-2); font: 500 0.9em/1 var(--font-mono); }
+
+/* science hub: five questions */
+.questions { list-style: none; padding: 0 !important; margin: 1.5rem 0 2.5rem; max-width: none !important; }
+.question { display: grid; gap: 0.25rem 2rem; padding: 1.1rem 0; margin: 0; border-top: 1px solid var(--rule); }
+.question__q { font: var(--sign-weight) var(--fs-3)/1.3 var(--font-head); color: var(--text); text-decoration: none; }
+.question__q:hover { text-decoration: underline; }
+.question__links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; font-size: var(--fs-1); }
+.question__links a { display: inline-flex; align-items: center; min-height: 36px; }
+@media (min-width: 900px) { .question { grid-template-columns: 1fr 1.2fr; align-items: baseline; } }
+
+/* updates */
+ul.updates { list-style: none; padding: 0; margin: 0 0 1.5rem; }
+ul.updates li { padding: 0.45rem 0; border-bottom: 1px solid var(--rule); margin: 0; font-size: var(--fs-1); }
+.month > summary { cursor: pointer; display: flex; align-items: baseline; gap: 1rem; min-height: 48px; padding: 0.75rem 0; border-top: 1px solid var(--edge); list-style: none; }
+.month > summary::-webkit-details-marker { display: none; }
+.month > summary::after { content: '+'; margin-left: auto; font: 500 1.3rem/1 var(--font-mono); color: var(--accent); }
+.month[open] > summary::after { content: '\2212'; }
+.content .month h2 { margin: 0; padding: 0; background: none; font-size: var(--fs-3); }
+.month h3 { margin: 1.5rem 0 0.25rem; font-size: var(--fs-2); }
+
+/* site map */
+.sitemap__list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 1rem 1.5rem; list-style: none; padding: 0 !important; margin: 1rem 0 2rem; max-width: none !important; }
+.sitemap__list li { margin: 0; }
+.sitemap__list a { font-weight: 600; }
+.sitemap__blurb { display: block; margin: 0; color: var(--muted); font-size: var(--fs-1); line-height: 1.45; }
+.sitemap__hub { margin: 2rem 0 0; padding-top: 1rem; border-top: 1px solid var(--rule); }
+
+/* panoramas (site/js/pano.js) */
+.pano { position: relative; overflow: hidden; background: var(--surface-2); width: 100%; height: 100%; }
+.pano[hidden] { display: none; }
+.pano__poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.pano__stage { position: absolute; inset: 0; overflow: hidden; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; outline-offset: -3px; }
+.pano__stage:active { cursor: grabbing; }
+.pano__cube { position: absolute; transform-style: preserve-3d; will-change: transform; }
+.pano__tile { position: absolute; backface-visibility: hidden; background-repeat: no-repeat; pointer-events: none; }
+.pano__hint { position: absolute; left: 12px; bottom: 12px; margin: 0; padding: 0.5rem 0.8rem; max-width: min(34rem, calc(100% - 24px)); background: rgb(var(--c-basalt-rgb) / 0.9); color: var(--c-ivory); font-size: var(--fs-1); line-height: 1.4; pointer-events: none; transition: opacity 0.6s; }
+.pano--used .pano__hint { opacity: 0; }
+.pano__tilt { position: absolute; top: 12px; right: 12px; min-height: 44px; padding: 0.3em 0.9em; border: 1px solid var(--c-bronze-polish); background: var(--c-basalt); color: var(--c-ivory); font: 600 var(--fs-1)/1.2 var(--font-body); cursor: pointer; }
+.pano__tilt[hidden] { display: none; }
+.hero__pano { position: absolute; inset: 0; }
+.hero--viewer .hero__media { height: min(72vh, 46rem); aspect-ratio: auto; }

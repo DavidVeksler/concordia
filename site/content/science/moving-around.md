@@ -12,6 +12,7 @@ related:
   - /science/counter-rotation/
   - /places/axis-and-spine/
   - /places/ascenders-and-sky/
+banner: pl-ascender-tower
 ---
 
 ## On foot and by metro

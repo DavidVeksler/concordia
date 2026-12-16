@@ -6,6 +6,7 @@ lead: "These draft engineering studies address unresolved design questions. Each
 nav: science
 order: 50
 updated: 2026-10-15
+banner: dc-field
 ---
 
 Concordia's guide describes the station in its 2045 setting. These studies are present-day design reviews of questions the station's canon has not settled. After review, a study can become a design note and then a page in the guide.

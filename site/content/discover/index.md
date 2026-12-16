@@ -8,6 +8,7 @@ updated: 2026-10-13
 related:
   - /scenes/
   - /science/
+banner: sci-glider-over-city
 ---
 
 ## How a discovery works

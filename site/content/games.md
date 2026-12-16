@@ -48,7 +48,7 @@ What to try:
 - **Fly crabbed.** The air drifts up to 3 m/s along the axis, with gusts. Across it the glider flies 12 degrees off its track.
 - **Loop it.** In manual flight (T) the glider loops and flies inverted. It can also crash.
 
-<p class="game-actions"><a class="btn btn--primary" href="/explore/?viewpoint=glider-take-off">Fly the glider · 3D</a><a class="btn" href="/explore/?viewpoint=glider-over-city">Start in the air</a><a class="btn btn--ghost" href="/science/gliding/">How flying in a rotor works</a></p>
+<p class="game-actions"><a class="btn btn--primary" href="/explore/?viewpoint=glider-take-off">Fly the glider · 3D</a><a class="btn" href="/explore/?viewpoint=glider-over-city">Start in the air</a><a class="btn" href="/science/gliding/">How flying in a rotor works</a></p>
 
 ## Rocket racer: a race on a fuel budget {#racer}
 
@@ -64,7 +64,7 @@ What to try:
 - **Use the space brake.** X turns the craft round and burns until it is at rest. From 100 m/s that takes 440 m.
 - **Go manual.** T drops the 3 g cap and the safety net. Near dry, a free spin about the middle axis turns into a tumble on its own: the {% term "Dzhanibekov effect" %}.
 
-<p class="game-actions"><a class="btn btn--primary" href="/explore/?viewpoint=racer-pit">Fly the racer · 3D</a><a class="btn btn--ghost" href="/science/racing/">Why each turn costs fuel</a></p>
+<p class="game-actions"><a class="btn btn--primary" href="/explore/?viewpoint=racer-pit">Fly the racer · 3D</a><a class="btn" href="/science/racing/">Why each turn costs fuel</a></p>
 
 ## Concordia shuttle: a 64 m ship by hand {#shuttle}
 
@@ -79,7 +79,7 @@ Two ways out:
 - **From the dock.** The shuttle backs out of its berth and turns, then hands you the controls on thrusters only. Thread 64 m of ship out of the port at 0.1 m/s², then light the main engines once the plume is clear of the glass.
 - **From the rail.** The sled runs the shuttle down the guideway at 1 g and lets go. At 540 m/s you are on the Earth departure line, and coming back costs half your fuel.
 
-<p class="game-actions"><a class="btn btn--primary" href="/explore/?viewpoint=shuttle-a03">Fly from the dock · 3D</a><a class="btn" href="/explore/?viewpoint=shuttle-rail">Launch from the rail</a><a class="btn btn--ghost" href="/science/getting-there/">The real trip to Earth</a></p>
+<p class="game-actions"><a class="btn btn--primary" href="/explore/?viewpoint=shuttle-a03">Fly from the dock · 3D</a><a class="btn" href="/explore/?viewpoint=shuttle-rail">Launch from the rail</a><a class="btn" href="/science/getting-there/">The real trip to Earth</a></p>
 
 At the dock or the rail, press B to launch. From anywhere in Space mode, B opens the vehicle hangar: 1 for the racer, 2 for the shuttle at the dock, 3 for the shuttle on the rail.
 
@@ -100,7 +100,7 @@ What to try:
 - **Use the launch mode.** Hold Shift to pre-load the motors, then release for a standing start.
 - **Crash it.** Hit something hard and the body dents, then breaks into tiers of damage. Hold R to recover.
 
-<p class="game-actions"><a class="btn btn--primary" href="/explore/?mode=explore&roadster=drive">Take the Roadster out · 3D</a><a class="btn btn--ghost" href="/science/driving/">Why speed changes your weight</a></p>
+<p class="game-actions"><a class="btn btn--primary" href="/explore/?mode=explore&roadster=drive">Take the Roadster out · 3D</a><a class="btn" href="/science/driving/">Why speed changes your weight</a></p>
 
 Four bays hold two cars each, on the hero street, at Brook Park and on two points of the ring arterials, and more are parked along the streets. Walk up to one and press G to get in; G again when nearly stopped gets you out. From anywhere, B opens the vehicle hangar and 5 puts you in the nearest car.
 

@@ -13,6 +13,7 @@ related:
   - /station/building-concordia/
   - /places/industrial-rotor/
   - /science/getting-there/
+stepIn: hauler-tow
 ---
 
 ## The economics: what comes from Earth

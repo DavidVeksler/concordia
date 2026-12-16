@@ -13,6 +13,7 @@ related:
   - /science/artificial-gravity/
   - /science/power-and-heat/
   - /science/moving-around/
+stepIn: mid-gravity-megaframe
 ---
 
 These are the station's design values, plus quantities worked out from them. Rows marked "derived" are computed from other rows with the formula shown. The Basis column says what kind of number each row is: established physics, a design value, an engineering challenge or story. [What the tags mean](/about/#basis).

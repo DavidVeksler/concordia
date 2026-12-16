@@ -10,6 +10,7 @@ related:
   - /station/building-concordia/
   - /science/air-water-food/
   - /places/industrial-rotor/
+banner: pl-industrial-wide
 ---
 
 ## What the Moon gives

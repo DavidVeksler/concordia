@@ -18,6 +18,7 @@ related:
   - /science/radiation-and-debris/
   - /science/power-and-heat/
 map: "#vp-exterior-industrial-open-bay"
+stepIn: complete-habitat
 ---
 
 ## The hull

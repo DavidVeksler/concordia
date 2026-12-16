@@ -10,6 +10,7 @@ related:
   - /guide/
   - /glossary/
   - /station/
+banner: art-station-city
 ---
 
 ## The setting and its scientific basis

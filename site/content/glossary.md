@@ -9,7 +9,10 @@ updated: 2026-11-13
 related:
   - /science/
   - /station/by-the-numbers/
+banner: sc-end-wall-axis
 ---
+
+## Terms from A to Z
 
 ### Aeroponics
 Growing plants with their roots in a nutrient mist. It uses far less water than soil. See [upper-city farms](/places/upper-city-farms/).

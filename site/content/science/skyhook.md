@@ -15,6 +15,7 @@ related:
   - /science/artificial-gravity/
   - /science/moving-around/
   - /journey/
+stepIn: earth-moon-context
 ---
 
 ## What is a skyhook? {#what-is-a-skyhook}

@@ -11,7 +11,7 @@ spec:
   - "weight at the street"
   - "Exchange to Court"
   - "the ring that the three halls stand on"
-updated: 2026-10-16
+updated: 2026-12-15
 related:
   - /station/economy/
   - /station/governance/
@@ -30,29 +30,29 @@ Noordung is the second rotor, paired with Tsiolkovsky and turning the same way, 
 
 {% shot "sc-rotor2-civic-street" "A paved civic street in Noordung with a stately frontage on one side and a green square ahead." %}
 
-Three halls stand out. Each has a name board over its portico, set in capitals, so a resident walking past always knows where they are. The Exchange and the Court are about 800 m apart, on neighbouring streets. Charter Hall stands five to six kilometres around the ring from them, in another of Noordung's core districts.
+Three halls stand out, each on a block of its own with its name carved in bronze over the door. From across the rotor you can tell them apart by outline: one dome, two towers round a vault, one clock tower. The Exchange and the Court are about 800 m apart, on neighbouring streets. Charter Hall stands five to six kilometres around the ring from them, in another of Noordung's core districts.
 
 ## The Exchange
 
-A domed market hall behind an arched portico on the street, with a colonnade on the plaza at its back. Energy and compute for the whole station are priced and traded here. Concordia sells energy and computing capacity from its solar platforms, transmitting results to Earth as light. The [economy page](/station/economy/#what-concordia-sells) explains the output and revenue from these services.
+A round trading hall under a glass dome, held in a cage of bronze ribs. Three deep arches open to the street, and a colonnade faces the plaza at its back, with trees and café tables. Energy and compute for the whole station are priced and traded here, at counters anyone can walk up to. At night the dome glows over the quarter like a lantern. Concordia sells energy and computing capacity from its solar platforms, transmitting results to Earth as light. The [economy page](/station/economy/#what-concordia-sells) explains the output and revenue from these services.
 
-{% shot "pl-capital-exchange" "The Exchange: a domed market hall behind an arched portico, seen from across the street." %}
+{% shot "pl-capital-exchange" "The Exchange: a glass dome in bronze ribs over three deep arches, seen from across the street." %}
 
 {% explore viewpoint="capital-exchange" label="Stand in front of it" %}
 
 ## Charter Hall
 
-A vaulted hall behind a portico, with two gate towers on its lawn. It is the seat of the Concordia Charter Authority, the body that holds the station's charter. Why the station has a charter at all, who it answers to and how the owners decide are set out on the [governance page](/station/governance/#owners-not-voters).
+Two equal towers joined by a vaulted hall. One tower belongs to the founders' shares and one to the residents', because a clause of the Covenant changes only when both classes agree. Seven piers stand across the front, one for each clause, and the full wording hangs in the public gallery behind them. It is the seat of the Concordia Charter Authority, the body that holds the station's charter. Why the station has a charter at all, who it answers to and how the owners decide are set out on the [governance page](/station/governance/#owners-not-voters).
 
-{% shot "pl-capital-charter-hall" "Charter Hall from the street: tall arched windows and a columned portico, under the name board." %}
+{% shot "pl-capital-charter-hall" "Charter Hall from its garden: two equal towers and a vaulted hall behind seven piers." %}
 
-{% explore viewpoint="capital-charter-hall" label="Stand at the portico" %}
+{% explore viewpoint="capital-charter-hall" label="Stand in the garden" %}
 
 ## The Court
 
-A clock-roofed hall with a columned portico and pediment, and a monument column on its plaza. The Court hosts competing arbitration providers, chosen by the parties in their contracts, and a sitting division of the Supreme Court of Bermuda for crimes and anything no contract covers. They stand a short walk from the market because deals struck there are settled here. The law they work within is set out under [courts and security by contract](/station/governance/#courts-and-security-by-contract), on top of a strict physical constitution.
+The plainest of the three: pale granite, deep upright windows and a columned portico under a clock tower. The clock shows Noordung's local time, with a small dial for UTC. On the forecourt two equal stone slabs frame the door, with a plumb line hanging between them. The Court hosts competing arbitration providers, chosen by the parties in their contracts, and a sitting division of the Supreme Court of Bermuda for crimes and anything no contract covers. Each has its own wing and its own door. They stand a short walk from the market because deals struck there are settled here. The law they work within is set out under [courts and security by contract](/station/governance/#courts-and-security-by-contract), on top of a strict physical constitution.
 
-{% shot "pl-capital-court" "The Court: a columned portico and pediment on a street of civic frontages, with its name board over the steps." %}
+{% shot "pl-capital-court" "The Court: a granite hall with a columned portico, a clock tower and two stone slabs on the forecourt." %}
 
 {% explore viewpoint="capital-court" label="Stand in the street" %}
 

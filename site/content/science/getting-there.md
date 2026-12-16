@@ -12,6 +12,7 @@ related:
   - /science/moving-around/
   - /places/spaceport/
   - /journey/
+banner: sc-shuttle-bay-external
 ---
 
 ## Why L5

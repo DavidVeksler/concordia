@@ -16,6 +16,7 @@ related:
   - /station/economy/
   - /station/governance/
   - /science/
+stepIn: complete-habitat
 ---
 
 ## What it is and where it sits

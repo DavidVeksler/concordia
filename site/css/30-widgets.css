@@ -1,0 +1,230 @@
+/* ------------------------------------------------------------------------------------------------ widgets (card 5 mounts into these) */
+.widget { margin: 2rem 0; padding: 1.2rem clamp(1rem, 3vw, 1.6rem); background: var(--surface); border: 1px solid var(--rule); }
+.widget__fallback { margin: 0; color: var(--muted); }
+.widget label { display: block; font-weight: 600; margin: 0.8rem 0 0.25rem; }
+.widget input[type='number'], .widget select { font: 500 1rem var(--font-mono); padding: 0.4em 0.6em; color: var(--text); background: var(--surface-2); border: 1px solid var(--rule); min-height: 44px; }
+.widget input[type='range'] { width: 100%; accent-color: var(--accent); min-height: 32px; }
+.widget output, .widget .out { font-family: var(--font-mono); color: var(--accent-2); }
+
+/* ================================================================================================ Widgets (card 5)
+   Interactive calculators in site/js/widgets/*.js. Everything inside .widget; theme-aware through the tokens above. */
+.widget--live { overflow: hidden; }
+.widget--live .w-grid { display: grid; gap: 1.2rem 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); align-items: start; }
+.widget--live .w-controls > *:first-child, .widget--live .w-results > *:first-child { margin-top: 0; }
+.w-field label { margin-top: 0.6rem; }
+.w-row { display: flex; align-items: center; gap: 0.6rem; }
+.w-row input[type='range'] { flex: 1 1 auto; min-width: 0; }
+.w-row input[type='number'] { flex: 0 0 6.5em; width: 6.5em; }
+.w-unit { flex: 0 0 auto; min-width: 2.2em; font: 500 0.9rem var(--font-mono); color: var(--muted); }
+.w-hint { margin: 0.5rem 0 0; font-size: 0.88rem; color: var(--muted); line-height: 1.45; }
+.w-ref-line { margin: 0.9rem 0 0; font: 500 0.88rem/1.7 var(--font-mono); color: var(--muted); }
+.w-note { margin: 0.8rem 0 0; padding: 0.6rem 0.8rem; border-left: 3px solid var(--accent-2); background: var(--surface-2); font-size: 0.95rem; }
+
+/* readouts */
+.w-out { margin: 1rem 0 0; display: block; }
+.w-out__row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.1rem 1rem; padding: 0.45rem 0; border-bottom: 1px solid var(--rule); }
+.w-out dt { color: var(--muted); font-size: 0.9rem; }
+.w-out dd { margin: 0; font: 500 0.98rem/1.35 var(--font-mono); color: var(--accent-2); text-align: right; margin-left: auto; overflow-wrap: anywhere; }
+.w-out dd.w-out__big { font-size: 1.25rem; font-weight: 500; color: var(--accent-2); }
+
+/* buttons, segmented controls, checkboxes */
+.w-btns { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.9rem 0 0; }
+.w-btn { font: 600 0.88rem/1.2 var(--font-body); min-height: 44px; padding: 0.5em 0.9em; color: var(--accent); background: transparent; border: 1px solid var(--accent); cursor: pointer; }
+.w-btn:hover { background: var(--surface-2); }
+.w-ref-line .w-btn { margin-left: 0.2rem; }
+.w-segs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 0 1rem; }
+.w-seg { border: 0; padding: 0; margin: 0.8rem 0 0; min-width: 0; }
+.w-seg legend { padding: 0; font-weight: 600; margin-bottom: 0.25rem; }
+.w-seg__row { display: flex; flex-wrap: wrap; border: 1px solid var(--rule); overflow: hidden; background: var(--surface-2); }
+.w-seg__opt { position: relative; flex: 1 1 auto; margin: 0; font-weight: 500; text-align: center; cursor: pointer; }
+.w-seg__opt input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.w-seg__opt span { display: block; padding: 0.6em 0.8em; min-height: 44px; display: flex; align-items: center; justify-content: center; font-size: 0.92rem; color: var(--text); }
+.w-seg__opt input:checked + span { background: var(--accent); color: var(--on-accent); font-weight: 700; }
+.w-seg__opt input:focus-visible + span { outline: 3px solid var(--accent-2); outline-offset: -3px; }
+.w-check { display: flex; align-items: flex-start; gap: 0.6rem; margin: 0.8rem 0 0; }
+.w-check input { width: 22px; height: 22px; margin: 0.1rem 0 0; flex: 0 0 auto; accent-color: var(--accent); }
+.w-check label { display: inline; margin: 0; font-weight: 500; }
+
+/* inline SVG charts */
+.w-figure { min-width: 0; }
+.w-svg { display: block; width: 100%; height: auto; max-width: 560px; margin: 1rem auto 0; overflow: visible; }
+.w-svg--tall { max-width: 380px; }
+.w-svg text { fill: var(--text); font: 500 10.5px var(--font-mono); }
+.w-svg .w-axis, .w-svg .w-tick__g { fill: var(--muted); font-size: 10px; }
+.w-svg .w-reftext { fill: var(--accent); font-size: 10px; }
+.w-svg .w-marktext { fill: var(--accent-2); font-size: 11px; font-weight: 700; }
+.w-svg .w-rule, .w-svg .w-axisline, .w-svg .w-tick line { stroke: var(--muted); stroke-width: 1; opacity: 0.7; }
+.w-svg .w-ref { stroke: var(--accent); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.w-svg .w-track { fill: var(--surface-2); stroke: var(--rule); }
+.w-svg .w-bar { fill: var(--accent); }
+.w-svg .w-band { fill: var(--accent); stroke: var(--surface); stroke-width: 1; }
+.w-svg .w-band--1 { fill-opacity: 0.18; }
+.w-svg .w-band--2 { fill-opacity: 0.36; }
+.w-svg .w-band--3 { fill-opacity: 0.58; }
+.w-svg .w-band--4 { fill: var(--accent-2); fill-opacity: 0.7; }
+.w-svg .w-marker path, .w-svg .w-marker circle { fill: var(--accent-2); stroke: var(--bg); stroke-width: 1.5; }
+.w-svg .w-marker line, .w-svg .w-marker-line { stroke: var(--accent-2); stroke-width: 2; }
+.w-svg .w-col { stroke: var(--rule); }
+.w-svg .w-stop-a { stop-color: var(--accent); stop-opacity: 0.85; }
+.w-svg .w-stop-b { stop-color: var(--accent); stop-opacity: 0.05; }
+.w-svg .w-span { fill: var(--accent-2); fill-opacity: 0.45; }
+.w-svg .w-arrow line { stroke-width: 5; stroke-linecap: round; }
+.w-svg .w-arrow path { stroke: none; }
+.w-svg .w-arrow--pro line { stroke: var(--accent); } .w-svg .w-arrow--pro path { fill: var(--accent); }
+.w-svg .w-arrow--retro line { stroke: var(--accent-2); } .w-svg .w-arrow--retro path { fill: var(--accent-2); }
+.w-svg .w-arrow--net line { stroke-width: 7; }
+.w-svg .w-arrow .w-zero { fill: none; stroke: var(--text); stroke-width: 2; }
+.w-svg .w-curve { fill: none; stroke: var(--accent); stroke-width: 2.5; }
+.w-svg .w-curve--ref { stroke: var(--accent-2); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.w-svg .w-dot { fill: var(--accent); stroke: var(--bg); stroke-width: 1.5; }
+
+/* skyhook half-turn widget (site/js/widgets/skyhook-half-turn.js): amber is the family's spaceplane, teal the one from Earth */
+.w-svg.sk-svg { max-width: 460px; }
+.w-svg .sk-bg { fill: var(--surface-2); }
+.w-svg .sk-earth { fill: var(--accent); fill-opacity: 0.2; stroke: var(--accent); stroke-width: 1; stroke-opacity: 0.6; }
+.w-svg .sk-ring { fill: none; stroke: var(--muted); stroke-width: 1; stroke-dasharray: 1 4; opacity: 0.7; }
+.w-svg .sk-tether { stroke: var(--text); stroke-width: 2; stroke-linecap: round; }
+.w-svg .sk-hub { fill: var(--text); stroke: var(--bg); stroke-width: 1.5; }
+.w-svg .sk-path { fill: none; stroke-width: 2.2; }
+.w-svg .sk-path--a { stroke: var(--accent-2); }
+.w-svg .sk-path--b { stroke: var(--accent); }
+.w-svg .sk-ghost { stroke-width: 1.2; stroke-dasharray: 3 4; opacity: 0.55; }
+.w-svg .sk-dot { stroke: var(--bg); stroke-width: 1.5; }
+.w-svg .sk-dot--a { fill: var(--accent-2); }
+.w-svg .sk-dot--b { fill: var(--accent); }
+.w-svg .sk-label { font-size: 10.5px; font-weight: 700; }
+.w-svg .sk-label--a { fill: var(--accent-2); }
+.w-svg .sk-label--b { fill: var(--accent); }
+.w-svg .sk-mark { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 3; opacity: 0.8; }
+.w-svg .sk-cursor { stroke: var(--text); stroke-width: 1; opacity: 0.8; }
+
+/* glider widget (site/js/widgets/glider.js): canvas stage, time and view toggles */
+.w-stage { margin: 0 0 0.8rem; border: 1px solid var(--rule); background: var(--surface-2); overflow: hidden; }
+.w-stage:focus-visible { outline-offset: 3px; }
+.w-canvas { display: block; width: 100%; aspect-ratio: 16 / 9; max-height: min(62vh, 480px); touch-action: manipulation; }
+.widget--live > .w-segs { margin: 0.2rem 0 0; }
+.widget--live > .w-btns:first-of-type { margin-top: 0.2rem; }
+
+/* flying-backward and release-lab widgets: sized SVG charts (text stays 11px at any width) and twin canvases */
+.w-stage--plain { cursor: crosshair; }
+.w-svgchart { display: block; max-width: 100%; font: 500 11px var(--font-mono); }
+.w-svgchart text { fill: var(--muted); }
+.w-svgchart .grid { stroke: var(--rule); stroke-width: 1; }
+.w-svgchart .axis { stroke: var(--muted); stroke-width: 1; }
+.w-svgchart .stand { stroke: var(--accent-2); stroke-width: 1; stroke-dasharray: 2 4; }
+.w-svgchart .stand-t { fill: var(--accent-2); }
+.w-svgchart .anti { fill: none; stroke: var(--accent); stroke-width: 1.6; }
+.w-svgchart .spin { fill: none; stroke: var(--muted); stroke-width: 1.4; stroke-dasharray: 5 4; }
+.w-svgchart .ok { fill: none; stroke: var(--accent); stroke-width: 5; stroke-linecap: round; opacity: 0.55; }
+.w-svgchart .ok--spin { stroke: var(--muted); opacity: 0.4; }
+.w-svgchart .cancel { stroke: var(--accent-2); stroke-width: 1; stroke-dasharray: 6 4; }
+.w-svgchart .cancel-t { fill: var(--accent-2); }
+.w-svgchart .you { fill: var(--accent-2); stroke: var(--bg); stroke-width: 2; }
+.w-svgchart .air { stroke: var(--accent); stroke-width: 3; } .w-svgchart .air.head { fill: var(--accent); stroke: none; } .w-svgchart .air-t { fill: var(--accent); }
+.w-svgchart .rel { stroke: var(--text); stroke-width: 3; } .w-svgchart .rel.head { fill: var(--text); stroke: none; } .w-svgchart .rel-t { fill: var(--text); }
+.w-svgchart .net { stroke: var(--accent-2); stroke-width: 3; } .w-svgchart .net.head { fill: var(--accent-2); stroke: none; } .w-svgchart .net-t { fill: var(--accent-2); }
+.w-twin { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.w-twin figure { margin: 0; }
+.w-twin figcaption { font-size: 0.85rem; color: var(--muted); margin: 0 0 0.3rem; }
+.w-twin .w-canvas { aspect-ratio: 1 / 1; max-height: 420px; }
+.w-scrub { width: 100%; margin: 0.4rem 0 0; }
+
+/* wall-cutaway widget (site/js/widgets/wall-cutaway.js): poster and button, then the scene in a frame, 16:10 on desktop and 4:5 on phones */
+.w-cutaway__stage { position: relative; aspect-ratio: 16 / 10; margin: 0 0 0.8rem; border: 1px solid var(--rule); background: var(--surface-2); overflow: hidden; }
+.w-cutaway__stage--live { background: black; }
+.w-cutaway__poster { display: block; width: 100%; height: 100%; }
+.w-cutaway__poster--contain { object-fit: contain; padding: 0.6rem; box-sizing: border-box; }
+.w-cutaway__poster--cover { object-fit: cover; }
+.w-cutaway__open { position: absolute; left: 50%; bottom: 1rem; transform: translateX(-50%); color: var(--on-accent); background: var(--accent); border-color: var(--accent); box-shadow: var(--shadow); white-space: nowrap; }
+.w-cutaway__open:hover { background: var(--accent); filter: brightness(1.08); }
+.w-cutaway__frame { display: block; width: 100%; height: 100%; border: 0; }
+.w-cutaway__caption { margin: 0; font-size: 0.92rem; color: var(--muted); }
+.w-cutaway__status { margin: 0.3rem 0 0; font-size: 0.85rem; color: var(--muted); }
+.w-cutaway__status:empty { display: none; }
+@media (max-width: 600px) { .w-cutaway__stage { aspect-ratio: 4 / 5; } }
+
+@media (max-width: 420px) {
+  .w-row { flex-wrap: wrap; }
+  .w-row input[type='number'] { flex: 1 1 auto; }
+  .w-seg__opt span { padding: 0.5em 0.5em; font-size: 0.88rem; }
+}
+@media (prefers-reduced-motion: reduce) { .w-svg * { transition: none !important; } }
+
+/* widget header line, copy-link button and toast (discovery-engagement-spec section 5) */
+.w-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1rem; margin: 0 0 1rem; padding-bottom: 0.7rem; border-bottom: 1px solid var(--rule); font-size: 0.88rem; color: var(--muted); }
+.w-meta__text { margin: 0; }
+.w-meta__links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1rem; margin-left: auto; }
+.w-meta a { color: var(--accent); font-weight: 600; }
+.w-copy { font: 600 0.88rem/1.2 var(--font-body); min-height: 44px; padding: 0.4em 0.9em; color: var(--accent); background: transparent; border: 1px solid var(--rule); cursor: pointer; }
+.w-copy:hover { border-color: var(--accent); background: var(--surface-2); }
+.w-toast { min-width: 5.5em; font: 600 0.85rem/1.2 var(--font-mono); color: var(--accent-2); }
+
+/* ------------------------------------------------------------------------------------------------ orbit-compute calculator */
+/* Calculator look: a heavier frame, a banner that says what it is, inputs and a result panel as two labelled halves, and the result held in view
+   while the inputs are edited. clip (not hidden) keeps position: sticky working. */
+.widget--calc { overflow: clip; padding-top: 0; border: 2px solid var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 14%, transparent), 0 10px 30px rgb(var(--c-basalt-rgb) / 0.18); }
+.oc-banner { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.9rem; margin: 0 calc(-1 * clamp(1rem, 3vw, 1.6rem)) 1rem; padding: 0.65rem clamp(1rem, 3vw, 1.6rem); background: var(--accent); color: var(--on-accent); }
+.oc-badge { display: inline-flex; align-items: center; gap: 0.45em; font: 700 0.8rem/1.2 var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; }
+.oc-banner__text { font-size: 0.92rem; font-weight: 500; }
+.oc-panel-label { margin: 0 0 0.5rem; font: 700 0.75rem/1.2 var(--font-mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.widget--calc .w-controls { padding: 0.9rem; background: var(--surface-2); }
+.widget--calc .oc-group { background: var(--surface); }
+.widget--calc .oc-group > summary { list-style: none; gap: 0.7em; }
+.widget--calc .oc-group > summary::-webkit-details-marker { display: none; }
+.widget--calc .oc-group > summary::before { content: ''; flex: 0 0 auto; width: 0.5em; height: 0.5em; border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(-45deg); transition: transform 0.12s; }
+.widget--calc .oc-group[open] > summary::before { transform: rotate(45deg); }
+.oc-display { padding: 0.9rem; border: 1px solid var(--accent); background: color-mix(in srgb, var(--accent) 7%, var(--surface)); }
+.oc-display .w-out dd.w-out__big { font-size: 2rem; font-weight: 700; line-height: 1.1; }
+.oc-presets .oc-reset { border-color: var(--rule); color: var(--muted); }
+@media (min-width: 900px) { .oc-display { position: sticky; top: 4.5rem; } }
+
+/* "Jump to the calculator" floating button (templates.mjs calcJumpHtml; site.js hides it while the calculator is in view) */
+.calc-jump { position: fixed; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); z-index: 40; display: inline-flex; align-items: center; gap: 0.5em; min-height: 44px; padding: 0.55em 1.1em; font: 700 0.92rem/1.2 var(--font-body); color: var(--on-accent); background: var(--accent); text-decoration: none; box-shadow: 0 6px 20px rgb(var(--c-basalt-rgb) / 0.35); transition: opacity 0.15s, transform 0.15s; }
+.calc-jump:hover { text-decoration: none; filter: brightness(1.08); }
+.calc-jump.is-hidden { opacity: 0; transform: translateY(0.6rem); pointer-events: none; visibility: hidden; }
+@media (max-width: 520px) { .calc-jump { left: 1rem; right: 1rem; justify-content: center; } }
+@media print { .calc-jump { display: none !important; } }
+.oc-lede { margin: 0.6rem 0 0; }
+.oc-presets .oc-preset[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+.oc-preset-note { margin-top: 0.4rem; }
+.oc-group { margin: 0.6rem 0 0; border: 1px solid var(--rule); background: var(--surface); }
+.oc-group > summary { cursor: pointer; padding: 0.7rem 0.9rem; min-height: 44px; font-weight: 600; display: flex; align-items: center; }
+.oc-group[open] > summary { border-bottom: 1px solid var(--rule); }
+.oc-group__body, .oc-group > :not(summary) { padding: 0 0.9rem 0.8rem; }
+.oc-input { position: relative; padding-top: 0.2rem; }
+.oc-src-btn { font: 500 0.78rem/1 var(--font-body); color: var(--accent); background: transparent; border: 0; padding: 0.35rem 0; min-height: 32px; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.oc-src { margin-top: 0.1rem; }
+.oc-binding { margin: 0.9rem 0 0; padding: 0.7rem 0.9rem; border-left: 3px solid var(--accent-2); background: var(--surface-2); font-weight: 500; }
+.oc-sub { font-size: 1rem; margin: 1.4rem 0 0; }
+.oc-bars .oc-seg { stroke: var(--surface); stroke-width: 1; }
+.oc-o0, .oc-g0 { fill: var(--accent-2); background: var(--accent-2); }
+.oc-o1 { fill: color-mix(in srgb, var(--accent-2) 50%, var(--surface)); background: color-mix(in srgb, var(--accent-2) 50%, var(--surface)); }
+.oc-o2, .oc-g2 { fill: var(--accent); background: var(--accent); }
+.oc-o3, .oc-g1 { fill: color-mix(in srgb, var(--accent) 50%, var(--surface)); background: color-mix(in srgb, var(--accent) 50%, var(--surface)); }
+.oc-o4 { fill: var(--muted); background: var(--muted); }
+.oc-legend { list-style: none; margin: 0.6rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 0.2rem 1rem; font-size: 0.86rem; color: var(--muted); }
+.oc-swatch { display: inline-block; width: 0.8em; height: 0.8em; margin-right: 0.45em; vertical-align: -0.05em; }
+.oc-embed { width: 100%; font: 0.8rem/1.4 var(--font-mono); color: var(--text); background: var(--surface-2); border: 1px solid var(--rule); padding: 0.5rem; resize: vertical; }
+.predict { margin: 1.2rem 0 2rem; padding: 1.1rem clamp(1rem, 3vw, 1.5rem); background: var(--surface); border: 1px solid var(--rule); border-left: 3px solid var(--accent); }
+.predict__q { margin: 0 0 0.8rem; padding: 0; font: 700 1.15rem/1.4 var(--font-head); color: var(--text); }
+.predict__list { margin: 0 0 0.8rem; padding-left: 1.4rem; }
+.predict__list li { margin: 0.3rem 0; }
+.predict__reveal { margin: 0; }
+.predict__reveal summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.predict__set { margin: 0; padding: 0; border: 0; min-width: 0; }
+.predict__opt { display: flex; align-items: flex-start; gap: 0.7rem; margin: 0.4rem 0; padding: 0.65rem 0.85rem; min-height: 44px; border: 1px solid var(--rule); background: var(--surface-2); cursor: pointer; font-weight: 500; }
+.predict__opt input { flex: 0 0 auto; width: 1.15rem; height: 1.15rem; margin: 0.15rem 0 0; accent-color: var(--accent); }
+.predict__opt:has(input:checked) { border-color: var(--accent); }
+.predict__opt:has(input:focus-visible) { outline: 3px solid var(--accent-2); outline-offset: 2px; }
+.predict__opt.is-right { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, var(--surface-2)); }
+.predict__opt.is-right::after { content: 'Answer'; margin-left: auto; padding-left: 0.6rem; font: 600 0.72rem/1.6 var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+.predict__opt.is-wrong { border-color: var(--accent-2); }
+.predict__opt.is-wrong::after { content: 'Your pick'; margin-left: auto; padding-left: 0.6rem; font: 600 0.72rem/1.6 var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-2); }
+.predict__bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.8rem; margin-top: 0.8rem; }
+.predict__msg { color: var(--accent-2); font-size: 0.95rem; }
+.predict__check:disabled { opacity: 0.5; cursor: default; }
+.predict__result { margin-top: 1rem; padding-top: 0.9rem; border-top: 1px solid var(--rule); }
+.predict__result p { margin: 0.4rem 0; }
+.predict__verdict { font: 700 1.05rem/1.4 var(--font-head); color: var(--accent-2); }
+.predict__result.is-right .predict__verdict { color: var(--accent); }
+

@@ -10,6 +10,7 @@ related:
   - /science/artificial-gravity/
   - /science/power-and-heat/
   - /places/ascenders-and-sky/
+banner: sc-residential-street
 ---
 
 ## Why there are no windows
