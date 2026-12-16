@@ -1,5 +1,5 @@
 {
-  "_": "Atlas rows with no site scene: viewpoint -> shot id (site/shots/views.json). make-atlas-thumbs.mjs cuts public/site/atlas/<viewpoint>.avif from the shot; src/main.ts shows a thumbnail for these rows instead of the glyph tile. Every atlas row needs one: npm run atlas-thumbs:check (gap 1.38). `stills` are loading-screen pictures only (src/arrival.ts; arrival:check), for rows that keep a glyph tile or another row's thumbnail.",
+  "_": "Atlas rows with no site scene: viewpoint -> shot id (site/shots/views.json). make-atlas-thumbs.mjs cuts public/site/atlas/<viewpoint>.avif from the shot; src/main.ts shows a thumbnail for these rows instead of the glyph tile. Every atlas row needs one: npm run atlas-thumbs:check (gap 1.38). `stills` are loading-screen pictures only (src/arrival.ts; arrival:check), for rows that keep a glyph tile or another row's thumbnail. `captured` rows have no shot: scripts/site/building-thumbs.mjs cuts them from the sim.",
   "thumbs": {
     "spaceport-tower-access": "th-spaceport-tower-access",
     "spaceport-control-room": "th-spaceport-control-room",
@@ -19,7 +19,6 @@
     "earth-transfer-station": "th-earth-transfer-station",
     "glider-over-city": "th-glider-over-city",
     "glider-take-off": "th-glider-take-off",
-    "lantern-berth": "th-lantern-berth",
     "next-station-yard": "th-next-station-yard",
     "racer-pit": "th-racer-pit",
     "shuttle-a03": "th-shuttle-a03",
@@ -35,15 +34,35 @@
     "underframe-reservoir": "th-underframe-reservoir",
     "underframe-root-vessel": "th-underframe-root-vessel",
     "underframe-transit": "th-underframe-transit",
-    "underframe-utility": "th-underframe-utility",
-    "walk-in-lobby": "th-walk-in-lobby"
+    "underframe-utility": "th-underframe-utility"
   },
   "stills": {
     "lantern-berth-tele": "th-lantern-berth-tele",
     "utility-tug-skin-rail": "th-utility-tug-skin-rail",
     "utility-tug-spine": "th-utility-tug-spine",
     "utility-tug-dock": "th-utility-tug-upper",
-    "utility-tug-upper": "th-utility-tug-upper"
+    "utility-tug-upper": "th-utility-tug-upper",
+    "building-compact-house": "th-building-compact-house",
+    "building-family-house": "th-building-family-house",
+    "building-mansion": "th-building-mansion",
+    "building-townhouse": "th-building-townhouse",
+    "building-apartment-court": "th-building-apartment-court",
+    "building-terraced-flats": "th-building-terraced-flats",
+    "building-tower-lobby": "th-building-tower-lobby",
+    "building-cafe": "th-building-cafe",
+    "building-restaurant": "th-building-restaurant",
+    "building-bakery": "th-building-bakery",
+    "building-grocery": "th-building-grocery",
+    "building-bookstore": "th-building-bookstore",
+    "building-pharmacy": "th-building-pharmacy",
+    "building-gym": "th-building-gym",
+    "building-shop": "th-building-shop",
+    "building-school": "th-building-school",
+    "building-childcare": "th-building-childcare",
+    "building-clinic": "th-building-clinic",
+    "building-civic-hall": "th-building-civic-hall",
+    "building-office": "th-building-office",
+    "building-service-shed": "th-building-service-shed"
   },
   "crops": {
     "compute-cargo-tug": [
@@ -76,5 +95,28 @@
       0.25,
       0.267
     ]
-  }
+  },
+  "captured": [
+    "building-compact-house",
+    "building-family-house",
+    "building-mansion",
+    "building-townhouse",
+    "building-apartment-court",
+    "building-terraced-flats",
+    "building-tower-lobby",
+    "building-cafe",
+    "building-restaurant",
+    "building-bakery",
+    "building-grocery",
+    "building-bookstore",
+    "building-pharmacy",
+    "building-gym",
+    "building-shop",
+    "building-school",
+    "building-childcare",
+    "building-clinic",
+    "building-civic-hall",
+    "building-office",
+    "building-service-shed"
+  ]
 }

@@ -171,15 +171,6 @@
     "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
   },
   {
-    "id": "th-walk-in-lobby",
-    "viewpoint": "walk-in-lobby",
-    "alt": "The street door of a stone apartment building from eight metres away, a resident walking up to it.",
-    "overlay": null,
-    "ui": "clean",
-    "settleMs": 4000,
-    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
-  },
-  {
     "id": "th-glider-take-off",
     "viewpoint": "glider-take-off",
     "alt": "From the glider cockpit on the residential street: the instrument panel, a tree-lined road ahead and the megaframe plates overhead.",
@@ -501,6 +492,195 @@
     "overlay": null,
     "ui": "clean",
     "settleMs": 12000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-compact-house",
+    "viewpoint": "building-compact-house",
+    "alt": "The street door of one of Concordia's explorable buildings: compact house, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-family-house",
+    "viewpoint": "building-family-house",
+    "alt": "The street door of one of Concordia's explorable buildings: family house, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-mansion",
+    "viewpoint": "building-mansion",
+    "alt": "The street door of one of Concordia's explorable buildings: mansion, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-townhouse",
+    "viewpoint": "building-townhouse",
+    "alt": "The street door of one of Concordia's explorable buildings: townhouse, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-apartment-court",
+    "viewpoint": "building-apartment-court",
+    "alt": "The street door of one of Concordia's explorable buildings: apartment court, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-terraced-flats",
+    "viewpoint": "building-terraced-flats",
+    "alt": "The street door of one of Concordia's explorable buildings: terraced apartments, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-tower-lobby",
+    "viewpoint": "building-tower-lobby",
+    "alt": "The street door of one of Concordia's explorable buildings: tower lobby, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-cafe",
+    "viewpoint": "building-cafe",
+    "alt": "The street door of one of Concordia's explorable buildings: cafe, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-restaurant",
+    "viewpoint": "building-restaurant",
+    "alt": "The street door of one of Concordia's explorable buildings: restaurant, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-bakery",
+    "viewpoint": "building-bakery",
+    "alt": "The street door of one of Concordia's explorable buildings: bakery, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-grocery",
+    "viewpoint": "building-grocery",
+    "alt": "The street door of one of Concordia's explorable buildings: grocery, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-bookstore",
+    "viewpoint": "building-bookstore",
+    "alt": "The street door of one of Concordia's explorable buildings: bookstore, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-pharmacy",
+    "viewpoint": "building-pharmacy",
+    "alt": "The street door of one of Concordia's explorable buildings: pharmacy, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-gym",
+    "viewpoint": "building-gym",
+    "alt": "The street door of one of Concordia's explorable buildings: gym, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-shop",
+    "viewpoint": "building-shop",
+    "alt": "The street door of one of Concordia's explorable buildings: optician and shop, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-school",
+    "viewpoint": "building-school",
+    "alt": "The street door of one of Concordia's explorable buildings: school, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-childcare",
+    "viewpoint": "building-childcare",
+    "alt": "The street door of one of Concordia's explorable buildings: childcare, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-clinic",
+    "viewpoint": "building-clinic",
+    "alt": "The street door of one of Concordia's explorable buildings: clinic, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-civic-hall",
+    "viewpoint": "building-civic-hall",
+    "alt": "The street door of one of Concordia's explorable buildings: civic hall, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-office",
+    "viewpoint": "building-office",
+    "alt": "The street door of one of Concordia's explorable buildings: office, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-building-service-shed",
+    "viewpoint": "building-service-shed",
+    "alt": "The street door of one of Concordia's explorable buildings: service building, seen from seven metres away.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
     "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
   }
 ]
