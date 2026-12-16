@@ -125,6 +125,15 @@
     "note": "scene atlas"
   },
   {
+    "id": "sc-end-wall-sky-edge",
+    "viewpoint": "end-wall-sky-edge",
+    "alt": "The dark edge of the artificial sky deck, with parks and towers below it and piers and the upper city above.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "scene atlas, map row (both sides of the sky, 2026-12-16)"
+  },
+  {
     "id": "sc-end-wall-axis",
     "viewpoint": "end-wall-axis",
     "alt": "Concentric ledge rings with vaulted halls and gardens on a curved end wall, thinning toward the axis.",

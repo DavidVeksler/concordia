@@ -79,7 +79,7 @@ Each cabin holds 64 seated and 86 standing passengers and weighs 54 t loaded, 40
 
 ## Visit
 
-{% explore viewpoint="ascender-250m" %} {% explore viewpoint="artificial-sky-breakthrough" %} {% explore viewpoint="ascender-cabin" %} {% explore viewpoint="ascender-tower" %} {% explore viewpoint="ascender-near-axis" %} {% explore viewpoint="ascender-hub" %}
+{% explore viewpoint="ascender-250m" %} {% explore viewpoint="artificial-sky-breakthrough" %} {% explore viewpoint="end-wall-sky-edge" %} {% explore viewpoint="ascender-cabin" %} {% explore viewpoint="ascender-tower" %} {% explore viewpoint="ascender-near-axis" %} {% explore viewpoint="ascender-hub" %}
 
 ## Nearby
 

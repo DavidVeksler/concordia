@@ -387,6 +387,16 @@
       "map": "/map/#vp-end-wall-sky-balcony"
     },
     {
+      "id": "end-wall-sky-edge",
+      "name": "End Wall: Above and Below the Sky",
+      "group": "Upper Habitat",
+      "purpose": "Both sides of the artificial sky at once, from 398 m up beside the end wall of Noordung (0.84 g): the edge of the sky deck crosses the view, with the parks, lakes and towers of the city below it and, above it, the machinery on its back, the megaframe piers rising through and the upper city.",
+      "location": "inside",
+      "chapter": "neighborhood",
+      "learnMore": "/places/ascenders-and-sky/#what-you-see",
+      "map": "/map/#vp-end-wall-sky-edge"
+    },
+    {
       "id": "end-wall-airstrip",
       "name": "End Wall: Terrace Airstrip (glider)",
       "group": "Upper Habitat",

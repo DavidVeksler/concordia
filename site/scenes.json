@@ -168,6 +168,12 @@
     "shot": "sc-end-wall-sky-balcony"
   },
   {
+    "viewpoint": "end-wall-sky-edge",
+    "title": "Above and below the sky",
+    "blurb": "The edge of the artificial sky, 398 m up beside the end wall of Noordung (Rotor 2). The city's parks and towers lie below it. Above it are the machinery on its back, the megaframe piers and the upper city.",
+    "shot": "sc-end-wall-sky-edge"
+  },
+  {
     "viewpoint": "end-wall-axis",
     "title": "Upper end wall from the axis side",
     "blurb": "The upper end wall seen from about 2,150 m, at 0.14 g. Concentric ledge rings carry low-gravity halls, vaults and gardens, and the ribs thin toward the bore.",
