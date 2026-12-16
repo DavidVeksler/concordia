@@ -136,7 +136,7 @@ The table below is a scenario, not a forecast. It shows when demand would reach 
 | 10 % of Earth's land in solar | 180 TW | 2083 | 2057 |
 | All sunlight reaching Earth | 173,000 TW | 2132 | 2083 |
 
-A ceiling 9,600 times larger buys 35 more years at 30 percent growth. The land figures use about 12 W of average output per m² of solar farm, the median of recent US plants (SD10, SD11).
+A ceiling 9,600 times larger buys 35 more years at 30 percent growth. The far end of that line, computers that use a star's whole output, has its own problem: [how much radiator a Dyson swarm needs](https://eventide.davidveksler.com/heat/radiators/). The land figures use about 12 W of average output per m² of solar farm, the median of recent US plants (SD10, SD11).
 
 {% diagram "oc-ceiling" "Years until data center demand would reach each ceiling if growth held constant, starting from 60 GW in 2026." %}
 
