@@ -301,6 +301,7 @@
  "th-glider-over-city": "96474fd8bc20",
  "th-glider-take-off": "880483de9c28",
  "th-lantern-berth": "ceb470023662",
+ "th-lantern-berth-tele": "e28d98dfea55",
  "th-lantern-boarding": "ec9b6b21b57a",
  "th-lantern-bridge": "7246aeb698cf",
  "th-lantern-conn": "40abcfe2d830",
@@ -309,8 +310,10 @@
  "th-shuttle-a03": "df76d34a5c3a",
  "th-shuttle-rail": "5496efbee2c1",
  "th-skyhook-wide": "6e2a4652947b",
+ "th-spaceport-control-room": "a5ef8e546ca8",
  "th-spaceport-freighter-access": "e27c2b420cab",
  "th-spaceport-freighter-bridge": "0f65799a22ce",
+ "th-spaceport-tower-access": "3df005619d1d",
  "th-spine-shelter": "c7a8b882cda6",
  "th-underframe-catch-layer": "5e726ca32a7f",
  "th-underframe-entrance": "875f494e81d0",
@@ -322,5 +325,8 @@
  "th-underframe-root-vessel": "c901a47b3216",
  "th-underframe-transit": "10ca4ce5c879",
  "th-underframe-utility": "9679f43116cc",
+ "th-utility-tug-skin-rail": "6a32d232baac",
+ "th-utility-tug-spine": "af8df20cbeae",
+ "th-utility-tug-upper": "694ec98bc08f",
  "th-walk-in-lobby": "ee73b82b45e0"
 }

@@ -1667,7 +1667,7 @@
       "id": "racer-pit",
       "name": "Racer Dock (R1)",
       "group": "Racer",
-      "purpose": "The two-seat racer on its launch deck above the P1 shuttle tubes. Press B and choose Exo Racer to launch through the forward port.",
+      "purpose": "The two-seat racer on its launch deck above the P1 shuttle tubes. Press G to launch through the forward port.",
       "location": "space",
       "chapter": "exterior"
     },
@@ -1675,7 +1675,7 @@
       "id": "shuttle-a03",
       "name": "Shuttle Dock (Gate A03)",
       "group": "Shuttle",
-      "purpose": "The Concordia shuttle at its berth on gate A03 of the passenger spaceport, nose to the terminal. B then 7 launches it: the arms open, the stack backs out onto the outbound lane and turns, and the controls are yours (docs/specs/flyable-shuttle-spec.md).",
+      "purpose": "The Concordia shuttle at its berth on gate A03 of the passenger spaceport, nose to the terminal. G launches it: the arms open, the stack backs out onto the outbound lane and turns, and the controls are yours (docs/specs/flyable-shuttle-spec.md).",
       "location": "space",
       "chapter": "exterior"
     },
@@ -1683,7 +1683,7 @@
       "id": "shuttle-rail",
       "name": "Shuttle Launch Rail (Sled)",
       "group": "Shuttle",
-      "purpose": "The Concordia shuttle on the mass-driver sled at the staging point of the launch rail. B then 9 launches it at 1.5 g to the release speed; the controls are yours at the end of the rail (docs/specs/flyable-shuttle-spec.md).",
+      "purpose": "The Concordia shuttle on the mass-driver sled at the staging point of the launch rail. G launches it at 1.5 g to the release speed; the controls are yours at the end of the rail (docs/specs/flyable-shuttle-spec.md).",
       "location": "space",
       "chapter": "exterior"
     },

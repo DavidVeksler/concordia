@@ -448,5 +448,59 @@
     "ui": "clean",
     "settleMs": 8000,
     "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page; captured by scripts/cutter-bridge-views.mjs for the 2026-12-05 bridge card"
+  },
+  {
+    "id": "th-lantern-berth-tele",
+    "viewpoint": "lantern-berth-tele",
+    "alt": "The response cutter Lantern at its berth, seen close through a long lens.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-spaceport-tower-access",
+    "viewpoint": "spaceport-tower-access",
+    "alt": "The round doorway and sign leading into the spaceport control tower.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-spaceport-control-room",
+    "viewpoint": "spaceport-control-room",
+    "alt": "The spaceport control room, its consoles facing the windows.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-utility-tug-skin-rail",
+    "viewpoint": "utility-tug-skin-rail",
+    "alt": "The personal utility tug at the skin rail of the station.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-utility-tug-spine",
+    "viewpoint": "utility-tug-spine",
+    "alt": "The personal utility tug beside the station spine.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-utility-tug-upper",
+    "viewpoint": "utility-tug-upper",
+    "alt": "The personal utility tug at the upper station of the structure.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
   }
 ]
