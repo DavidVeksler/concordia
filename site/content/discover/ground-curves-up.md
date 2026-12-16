@@ -1,5 +1,6 @@
 ---
-title: "Walk a street that climbs into the sky"
+title: "Why does the ground curve up inside a space habitat?"
+titleSuffix: false
 h1: "Walk a street that climbs into the sky"
 question: Why does the ground curve upward?
 discover: true
@@ -7,8 +8,9 @@ description: "Walk straight along a Concordia street and the ground climbs ahead
 lead: "Look down a Concordia street and the road rises ahead of you until it meets the sky. You are standing on the inside of a cylinder 5 km wide, and the street is a circle you can walk all the way around."
 hero: sci-grav-park
 order: 1
-updated: 2026-10-13
+updated: 2026-12-15
 related:
+  - /science/oneill-cylinder/
   - /science/artificial-gravity/
   - /science/moving-around/
 ogImage: /site/toys/ground-curves-up-og.jpg

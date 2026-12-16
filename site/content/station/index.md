@@ -8,7 +8,7 @@ nav: station
 order: 1
 hero: film-end-lookback
 ogShot: og-exterior-25km-silhouette
-updated: 2026-10-10
+updated: 2026-12-15
 related:
   - /station/generations/
   - /station/building-concordia/
@@ -26,7 +26,7 @@ It rides the Earth-Moon {% term "L5" %} region at lunar distance, 384,400 km fro
 
 ## From the O'Neill cylinder to Concordia {#oneill-cylinder}
 
-An O'Neill cylinder is a rotating tube that makes gravity from spin, with the inside of its hull as the ground. Concordia keeps that rule and changes four things.
+An [O'Neill cylinder](/science/oneill-cylinder/) is a rotating tube that makes gravity from spin, with the inside of its hull as the ground. Concordia keeps that rule and changes four things.
 
 - **Four rotors.** Two turn one way and two the other, so the station has no net spin ([counter-rotation](/science/counter-rotation/)).
 - **A stationary shell.** The shield, radiators and docks stand still around the turning cities.

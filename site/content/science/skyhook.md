@@ -1,19 +1,45 @@
 ---
-title: "Rotating skyhook vs space elevator explained"
-description: "A 600 km orbiting tether, not a space elevator, turns half a revolution in 8 minutes and hands 4.6 km/s between spaceplanes, cutting Earth entry from 11 to 5.4 km/s. Scrub the half-turn."
+title: "Skyhook vs space elevator: how each one works"
+description: "A skyhook is a spinning tether in low orbit that catches craft and throws them on. It needs no miracle material; a space elevator does. Compare the two, then turn a 600 km skyhook yourself."
 lead: A spinning tether 600 km long catches one spaceplane as it arrives and another as it leaves, turns half a revolution in 8 minutes, and lets both go. What the arriving craft loses, the departing craft gains. No propellant buys the speed, and the family's entry into the air starts at 5.4 km/s instead of 11.
 h1: The rotating skyhook
 crumb: Skyhook
 hero: sci-skyhook-half-turn
 nav: science
 order: 13
-updated: 2026-10-18
+updated: 2026-12-15
+about: Skyhook (space tether)
+faq: faq
 related:
   - /science/getting-there/
   - /science/artificial-gravity/
   - /science/moving-around/
   - /journey/
 ---
+
+## What is a skyhook? {#what-is-a-skyhook}
+
+A skyhook is a long cable in low Earth orbit that gives passing spacecraft a push or a brake without burning fuel. A craft flies up to the cable's lower end, hooks on, rides for a few minutes and is let go at a different speed. The cable never touches the ground. Nobody has built one. {% basis "physics" %}
+
+There are two kinds. A **hanging skyhook** points straight down at Earth and its lower end moves slower than orbital speed, so a craft needs less speed to reach it. A **rotating skyhook**, also called a rotovator, turns end over end like a wheel rolling round the planet: its lower tip swings backward as it passes the bottom, slow enough to catch, and throws the craft forward at the top. Hans Moravec worked out the rotating kind in the 1970s, and Boeing studied one for NASA in 2000 and 2001.
+
+## Skyhook vs space elevator {#not-an-elevator}
+
+| | Rotating skyhook | Space elevator |
+| --- | --- | --- |
+| Where it is | Low orbit, passing overhead | Fixed to one spot on the equator |
+| Length | About 600 km in the Boeing study | About 100,000 km in the NASA-funded design by Bradley Edwards |
+| Touches the ground | No | Yes |
+| How you use it | Fly to the tip at hypersonic speed | Climb the cable |
+| Where the energy comes from | Its own orbit, topped up by solar power or returning craft | Power beamed to the climber |
+| Cable material | Fibres sold today, at many times the payload's mass | About 100 GPa, stronger than any cable made |
+| Hardest part | Catching a craft at the tip, on time, every time | Making the cable |
+
+The material is the real difference. The Boeing team wrote that "existing materials will do" for a skyhook. Edwards wrote that steel, Kevlar and carbon fibre are all too weak for an elevator, and that only carbon nanotubes would serve. {% basis "physics" %}
+
+The skyhook on this page is the rotating kind, drawn to scale in Concordia, a fictional station set in 2045. It is 600 km long and its hub orbits at 450 km. The speeds and loads below are calculated from orbital mechanics; the traffic and the vehicles are Concordia's. {% basis "design" %}
+
+{% explore chapter="earthArrival" label="Ride the skyhook in 3D" %}
 
 {% predict "A spaceplane is caught at the tether's upper tip at 9.94 km/s and released at the lower tip half a turn later. How much speed does it lose, with no engine firing?" correct=2 %}
 About 1 km/s
@@ -22,10 +48,6 @@ About 7.6 km/s
 ---
 It gives up 4.6 km/s, and the spaceplane leaves the lower tip at 5.34 km/s. The same tether hands the other spaceplane the same 4.6 km/s, so the pair swaps speeds. {% basis "physics" %}
 {% endpredict %}
-
-## Skyhook or space elevator? {#not-an-elevator}
-
-A space elevator is a fixed cable from the ground up to geostationary orbit, about 35,786 km above the equator, with riders climbing it. The skyhook is a different machine. It is 600 km long, it orbits Earth at the hub's 450 km and turns end over end, and it never touches the ground. Spaceplanes fly up to it and are caught, so nobody climbs anything. It trades a 35,786 km cable for a 600 km one that moves, and the price is a tether heavy enough to need a facility many times the payload. {% basis "design" %}
 
 ## Why the arrival splits across two vehicles {#two-vehicles}
 
@@ -116,6 +138,24 @@ The final burn in the story trims an entry path that already meets the air. The 
 
 {% explore chapter="earthArrival" label="See the arrival in the simulation" %}
 
+## Questions people ask {#faq}
+
+### Is a skyhook possible?
+
+With known materials, on paper, yes. Boeing's study for NASA found that commercial fibres could make a 600 km tether able to catch a payload from a hypersonic aircraft. The open problems are the catch itself, debris cutting the line, and the cost of putting a facility many times heavier than its payload into orbit.
+
+### Has a skyhook ever been built?
+
+No. Long tethers have flown, but none has caught anything. NASA's SEDS flights unreeled 20 km lines in 1993 and 1994, and the shuttle's tethered satellite broke loose in 1996 with about 20 km of line out.
+
+### Would a skyhook fall down?
+
+It would sink a little each time it throws a craft upward, because it gives away some of its own orbital speed. It climbs back by catching craft on their way down, by pushing against Earth's magnetic field with a current in the cable, or with ion engines.
+
+### Why not just build a space elevator?
+
+No cable strong enough exists. A space elevator has to hold up tens of thousands of kilometres of its own weight, and a skyhook a few hundred.
+
 {% deeper "Worked example: tip speeds, load and the swap" basis="physics" %}
 The hub's orbit radius is 6,371 + 450 = 6,821 km. Its speed is v = √(μ ÷ r) with μ = 398,600 km³/s², so v = 7.644 km/s, and its orbital rate is n = v ÷ r = 0.001121 rad/s (a 93.4 minute lap).
 
@@ -141,4 +181,7 @@ The half-turn takes the hub 30.8 degrees along its orbit, 3,669 km, in 480 s. Nu
 - Grant, J., et al., "Hypersonic Airplane Space Tether Orbital Launch (HASTOL) Architecture Study, Phase II Final Report", Boeing and Tethers Unlimited for NIAC, 2001: [niac.usra.edu](https://www.niac.usra.edu/files/studies/final_report/391Grant.pdf) (read 2026-10-17). A 600 km tether with a 1,977 m/s tip speed, Mach 19 catch and a facility 26 times the payload (Table 3-1, PDF pp. 35 to 36); the free-running grapple and near-vertical approach (PDF pp. 13 to 14); no simultaneous up and down catches, and a missed catch still re-enters (PDF p. 25).
 - Bogar, T. J., Bangham, M. E., Forward, R. L., Lewis, M. J., et al., "Hypersonic Airplane Space Tether Orbital Launch System, Phase I Final Report", Boeing for NIAC, 2000: [niac.usra.edu](https://www.niac.usra.edu/files/studies/final_report/355Bogar.pdf) (read 2026-10-17). A 600 km tapered tether, a multi-strand tether that survives impacts, and aluminium conductors braided in for electrodynamic reboost (PDF pp. 7 to 8).
 - Moravec, H., "A Non-Synchronous Orbital Skyhook", Journal of the Astronautical Sciences 25(4), 307 to 322, December 1977: [ri.cmu.edu](https://www.ri.cmu.edu/publications/a-non-synchronous-orbital-skyhook) (read 2026-10-18). The rotating tether and its taper, the scaling behind the tether-mass figures above.
+- Edwards, B. C., "The Space Elevator: NIAC Phase II Final Report", 2003: [niac.usra.edu](https://www.niac.usra.edu/files/studies/final_report/521Edwards.pdf) (read 2026-12-15). A 62,000 mile ribbon fixed to an ocean platform, the 100 GPa strength requirement, and the materials that fall short of it.
+- NASA, "STS-75" (the tethered satellite lost on flight day three, February 1996): [nasa.gov](https://www.nasa.gov/mission/sts-75/) (read 2026-12-15).
+- Wikipedia, "Space tether missions" (SEDS-1 and SEDS-2, 20 km tethers, 1993 and 1994; TSS-1R, 20.7 km planned): [en.wikipedia.org](https://en.wikipedia.org/wiki/Space_tether_missions) (read 2026-12-15).
 {% endsources %}

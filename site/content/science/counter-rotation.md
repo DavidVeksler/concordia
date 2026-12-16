@@ -33,6 +33,8 @@ With the pairs balanced, steering the station by one degree per day takes about 
 
 All four rotors turn at the same rate and give the same 1 g. The only difference a resident can find is the direction of the Coriolis push, which points opposite ways in the two pairs. The ascender cabins lean opposite ways too.
 
+A ship needs the same trick, because it has to turn around in mid-voyage to brake. The fictional *Long Passage*, in the sequel, carries [two small drums that spin in opposite directions](https://titan.davidveksler.com/system/spin-gravity/#why-the-drums-come-in-pairs).
+
 {% explore viewpoint="complete-habitat" overlay="momentum" label="Momentum overlay" %}
 {% explore viewpoint="complete-habitat" overlay="rotational-frame" label="Rotational frame overlay" %}
 {% explore chapter="counterRotation" %}

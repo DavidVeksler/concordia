@@ -1,12 +1,12 @@
 ---
-title: "Artificial gravity: how spin makes 1 g in space"
+title: "Artificial gravity: how fast a station must spin"
 h1: "Artificial gravity"
-description: "Spin makes weight. See how a rotor 5 km wide gives a space habitat a full 1 g at the ground, how weight fades to zero at the axis, and what the Coriolis effect does to a dropped coin."
+description: "A station 224 m in radius must turn twice a minute for 1 g; one 2,500 m in radius, once every 100 seconds. See the table, the comfort limits and why a dropped coin lands to one side."
 lead: "Concordia makes gravity by turning. Each city rotor is a cylinder 5 km wide that spins once every 100 seconds, and the floor is the inside of its outer wall. Climb toward the axis and your weight decreases until you float."
 hero: sky-breakthrough
 nav: science
 order: 1
-updated: 2026-10-10
+updated: 2026-12-15
 related:
   - /science/gliding/
   - /science/counter-rotation/
@@ -22,7 +22,19 @@ Once every 15 minutes
 Once every 100 seconds, 0.6 turns a minute. The ground then moves at 157 m/s, and you feel it as ordinary weight.
 {% endpredict %}
 
-Want the numbers first? [Jump to the calculators](#try-it).
+## How fast must a space station spin for 1 g? {#how-fast}
+
+It depends only on the radius. The bigger the station, the slower it can turn. {% basis "physics" %}
+
+| Radius | Turns per minute for 1 g | One turn takes | Floor speed | Comfort |
+| --- | --- | --- | --- | --- |
+| 56 m | 4.0 | 15 s | 23 m/s | Trained visitors |
+| 224 m | 2.0 | 30 s | 47 m/s | Residents, per Globus and Hall (2017) |
+| 894 m | 1.0 | 60 s | 94 m/s | Residents, per NASA's 1975 study |
+| 2,500 m (a Concordia rotor) | 0.6 | 100 s | 157 m/s | Below every published limit |
+| 3,200 m (O'Neill's 1974 cylinder) | 0.53 | 113 s | 177 m/s | Below every published limit |
+
+For another size, divide 30 by the square root of the radius in metres: 100 m gives 3 turns a minute. No crewed station has yet spun for Earth-like gravity. Concordia is a design you can walk through, and [the calculators below](#try-it) work for any radius.
 
 ## How artificial gravity works: weight from motion {#weight-from-motion}
 
@@ -138,7 +150,7 @@ The radius for 1 g at a given rate is r = g / ω².
 | 2 | 224 m |
 | 4 | 56 m |
 
-The 1975 NASA study set the comfort limit at 1 turn per minute, which forces a radius near 900 m. Globus and Hall recommend up to 2 turns per minute with little adaptation for visitors (a radius near 225 m) and up to 4 with some training for visitors, which would allow a 56 m radius. Concordia uses the lower spin rate for comfort. A million people include children, the elderly and the unwell, so the design stays under the lowest published limit. {% basis "design" %} The published comfort limits, with the rim speed, gravity gradient and Coriolis figure for any radius, are laid out in the [spin tolerance table of the CheatSheets artificial gravity calculator](https://cheatsheets.davidveksler.com/artificial-gravity-calculator.html?utm_source=concordia&utm_medium=referral&utm_campaign=cheatsheets_crosslink&utm_content=science-artificial-gravity#tolerance).
+The 1975 NASA study set the comfort limit at 1 turn per minute, which forces a radius near 900 m. Globus and Hall recommend up to 2 turns per minute with little adaptation for visitors (a radius near 225 m) and up to 4 with some training for visitors, which would allow a 56 m radius. Concordia uses the lower spin rate for comfort. A million people include children, the elderly and the unwell, so the design stays under the lowest published limit. {% basis "design" %} The published comfort limits, with the rim speed, gravity gradient and Coriolis figure for any radius, are laid out in the [spin tolerance table of the CheatSheets artificial gravity calculator](https://cheatsheets.davidveksler.com/artificial-gravity-calculator.html#tolerance).
 {% enddeeper %}
 
 {% sources %}

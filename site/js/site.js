@@ -44,62 +44,37 @@
   // gets "Read the tour" -> /journey/ and a one-line hardware note. The checks below mirror src/fallback.ts (hasWebGL2, isTouchOnly), and
   // site:check fails if the two drift apart.
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Home loop: starts after the page has loaded, so it never competes with the poster, the largest thing on screen.
   var heroVideo = document.querySelector('.hero__video');
   if (heroVideo) {
     if (reduce) heroVideo.remove();
-    else { heroVideo.muted = true; var started = heroVideo.play(); if (started && started.catch) started.catch(function () { /* blocked: the poster stays */ }); }
-  }
-  // Home hero, concept A (growth G2 4.7). A device the 3D world refuses gets the film as the primary button, "Look around" -> /scenes/, the note
-  // with "Send me the link" (share sheet, else copy the Step inside URL) and "Read the tour" -> /journey/. The checks below mirror src/fallback.ts
-  // (hasWebGL2, isTouchOnly), and site:check fails if the two drift apart.
-  var heroStep = document.getElementById('hero-step');
-  var heroNote = document.getElementById('hero-note');
-  if (heroStep && heroNote) {
-    var mm = function (q) { return typeof window.matchMedia === 'function' && window.matchMedia(q).matches; };
-    var webgl2 = false;
-    try {
-      var gl = document.createElement('canvas').getContext('webgl2');
-      if (gl) { webgl2 = true; var lose = gl.getExtension('WEBGL_lose_context'); if (lose) lose.loseContext(); }
-    } catch (e) { webgl2 = false; }
-    var touchOnly = mm('(pointer: coarse)') && mm('(hover: none)') && navigator.maxTouchPoints > 0 && !mm('(any-pointer: fine)');
-    var why = !webgl2 ? 'no-webgl2' : touchOnly ? 'touch-only' : '';
-    if (why) {
-      var film = document.getElementById('hero-film');
-      var look = document.getElementById('hero-look');
-      var read = document.getElementById('hero-read');
-      var noteText = document.getElementById('hero-note-text');
-      var lead = document.querySelector('[data-lead-full]');
-      heroStep.hidden = true;
-      if (film) { film.classList.remove('btn--ghost'); film.classList.add('btn--primary'); }
-      if (look) { look.hidden = false; look.setAttribute('href', '/look/'); }
-      // G12: the beach panorama is the phone's first interaction, above the film; the poster picture behind the text steps aside.
-      var heroPano = document.querySelector('.hero__pano');
-      if (heroPano) {
-        heroPano.hidden = false;
-        import('/site/js/pano.js').then(function (m) { m.mount(heroPano); }).catch(function () { /* the poster stays */ });
-      }
-      if (read) read.hidden = false;
-      // The lead's first two sentences only: "Concordia, 2045. A million people, 384,400 km from Earth."
-      if (lead) { var two = lead.textContent.match(/^(.*?\.\s.*?Earth\.)/); if (two) lead.textContent = two[1]; }
-      if (noteText) noteText.textContent = why === 'no-webgl2'
-        ? 'This browser has no WebGL 2, so the 3D city cannot run here.'
-        : 'The full 3D city runs best on a computer.';
-      heroNote.hidden = false;
-      var hero = document.querySelector('[data-hero]');
-      if (hero) hero.setAttribute('data-hero', why);
+    else {
+      var startHero = function () { heroVideo.muted = true; var started = heroVideo.play(); if (started && started.catch) started.catch(function () { /* blocked: the poster stays */ }); };
+      if (document.readyState === 'complete') startHero(); else window.addEventListener('load', startHero);
     }
-    var send = document.getElementById('hero-send');
-    var sent = document.getElementById('hero-sent');
-    if (send) {
-      send.addEventListener('click', function () {
-        var url = new URL(heroStep.getAttribute('href'), location.href).href;
-        var done = function (text) { if (sent) sent.textContent = text; };
-        if (navigator.share) { navigator.share({ title: 'Concordia', text: 'A city in space you can walk through. Open it on a computer.', url: url }).catch(function () { /* dismissed */ }); return; }
-        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function () { done('Link copied'); }, function () { done(url); });
-        else done(url);
+  }
+  // YouTube embeds: the player loads when its figure is about to be seen, or at once from the film button.
+  var loadFrame = function (f) { if (!f.src && f.dataset.src) f.src = f.dataset.src; };
+  var frames = document.querySelectorAll('.video-embed iframe[data-src]');
+  if (frames.length && 'IntersectionObserver' in window) {
+    var frameObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { loadFrame(en.target); frameObserver.unobserve(en.target); } });
+    }, { rootMargin: '300px 0px' });
+    Array.prototype.forEach.call(frames, function (f) { frameObserver.observe(f); });
+  } else Array.prototype.forEach.call(frames, loadFrame);
+  // Moving figures load and play only near the viewport; the still underneath shows until then.
+  var loops = document.querySelectorAll('.figure__video');
+  if (reduce) Array.prototype.forEach.call(loops, function (v) { v.remove(); });
+  else if (loops.length && 'IntersectionObserver' in window) {
+    var loopObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) { en.target.pause(); return; }
+        var p = en.target.play(); if (p && p.catch) p.catch(function () { /* blocked: the still stays */ });
       });
-    }
+    }, { rootMargin: '200px 0px' });
+    Array.prototype.forEach.call(loops, function (v) { v.muted = true; loopObserver.observe(v); });
   }
+  // The hero's device probe and its phone layout are in hero.js, inlined after the hero (it must run before the page below is painted).
 
   // "Watch the film (2:40)": scroll to the embed and start it in place (the link's #film anchor is the no-JS path).
   Array.prototype.forEach.call(document.querySelectorAll('[data-film-play]'), function (link) {
@@ -108,6 +83,7 @@
       var frame = target && target.querySelector('iframe');
       if (!frame) return;
       e.preventDefault();
+      loadFrame(frame);
       if (!/autoplay=1/.test(frame.src)) frame.src = frame.src + (frame.src.indexOf('?') < 0 ? '?' : '&') + 'autoplay=1';
       frame.setAttribute('loading', 'eager');
       target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });

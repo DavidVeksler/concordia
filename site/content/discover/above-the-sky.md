@@ -1,5 +1,6 @@
 ---
-title: "Ride up through the sky and get lighter"
+title: "What is above the sky in a rotating space habitat?"
+titleSuffix: false
 h1: "Ride up through the sky and get lighter"
 question: What is above the sky?
 discover: true
@@ -7,7 +8,7 @@ description: "From the street the sky looks like a sky. Ride the ascender throug
 lead: "From the street the sky looks like a sky. The ascender takes you through it at 450 m, and it turns out to be machinery: lit panels on frames, with the whole width of the rotor opening out above."
 hero: sky-breakthrough
 order: 3
-updated: 2026-10-13
+updated: 2026-12-15
 related:
   - /science/light-and-sky/
   - /places/ascenders-and-sky/

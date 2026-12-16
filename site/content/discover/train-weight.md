@@ -1,5 +1,6 @@
 ---
-title: "Ride a train that changes your weight"
+title: "Can a train change your weight on a space station?"
+titleSuffix: false
 h1: "Ride a train that changes your weight"
 question: Can a train change your weight?
 discover: true
@@ -7,7 +8,7 @@ description: "Ride Concordia’s ring metro and feel about 33% lighter against t
 lead: "On Concordia the ring metro changes how much you weigh without changing where you stand. Ride against the spin at 100 km/h and you weigh 0.66 g. Ride with it at 90 km/h and you weigh 1.33 g."
 hero: jr-metro
 order: 2
-updated: 2026-12-10
+updated: 2026-12-15
 related:
   - /science/moving-around/
   - /science/artificial-gravity/

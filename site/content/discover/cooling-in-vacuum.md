@@ -1,5 +1,5 @@
 ---
-title: "Cool a city of a million in vacuum"
+title: "How do you cool a space station in a vacuum?"
 h1: "Cool a city of a million in vacuum"
 question: How does a city cool itself in vacuum?
 discover: true
@@ -7,7 +7,7 @@ description: "A city of a million people makes about 40 GW of waste heat, and sp
 lead: "A city of a million people and its machines make about 40 GW of heat, and vacuum provides no air to carry it away. Radiators reject this heat as light; hotter panels need less area."
 hero: st-radiator-field
 order: 5
-updated: 2026-10-13
+updated: 2026-12-15
 related:
   - /science/power-and-heat/
   - /places/exterior/
@@ -37,9 +37,9 @@ Open the thermal overlay on the whole station. The radiator banks stand off the 
 
 In vacuum there is no air to carry heat away and no ground to conduct it into. A hot surface loses energy one way only: by radiating it. Each square metre of a panel at temperature T sheds ε × σ × T⁴ per side, where ε is how well the surface radiates and σ is Stefan's constant. {% basis "physics" %} At 450 K and ε of 0.9, that is 2.1 kW per square metre.
 
-The temperature is a choice. Hotter panels shed more per square metre and need fewer square metres, but the heat has to be carried to them at that temperature. Concordia lifts heat from the 300 K city to the radiators with heat pumps and runs the panels at 380 to 500 K. {% basis "design" %} For 40 GW at 450 K that comes to 19 km² of panel on one side. The scene carries 248 modules of 400 by 200 m, 19.8 km² in all, in eight banks standing off the hull. A ship has no city to keep at 300 K and runs far hotter. In the sequel, the fusion transport Long Passage [sprays droplets that glow at 1,200 K](https://titan.davidveksler.com/nuclear/radiators-throwing-heat-away/?utm_source=concordia&utm_medium=referral&utm_campaign=titan_crosslink&utm_content=discover-cooling-in-vacuum#why-droplets) in place of panels.
+The temperature is a choice. Hotter panels shed more per square metre and need fewer square metres, but the heat has to be carried to them at that temperature. Concordia lifts heat from the 300 K city to the radiators with heat pumps and runs the panels at 380 to 500 K. {% basis "design" %} For 40 GW at 450 K that comes to 19 km² of panel on one side. The scene carries 248 modules of 400 by 200 m, 19.8 km² in all, in eight banks standing off the hull. A ship has no city to keep at 300 K and runs far hotter. In the sequel, the fusion transport Long Passage [sprays droplets that glow at 1,200 K](https://titan.davidveksler.com/nuclear/radiators-throwing-heat-away/#why-droplets) in place of panels.
 
-How radiators are sized, saturate and get dust-covered on real stations and surface bases is in the [thermal section of the CheatSheets space habitat guide](https://cheatsheets.davidveksler.com/space-habitats-life-support.html?utm_source=concordia&utm_medium=referral&utm_campaign=cheatsheets_crosslink&utm_content=discover-cooling-in-vacuum#thermal-power). The calculator leaves out sunlight on the panels, the work the heat pumps do, and the rotary joints that pass heat out of the spinning rotors. Each of those needs development work before anyone builds it at this scale. {% basis "challenge" %} The same radiator arithmetic decides whether computers in orbit can ever compete with data centers on the ground: see [how big a radiator 1 MW of chips needs in space](/research/data-centers-in-space/#radiator-size).
+How radiators are sized, saturate and get dust-covered on real stations and surface bases is in the [thermal section of the CheatSheets space habitat guide](https://cheatsheets.davidveksler.com/space-habitats-life-support.html#thermal-power). The calculator leaves out sunlight on the panels, the work the heat pumps do, and the rotary joints that pass heat out of the spinning rotors. Each of those needs development work before anyone builds it at this scale. {% basis "challenge" %} The same radiator arithmetic decides whether computers in orbit can ever compete with data centers on the ground: see [how big a radiator 1 MW of chips needs in space](/research/data-centers-in-space/#radiator-size).
 
 {% deeper "The radiator equation" %}
 For a fixed emissivity, radiated power per square metre depends on temperature.

@@ -39,7 +39,7 @@ Behind the masts the spine holds the converter hall, rows of valve halls, breake
 
 ## Starting from nothing
 
-If the solar link ever fails, the station needs a way to restart without it. Fission is the conservative baseline for this {% term "black start" %}. Two reactors stand on masts at the aft rim, 250 MWe each, behind shadow shields. Each makes about 700 MW of heat and rejects 450 MW of it through radiator petals held edge-on to the Sun. They provide emergency restart power. {% basis "challenge" %}
+If the solar link ever fails, the station needs a way to restart without it. Fission is the conservative baseline for this {% term "black start" %}. Two reactors stand on masts at the aft rim, 250 MWe each, behind [shadow shields](https://titan.davidveksler.com/nuclear/shadow-shields-and-neutrons/), which block radiation only in the direction of the people. Each makes about 700 MW of heat and rejects 450 MW of it through radiator petals held edge-on to the Sun. They provide emergency restart power. {% basis "challenge" %}
 
 {% shot "sci-reactor-mast" "A black-start reactor on its mast, behind the shadow shield." %}
 

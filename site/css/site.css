@@ -225,7 +225,7 @@ code { background: var(--surface-2); padding: 0.1em 0.35em; border-radius: 4px; 
 .figure img { height: auto; }
 .figure__placeholder { aspect-ratio: 16 / 9; display: grid; place-items: center; padding: 1.5rem; text-align: center; color: var(--muted); border: 1px dashed var(--rule); font-size: 0.95rem; }
 .figure__frame { position: relative; }
-.figure__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius); background: var(--surface); }
+.figure__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius); }
 @media (prefers-reduced-motion: reduce) { .figure__video { display: none; } }
 .figure figcaption { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; margin-top: 0.6rem; font-size: 0.92rem; color: var(--muted); }
 .figure-pair { display: grid; grid-template-columns: 1fr; gap: 1.25rem; margin: 2rem 0; }

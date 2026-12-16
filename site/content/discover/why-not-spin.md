@@ -1,5 +1,5 @@
 ---
-title: "Try to turn a spinning space station"
+title: "Why is a spinning space station hard to turn?"
 h1: "Try to turn a spinning space station"
 question: Why doesn't the whole station spin?
 discover: true
@@ -7,7 +7,7 @@ description: "Concordia's four city rotors spin, yet the station holds still. Th
 lead: "Four rotors turn at the heart of Concordia, but the station as a whole does not. The rotors spin in opposite pairs so their angular momentum cancels, reducing the torque needed to change the station's orientation."
 hero: sci-cr-momentum-bay
 order: 4
-updated: 2026-10-13
+updated: 2026-12-15
 related:
   - /science/counter-rotation/
   - /places/axis-and-spine/

@@ -150,7 +150,7 @@ A gap built into a structure so it can stretch without tearing. A rotor's wall g
 An asteroid whose orbit brings it close to Earth's. The few that pass slowly enough can be steered into the Earth-Moon system for a small push. Concordia's first metal came from them. See [mining](/science/mining/).
 
 ### O'Neill cylinder
-A rotating-cylinder settlement proposed by Gerard O'Neill in the 1970s. Concordia is a mature descendant with four rotors. See [five generations](/station/generations/).
+A rotating-cylinder settlement proposed by Gerard O'Neill in the 1970s. Concordia is a mature descendant with four rotors. See [inside an O'Neill cylinder](/science/oneill-cylinder/).
 
 ### Outer Space Treaty
 The 1967 treaty that bars any country from claiming space and makes each state answer for its nationals' activities there, private ones included. See [governance](/station/governance/).

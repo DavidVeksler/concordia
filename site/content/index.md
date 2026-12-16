@@ -5,7 +5,13 @@ description: "Concordia is a city in space you can visit from your browser: walk
 lead: "Concordia, 2045. A million people, 384,400 km from Earth. Walk it, drive it, fly it. Free, in your browser."
 hero: home-beach
 nav: home
-updated: 2026-12-02
+video:
+  id: 3KhoQ9hV94o
+  name: "Concordia trailer: a rotating space city you can visit in your browser"
+  description: "Follow one family from their kitchen through the metro, above the artificial sky and out to Earth. Rendered from the browser simulation."
+  uploaded: 2026-12-03
+  seconds: 181
+updated: 2026-12-15
 ---
 
 ## Where to?
@@ -25,7 +31,7 @@ whole | See it whole | 21 km, from outside. | Look | /explore/?viewpoint=complet
 
 ## The film {#the-film}
 
-{% video "3KhoQ9hV94o" "Concordia" "A 2:40 visit, rendered from the simulation." id="film" %}
+{% video "3KhoQ9hV94o" "Concordia" "A three-minute visit, rendered from the simulation." id="film" %}
 
 ## Is this real?
 
@@ -38,7 +44,7 @@ It is a design, worked out. The physics is real and the numbers are checked.
 1 million | design population
 {% endfacts %}
 
-[How it works →](/science/)
+[How it works →](/science/) · [What is an O'Neill cylinder?](/science/oneill-cylinder/) · [How fast must a station spin?](/science/artificial-gravity/#how-fast) · [Do data centers in space make sense?](/research/data-centers-in-space/)
 
 ## Life aboard
 
@@ -80,7 +86,7 @@ Concordia sits in the Earth-Moon L5 region, 384,400 km from Earth. It is built m
 
 ## A space colony built as a city
 
-A space colony is an orbital settlement intended for permanent residence. Gerard O'Neill proposed the rotating-cylinder version in the 1970s. Concordia develops that design with four O'Neill-style cylinder cities with a stationary shield around them, an industrial rotor, Ehricke, beside them and room for a million people. [How it differs from the 1970s design](/station/#oneill-cylinder) is on the station page.
+A space colony is an orbital settlement intended for permanent residence. Gerard O'Neill proposed the rotating-cylinder version, [the O'Neill cylinder](/science/oneill-cylinder/), in the 1970s. Concordia develops that design with four O'Neill-style cylinder cities with a stationary shield around them, an industrial rotor, Ehricke, beside them and room for a million people. [How it differs from the 1970s design](/station/#oneill-cylinder) is on the station page.
 
 ## Start here
 
