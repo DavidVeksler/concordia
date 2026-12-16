@@ -1,0 +1,35 @@
+{
+ "_": "Limits for npm run site:matrix -- --budgets. first view (firstKB) binds at phone width, uncompressed. place: three figures at full phone density, two of them fetched ahead by the browser. art: the paintings are the content. updates: the whole history is one page, about 540 kB of HTML before compression.",
+ "all": {
+  "lcpPhone": 4000,
+  "lcpWide": 2500,
+  "firstKB": 700,
+  "jsKB": 60,
+  "cls": 0.02
+ },
+ "perTemplate": {
+  "home": {
+   "lcpPhone": 5000,
+   "firstKB": 1000
+  },
+  "place": {
+   "firstKB": 980
+  },
+  "art": {
+   "firstKB": 760
+  },
+  "updates": {
+   "firstKB": 780
+  },
+  "look": {
+   "firstKB": 1150
+  },
+  "map": {
+   "cls": 0.03,
+   "jsKB": 80
+  },
+  "research": {
+   "jsKB": 90
+  }
+ }
+}

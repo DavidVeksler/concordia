@@ -100,10 +100,10 @@ Nothing in a rotor pulls things toward the floor. Let go of something and the on
 
 - **At the exact axis, a still object stays put.** The air there does not move, so nothing pushes it, with air or without.
 - **Anywhere else, it keeps the speed it had.** Let go from a tower and it moves at the floor's speed at that height, sideways, in a straight line. The floor curves up to meet it. A resident sees it fall and curve backward.
-- **Near the axis that straight line is slow and long.** Cargo let go 50 m from the axis moves at only 3.1 m/s. In vacuum it coasts for 13 minutes, then the floor sweeps into it almost sideways at 156 m/s. It moves nearly tangentially until the rotating floor reaches it.
+- **Near the axis that straight line is slow and long.** Cargo let go 50 m from the axis moves at only 3.1 m/s. In vacuum it coasts for 13 minutes, then the floor sweeps into it almost sideways at 157 m/s. It moves nearly tangentially until the rotating floor reaches it.
 - **The air changes that.** The air turns faster than the drifting cargo, so the headwind pushes it spinward and spins it up. More spin carries it outward faster, and drag caps its speed. The same parcel in air lands in under 4 minutes at 38 m/s.
 
-{% widget "release-lab" "Two views of an object let go inside the rotor, from outside and from the floor, with air or in vacuum. A steel ball let go at the 450 m sky lands 221 m antispinward of the spot below after 11.4 s. Cargo let go 50 m from the axis takes 13 minutes in vacuum and is hit sideways at 156 m/s; with air it lands after 220 s at 38 m/s." %}
+{% widget "release-lab" "Two views of an object let go inside the rotor, from outside and from the floor, with air or in vacuum. A steel ball let go at the 450 m sky lands 221 m antispinward of the spot below after 11.4 s. Cargo let go 50 m from the axis takes 13 minutes in vacuum and is hit sideways at 157 m/s; with air it lands after 220 s at 38 m/s." %}
 
 The air supplies the angular momentum and energy, which it receives from the rotor. Drag pushes the object toward the air's own motion, so it hands over angular momentum. The rotor's air holds 45 million tonnes and is kept turning by the floor and the walls, so the share one parcel takes is far too small to measure. {% basis "physics" %}
 

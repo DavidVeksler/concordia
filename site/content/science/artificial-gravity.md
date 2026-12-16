@@ -132,7 +132,7 @@ Drop a coin from 2 m at the ground. It falls for t = √(2h / g) = √(4 / 9.8) 
 
 {% eq %}
 x = ω × g × t³ / 3
-x = 0.0626 × 9.8 × 0.64³ / 3 = 0.053 m
+x = 0.0626 × 9.8 × 0.64³ / 3 = 0.054 m
 {% endeq %}
 
 The coin lands 5 cm from where it would on Earth, against the spin.

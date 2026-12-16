@@ -112,6 +112,7 @@
     if (!/^[a-z0-9-]+$/.test(name)) return;
     import('/site/js/widgets/' + name + '.js').then(function (m) {
       if (m && typeof m.mount === 'function') { el.innerHTML = ''; m.mount(el); }
-    }).catch(function () { /* fallback paragraph remains */ });
+      el.setAttribute('data-live', '');
+    }).catch(function () { el.setAttribute('data-live', ''); /* fallback paragraph remains */ });
   });
 })();

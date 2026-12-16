@@ -7,6 +7,7 @@ lead: Each generation of space habitat develops a capability used by its success
 nav: station
 order: 2
 hero: st-megaframe-base
+banner: sc-estates-lake-terrace
 updated: 2026-12-15
 related:
   - /station/building-concordia/

@@ -4,6 +4,7 @@ h1: "The spaceport"
 description: 'Concordia''s passenger port sits on the station axis: a zero-g hall, two counter-rotating lounge wheels with a 1 g street, coach gates and a tow to the Earth launch guideway.'
 lead: 'Everyone who arrives from Earth or the Moon comes through the spaceport at the forward end. Passengers float through a zero-g hall, wait in gravity on a wheel, and board coaches at radial gates; freighters berth on long piers outside.'
 hero: pl-spaceport-hero
+banner: sc-passenger-terminal
 nav: places
 order: 9
 group: works

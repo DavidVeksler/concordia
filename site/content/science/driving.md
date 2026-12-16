@@ -18,7 +18,7 @@ related:
 ---
 
 {% facts %}
-156 m/s | speed of the floor, 560 km/h, the spin's rim speed | physics
+157 m/s | speed of the floor, 560 km/h, the spin's rim speed | physics
 2.74 g | what a car feels at 370 km/h spinward | design
 0.12 g | what it feels at 370 km/h antispinward | design
 2.1 s | full down thrust from the cold-gas store | design

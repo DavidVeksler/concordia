@@ -24,6 +24,9 @@ The generator re-exports `site/data/sim-index.json` (viewpoints, chapters, overl
   page whose front matter has `type: scenes`, grouped by the sim's viewpoint groups.
 - `site/llms-extra.md` appended to `llms.txt` and `llms-full.txt` (`{{origin}}` is replaced). `site/site.config.json`: origin is the only place the hostname lives.
 
+- `site/css/*.css` the stylesheet's parts in name order; tokens come from `src/design-tokens.css`. `site/data/` holds the number register, page budgets and calculator heights.
+- Components, `banner:`, `stepIn:`, stills and the checks: `docs/content.md`.
+
 ## Front matter (YAML)
 
 ```yaml
@@ -33,7 +36,7 @@ description: 150 to 200 characters # meta and social description; the gate enfor
 lead: Plain-language lead, 2 to 4 sentences. Inline Markdown and {% term "x" %} allowed.
 nav: science                       # header highlight: station | science | places | journey (defaults to the first path segment)
 order: 1                           # sort order among siblings (hub grid, previous/next); default 999
-hero: sky-breakthrough             # shot id: full-bleed hero image (and og image if public/site/shots/<id>-og.jpg exists)
+hero: sky-breakthrough             # shot id: opening picture (and og image if public/site/shots/<id>-og.jpg exists)
 updated: 2026-10-10                # default: date of the last git commit touching the file
 related: [/science/counter-rotation/]   # "Related" list (paths with trailing slash)
 h1: Optional different heading     # default: title

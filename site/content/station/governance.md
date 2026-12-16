@@ -67,7 +67,7 @@ Everything in this section is the story. Concordia's markets run on top of a str
 | C4 No single command | No person, company or machine holds a command that can vent every city, stop every bearing, cut all cooling or shut every power source. |
 | C5 The door is open | Every resident can leave at no cost from a bond held on Earth. Nobody is held aboard for debt or by contract. |
 | C6 The line to Earth stays open | The operator cannot cut a resident's link to lawyers, consulates, press, family or other employers. |
-| C7 Every resident owns | One Resident share each, on the same terms, never diluted, paying the energy dividend. Property, not a benefit. |
+| C7 Every resident owns | One Resident share each, on the same terms, never diluted, paying the energy dividend. The share is property. |
 
 The residents' authority can issue immediate orders during emergencies involving pressure, fire or spin. Its orders lapse unless the Resident class renews them, and the Court reviews each one.
 

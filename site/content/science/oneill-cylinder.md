@@ -7,6 +7,7 @@ lead: "An O'Neill cylinder is a proposed space habitat: a hollow tube 32 km long
 nav: science
 order: 2
 hero: sc-rotor3-rooftop-panorama
+banner: sc-rotor4-lakeside-plaza
 ctaViewpoint: rotor3-rooftop-panorama
 ctaLabel: Stand inside one · 3D
 updated: 2026-12-15

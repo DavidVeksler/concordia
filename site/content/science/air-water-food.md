@@ -4,6 +4,7 @@ h1: "Air, water and food"
 description: "A space habitat breathes sea-level air, drinks recycled water and eats food grown in the upper city. Follow sewage to fertiliser, crop waste to larvae, fish and hens, and see why 2% comes from Earth."
 lead: "Concordia breathes air at Earth sea-level pressure, drinks water it has used many times and eats food grown in the upper city: greens and grain, fish, eggs and chicken. The loops are almost closed. About 2 percent of the food comes from Earth, including speciality foods and supplements."
 hero: sci-awf-farm
+banner: sc-farm-grow-deck
 nav: science
 order: 5
 updated: 2026-11-21

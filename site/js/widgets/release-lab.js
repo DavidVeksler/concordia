@@ -76,7 +76,7 @@ export function mount(el) {
     h('div', { class: 'w-grid' },
       h('div', { class: 'w-controls' }, height.el, start.el, body.el, air.el),
       h('div', { class: 'w-results' }, out.el)),
-    h('p', { class: 'w-hint' }, 'Solid: the path with the setting you chose. Dashed: the same release with the atmosphere switched. Orange flag: the floor spot that was directly below at release. '
+    h('p', { class: 'w-hint' }, 'Solid: the path with the setting you chose. Dashed: the same release with the atmosphere switched. Green flag: the floor spot that was directly below at release. '
       + 'Drag model: quadratic, against the velocity through the local air, air density thinning towards the axis; sphere Cd 0.47, cube 1.05, a person spread flat 0.5 m².'));
 
   // ---------------------------------------------------------------- model

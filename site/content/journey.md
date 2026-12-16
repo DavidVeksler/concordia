@@ -5,6 +5,7 @@ description: Follow a family of five from breakfast in Rotor 1 to a shuttle boun
 lead: A family of five lives in the Arbor Quarter of Tsiolkovsky (Rotor 1). Today they leave Concordia for Earth. The route takes them through a neighborhood, a metro, a sky, a farm, a spine, a shipyard and a launcher, and each stop teaches one idea.
 nav: journey
 hero: jr-ascender
+banner: sc-ascender-250m
 related:
   - /science/artificial-gravity/
   - /places/

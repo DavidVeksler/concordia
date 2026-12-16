@@ -87,11 +87,12 @@
 
 .breadcrumbs { margin: 0 0 1rem; font-size: var(--fs-0); }
 .breadcrumbs ol { list-style: none; display: flex; flex-wrap: wrap; padding: 0; margin: 0; color: var(--muted); }
-.breadcrumbs li { margin: 0; }
+.breadcrumbs li { margin: 0; display: flex; align-items: center; }
 .breadcrumbs li + li::before { content: '/'; margin: 0 0.5em; }
 .breadcrumbs a { color: var(--muted); display: inline-block; padding-block: 0.2rem; }
 
 /* ---------------------------------------------------------------- the frame: one left edge; text keeps its measure, pictures take the width */
+.content:not(:has(*)) { display: none; }
 .content { max-width: calc(var(--wide) + 2 * var(--gutter)); margin: 2rem auto 0; padding: 0 var(--gutter) 1rem; }
 :where(.content) :where(p, ul, ol, dl, h3, h4, blockquote) { max-width: var(--prose); }
 .content ul, .content ol { padding-left: 1.25em; }

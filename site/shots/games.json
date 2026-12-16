@@ -68,7 +68,7 @@
   {
     "id": "gm-roadster-cockpit",
     "static": true,
-    "alt": "The Roadster cockpit parked on an Arbor street: round speed, power and tyre-load dials, a map screen, and a tower and cherry trees ahead with the city curving overhead.",
+    "alt": "The Roadster cockpit on an Arbor street: round dials, a map screen, and a tower and cherry trees under the city curving overhead.",
     "note": "for /games/: in-game capture from docs/img/roadster/, converted with scripts/site/convert-shots.py"
   },
   {

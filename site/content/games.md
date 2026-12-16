@@ -87,7 +87,7 @@ At the dock or the rail, press B to launch. From anywhere in Space mode, B opens
 
 {% shot "gm-roadster-cockpit" "The Roadster's cockpit on an Arbor street. The right-hand dial reads effective tyre load, which is the number a driver here watches." %}
 
-The Roadster is an electric two-seat sports car that you board on any street. The floor of a rotor moves at 156 m/s, so a car driving spinward weighs more and a car driving the other way weighs less: 2.74 g at 370 km/h spinward, 0.12 g at the same speed antispinward. Tyre grip follows the weight, so it launches to 100 km/h in 2.47 s spinward and 3.27 s against the spin. {% basis "design" %}
+The Roadster is an electric two-seat sports car that you board on any street. The floor of a rotor moves at 157 m/s, so a car driving spinward weighs more and a car driving the other way weighs less: 2.74 g at 370 km/h spinward, 0.12 g at the same speed antispinward. Tyre grip follows the weight, so it launches to 100 km/h in 2.47 s spinward and 3.27 s against the spin. {% basis "design" %}
 
 Cold-gas thrusters push the tyres down when the felt weight drops, for 2.1 s from the 40 kg store. Assisted mode keeps the felt weight between 0.5 g and 2.0 g by capping speed; manual mode removes the cap and lets the road run out under you.
 

@@ -168,7 +168,7 @@ The tether turns half a revolution against the local vertical in 480 s, so ω = 
 
 so the top tip moves at 7.644 + 2.300 = 9.944 km/s and the bottom tip at 7.644 − 2.300 = 5.345 km/s. One swap hands across 9.944 − 5.345 = 4.599 km/s, and the other craft gains the same.
 
-Load: the turn alone gives (ω + n)² × L = 0.017630 km/s², which is 1.80 g. Earth's pull is a little weaker at the upper tip than at the hub (7.85 m/s² at the upper tip against 8.55 at the hub), and the tether carries the difference, 0.07 g. The sum is 1.87 g at the top, 1.76 g level and 1.88 g at the bottom, always pointing away from the hub.
+Load: the turn alone gives (ω + n)² × L = 0.017630 km/s², which is 1.80 g. Earth's pull is a little weaker at the upper tip than at the hub (7.86 m/s² at the upper tip against 8.57 at the hub), and the tether carries the difference, 0.07 g. The sum is 1.87 g at the top, 1.76 g level and 1.88 g at the bottom, always pointing away from the hub.
 
 Entry: the lower tip is 150 km up at 5.345 km/s. A circular orbit there needs 7.818 km/s, so the craft is 2.47 km/s short and its orbit dips inside Earth. From the vis-viva equation, v = √(μ × (2 ÷ r − 1 ÷ a)), the speed at the 120 km interface is 5.397 km/s, 110 s later. The energy ratio against an 11.0 km/s entry is (5.397 ÷ 11.0)² = 0.24.
 

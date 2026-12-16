@@ -1,0 +1,144 @@
+{
+ "sources": {
+  "research/freight-system.md": [
+   "docs/specs/freight-trade-study-output.txt",
+   "docs/specs/freight-system-trade-study.md"
+  ],
+  "science/skyhook.md": [
+   "docs/specs/earth-arrival-skyhook-output.txt"
+  ],
+  "science/driving.md": [
+   "docs/specs/roadster-output.txt"
+  ]
+ },
+ "numbers": {
+  "about.md": {
+   "156": "docs/18_qa_performance.md, shader programs before",
+   "590": "[UNVERIFIED] no document found in the repo; the figure has been on the page since it was written",
+   "1080": "display resolution",
+   "422": "[UNVERIFIED] no document found in the repo; the figure has been on the page since it was written",
+   "658": "[UNVERIFIED] no document found in the repo; the figure has been on the page since it was written"
+  },
+  "discover/hull-breach.md": {
+   "0.01005": "-ln(0.99)"
+  },
+  "games.md": {
+   "2.74": "docs/specs/roadster-spec.md section 6",
+   "2.47": "docs/specs/roadster-spec.md, as built"
+  },
+  "places/megaframe-city.md": {
+   "241": "docs/27_end_walls.md, upper wall viaduct",
+   "246": "docs/specs/terrace-runway-spec.md"
+  },
+  "places/shipyard.md": {
+   "70.8": "density of liquid hydrogen at its boiling point, kg/m3",
+   "16000": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "27500": "midpoint of the 25 to 30 kt on the page (docs/22_shipyard.md)",
+   "43500": "worked step, recomputed 2026-12-15 from the values printed beside it"
+  },
+  "press.md": {
+   "1440": "image height in pixels"
+  },
+  "research/data-centers-in-space.md": {
+   "3700": "3,717 in docs/specs/space-data-centers-output.txt, rounded",
+   "7400": "7,434 in docs/specs/space-data-centers-output.txt, rounded",
+   "560": "140 platforms of 4 clusters (docs/site/facts.md, compute field)",
+   "0.112": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "526": "energy cost a year of the Today preset (2,496 less 1,970)",
+   "2496": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "2.87": "docs/specs/space-data-centers-spec.md, superseded ratio quoted in the changelog"
+  },
+  "science/air-water-food.md": {
+   "34.5": "NASA-STD-3001 brief OCHMO-TB-003, cited on the page",
+   "0.146": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "1.157": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "101.3": "standard atmosphere, 101.325 kPa",
+   "92.3": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "88.1": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "93": "ISS water recovery before 2023, NASA, cited on the page"
+  },
+  "science/artificial-gravity.md": {
+   "560": "156.5 m/s in km/h, rounded from 563",
+   "0.007": "worked step, recomputed 2026-12-15 from the values printed beside it"
+  },
+  "science/counter-rotation.md": {
+   "0.01745": "one degree in radians"
+  },
+  "science/driving.md": {
+   "560": "156.5 m/s in km/h, rounded from 563",
+   "2.47": "docs/specs/roadster-spec.md, as built",
+   "2.79": "docs/specs/roadster-spec.md, as built"
+  },
+  "science/getting-there.md": {
+   "847": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "7321": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "195861": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "0.197": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "0.821": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "0.847": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "1.255": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "10.34": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "53898": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "30610": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "0.546": "worked step, recomputed 2026-12-15 from the values printed beside it"
+  },
+  "science/gliding.md": {
+   "0.095": "frontal area of a 30 cm cube, release-lab widget"
+  },
+  "science/light-and-sky.md": {
+   "0.025": "25 mm emitter spacing in metres"
+  },
+  "science/materials.md": {
+   "4902.8": "gravitational parameter of the Moon, km3/s2"
+  },
+  "science/mining.md": {
+   "62.7": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "650000": "O'Neill launcher study, cited on the page",
+   "900000": "0.9 MW in watts",
+   "6.674": "gravitational constant",
+   "750000000": "shield mass of the page in tonnes, written out"
+  },
+  "science/moving-around.md": {
+   "9.62": "worked step, recomputed 2026-12-15 from the values printed beside it"
+  },
+  "science/power-and-heat.md": {
+   "5.670374": "Stefan-Boltzmann constant, CODATA",
+   "2325": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "1.46": "worked step, recomputed 2026-12-15 from the values printed beside it"
+  },
+  "science/radiation-and-debris.md": {
+   "3.88": "388 km2 in scientific notation",
+   "10330": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "1033": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "4.19": "4/3 pi",
+   "0.005": "radius of a 1 cm sphere in metres",
+   "0.0014": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "9700": "docs/33_exterior_defence.md, 9,728 m rounded",
+   "9500": "docs/33_exterior_defence.md, aft sites rounded"
+  },
+  "science/skyhook.md": {
+   "6821": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "0.001121": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "0.006545": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "0.007666": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "0.01763": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "8.57": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "7.86": "worked step, recomputed 2026-12-15 from the values printed beside it"
+  },
+  "science/structure.md": {
+   "0.00335": "0.335 percent as a fraction"
+  },
+  "station/building-concordia.md": {
+   "62.7": "worked step, recomputed 2026-12-15 from the values printed beside it"
+  },
+  "station/by-the-numbers.md": {
+   "542": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "146": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "0.0039188": "worked step, recomputed 2026-12-15 from the values printed beside it"
+  },
+  "why-space.md": {
+   "62.7": "worked step, recomputed 2026-12-15 from the values printed beside it",
+   "11200": "escape speed of Earth in m/s"
+  }
+ }
+}

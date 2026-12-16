@@ -76,8 +76,8 @@ export function mount(el) {
 
   const out = outputs([
     { key: 'clock', label: 'Mission clock', big: true },
-    { key: 'a', label: 'Family spaceplane (amber)' },
-    { key: 'b', label: 'Spaceplane from Earth (teal)' },
+    { key: 'a', label: 'Family spaceplane (green)' },
+    { key: 'b', label: 'Spaceplane from Earth (bronze)' },
     { key: 'handed', label: 'Speed handed across so far' },
     { key: 'load', label: 'Load on riders' },
     { key: 'entry', label: 'Earth-bound release' },
