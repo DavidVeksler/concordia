@@ -682,5 +682,14 @@
     "ui": "clean",
     "settleMs": 5000,
     "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-utility-tug-dock",
+    "viewpoint": "utility-tug-dock",
+    "alt": "The personal utility tug parked on its yellow pad on the terrace airstrip.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
   }
 ]
