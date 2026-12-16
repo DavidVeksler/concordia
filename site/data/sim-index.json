@@ -540,7 +540,7 @@
       "id": "spine-interior",
       "name": "Axial Spine — Interior",
       "group": "Ground to Axis",
-      "purpose": "From the axis beside the rotor 1 hub, down the 120 m stationary tube: frames and ring lamps every 25 m, the express guideway on its stays, the crew galleries, the four trunks and the AXIS 01 boards (docs/28 section 3).",
+      "purpose": "From the axis beside the rotor 1 hub, down the 120 m stationary tube: frames every 25 m, the four luminaire runs, the express guideway on its stays, the crew galleries, the four trunks and the axial station on the hub (docs/specs/spine-interior-spec.md).",
       "location": "inside",
       "chapter": "axisTransfer",
       "learnMore": "/places/axis-and-spine/#what-you-see",
@@ -669,7 +669,7 @@
       "id": "aft-terminus",
       "name": "Aft Works · Aft Terminus Platform",
       "group": "Ground to Axis",
-      "purpose": "Along the AFT TERMINUS boarding platform toward the standing express: the gate frames at the car doors, hazard edge and lamp strip, the terminus boards and the transfer-lock hatches in the tube wall (docs/38 section 11).",
+      "purpose": "In the AFT TERMINUS departures gallery beside the standing express: the gates at the car doors, the perches and towline, the departure boards and the well up to the hall (docs/specs/spine-interior-spec.md section 5).",
       "location": "inside",
       "chapter": "axisTransfer"
     },
