@@ -1349,7 +1349,7 @@
     },
     {
       "id": "exterior-port-frame",
-      "name": "Exterior QA: Open Port Frame",
+      "name": "Open Port Frame",
       "group": "Exterior",
       "purpose": "Look at the open port from 6 km off the axis: the port frame (spokes, mid and inner pier rings), the coaxial port, the piers and the cage running back toward the yard (docs/specs/forward-port-spec.md).",
       "location": "space",
@@ -1379,7 +1379,7 @@
     },
     {
       "id": "exterior-propellant-farm",
-      "name": "Exterior QA — Propellant Farm",
+      "name": "Propellant Farm",
       "group": "Exterior",
       "purpose": "Check the tank farm in its port-frame bay (two LH2 and two LOX foil spheres, two storable cylinders on the deck), sunshades, radiators, transfer lines and exclusion posts from the sunward side of the frame, 210 m off.",
       "location": "space",
