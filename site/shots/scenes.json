@@ -798,5 +798,23 @@
     "ui": "clean",
     "settleMs": 4000,
     "note": "for /guide/ overlay example"
+  },
+  {
+    "id": "sc-lantern-bridge",
+    "viewpoint": "lantern-bridge",
+    "alt": "The Lantern's bridge: the round tactical table, wraparound screens and suited crew at their stations.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-spaceport-control-room",
+    "viewpoint": "spaceport-control-room",
+    "alt": "Approach control: desks with lit screens inside a ring of windows above the pier.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "scene atlas"
   }
 ]

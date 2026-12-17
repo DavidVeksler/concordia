@@ -104,6 +104,8 @@
   {"id":"passenger-terminal","href":"/explore/?viewpoint=passenger-terminal","section":"side","x":709,"y":170.3,"xM":10078,"yM":-8,"heightM":0,"g":0},
   {"id":"spaceport-gate","href":"/explore/?viewpoint=spaceport-gate","section":"side","x":708.4,"y":170.2,"xM":10062,"yM":-7,"heightM":0,"g":0},
   {"id":"spaceport-pier","href":"/explore/?viewpoint=spaceport-pier","section":"side","x":714.1,"y":166.8,"xM":10232,"yM":95,"heightM":0,"g":0},
+  {"id":"lantern-bridge","href":"/explore/?viewpoint=lantern-bridge","section":"side","x":720.3,"y":170,"xM":10417,"yM":0,"heightM":0,"g":0},
+  {"id":"spaceport-control-room","href":"/explore/?viewpoint=spaceport-control-room","section":"side","x":723.4,"y":170,"xM":10510,"yM":0,"heightM":0,"g":0},
   {"id":"spaceport-hero","href":"/explore/?viewpoint=spaceport-hero","section":"side","x":720.4,"y":170,"xM":10420,"yM":0,"heightM":0,"g":0},
   {"id":"spaceport-rim-street","href":"/explore/?viewpoint=spaceport-rim-street","section":"side","x":705.2,"y":174.6,"xM":9965,"yM":-137,"heightM":0,"g":0},
   {"id":"spaceport-star-floor","href":"/explore/?viewpoint=spaceport-star-floor","section":"side","x":705.4,"y":176.4,"xM":9971,"yM":-192,"heightM":0,"g":0},

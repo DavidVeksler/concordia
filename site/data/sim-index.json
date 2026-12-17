@@ -1053,7 +1053,9 @@
       "group": "Spaceport",
       "purpose": "Behind the control desks above the pier. G returns to the shuttle spur.",
       "location": "inside",
-      "chapter": "spaceport"
+      "chapter": "spaceport",
+      "learnMore": "/places/spaceport/#piers-and-the-propellant-farm",
+      "map": "/map/#vp-spaceport-control-room"
     },
     {
       "id": "spaceport-freighter-access",
@@ -1125,7 +1127,9 @@
       "group": "Spaceport",
       "purpose": "The commander couch on the bridge of CC-01 Lantern: the 2 m tactical table below, pilot and sensors ahead at their consoles, the wraparound screens, six suited crew, orange grab rails. Under thrust down is aft (docs/specs/cutter-spec.md section 9).",
       "location": "inside",
-      "chapter": "spaceport"
+      "chapter": "spaceport",
+      "learnMore": "/places/spaceport/#piers-and-the-propellant-farm",
+      "map": "/map/#vp-lantern-bridge"
     },
     {
       "id": "lantern-bridge-fore",

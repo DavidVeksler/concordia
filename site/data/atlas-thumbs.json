@@ -2,12 +2,10 @@
   "_": "Atlas rows with no site scene: viewpoint -> shot id (site/shots/views.json). make-atlas-thumbs.mjs cuts public/site/atlas/<viewpoint>.avif from the shot; src/main.ts shows a thumbnail for these rows instead of the glyph tile. Every atlas row needs one: npm run atlas-thumbs:check (gap 1.38). `stills` are loading-screen pictures only (src/arrival.ts; arrival:check), for rows that keep a glyph tile or another row's thumbnail. `captured` rows have no shot: scripts/site/building-thumbs.mjs cuts them from the sim.",
   "thumbs": {
     "spaceport-tower-access": "th-spaceport-tower-access",
-    "spaceport-control-room": "th-spaceport-control-room",
     "spaceport-freighter-access": "th-spaceport-freighter-access",
     "spaceport-freighter-bridge": "th-spaceport-freighter-bridge",
     "lantern-boarding": "th-lantern-boarding",
     "lantern-berth": "th-lantern-berth",
-    "lantern-bridge": "th-lantern-bridge",
     "lantern-conn": "th-lantern-conn",
     "aft-service-astronaut": "th-aft-service-astronaut",
     "compute-downlink": "th-compute-downlink",
@@ -24,8 +22,8 @@
     "shuttle-a03": "th-shuttle-a03",
     "shuttle-rail": "th-shuttle-rail",
     "skyhook-wide": "th-skyhook-wide",
-    "spine-shelter": "th-spine-shelter",
-    "underframe-entrance": "th-underframe-entrance",
+    "spine-shelter": "th-spine-shelter",
+    "underframe-entrance": "th-underframe-entrance",
     "underframe-transit": "th-underframe-transit",
     "underframe-utility": "th-underframe-utility"
   },

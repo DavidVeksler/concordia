@@ -315,7 +315,8 @@
     "viewpoint": "momentum-control-bay",
     "title": "Momentum control bay",
     "blurb": "Ring machines spin in their housings in the stationary bay. They hold the station's net spin at zero by trading momentum with the rotors.",
-    "shot": "sc-momentum-control-bay"
+    "shot": "sc-momentum-control-bay",
+    "places": false
   },
   {
     "viewpoint": "momentum-ring-close",
@@ -420,6 +421,18 @@
     "shot": "sc-spaceport-pier"
   },
   {
+    "viewpoint": "lantern-bridge",
+    "title": "The Lantern's bridge",
+    "blurb": "The bridge of the response cutter CC-01 Lantern at its berth: the round tactical table, wraparound screens and a suited crew at their stations.",
+    "shot": "sc-lantern-bridge"
+  },
+  {
+    "viewpoint": "spaceport-control-room",
+    "title": "Control tower interior",
+    "blurb": "Approach control at the top of the P1 tower: the desks, their screens and the glass round the pier.",
+    "shot": "sc-spaceport-control-room"
+  },
+  {
     "viewpoint": "spaceport-hero",
     "title": "The gate flower",
     "blurb": "The spaceport from outside, ahead of the gate hall: the hall in its berth frames, a lounge wheel turning on its axle behind it and the lit end of the habitat inside the wheel.",
@@ -435,7 +448,8 @@
     "viewpoint": "spaceport-star-floor",
     "title": "The Star Floor",
     "blurb": "A glazed bay in the deck of wheel D. Look down through the bronze mullions into space; the wheel turns once every 30 seconds, so the view keeps moving.",
-    "shot": "sc-spaceport-star-floor"
+    "shot": "sc-spaceport-star-floor",
+    "places": false
   },
   {
     "viewpoint": "spaceport-wheel-gap",
