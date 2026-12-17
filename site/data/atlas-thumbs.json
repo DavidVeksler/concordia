@@ -24,15 +24,8 @@
     "shuttle-a03": "th-shuttle-a03",
     "shuttle-rail": "th-shuttle-rail",
     "skyhook-wide": "th-skyhook-wide",
-    "spine-shelter": "th-spine-shelter",
-    "underframe-catch-layer": "th-underframe-catch-layer",
-    "underframe-entrance": "th-underframe-entrance",
-    "underframe-glass-floor": "th-underframe-glass-floor",
-    "underframe-liner": "th-underframe-liner",
-    "underframe-movement-joint": "th-underframe-movement-joint",
-    "underframe-pier-root": "th-underframe-pier-root",
-    "underframe-reservoir": "th-underframe-reservoir",
-    "underframe-root-vessel": "th-underframe-root-vessel",
+    "spine-shelter": "th-spine-shelter",
+    "underframe-entrance": "th-underframe-entrance",
     "underframe-transit": "th-underframe-transit",
     "underframe-utility": "th-underframe-utility"
   },
