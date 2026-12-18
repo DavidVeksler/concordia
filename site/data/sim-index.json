@@ -1948,6 +1948,22 @@
       "chapter": "neighborhood"
     },
     {
+      "id": "sailboat-lake",
+      "name": "Sailboat: Out From South Shore Beach",
+      "group": "Glider",
+      "purpose": "A single-handed dinghy of the ILCA class, launched 48 m off South Shore Beach on a beam reach in a ten-knot breeze. A and D steer, W and S trim the sheet; the helmsman hikes out as she heels, and the masthead vane and the wind arrow show where the breeze comes from.",
+      "location": "inside",
+      "chapter": "neighborhood"
+    },
+    {
+      "id": "balloon-meadow",
+      "name": "Hot-Air Balloon: The Meadow",
+      "group": "Glider",
+      "purpose": "A sport hot-air balloon standing inflated on the lawn behind South Shore Beach, its pilot and passenger in the basket, the lake and the park belt behind it. Pick it from the vehicle menu (Shift+6) to fly: hold Space to fire the burner, C to open the vent.",
+      "location": "inside",
+      "chapter": "neighborhood"
+    },
+    {
       "id": "look-airship",
       "name": "Tsiolkovsky: Airship Over the Parks",
       "group": "Residential",

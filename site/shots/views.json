@@ -189,9 +189,27 @@
     "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
   },
   {
+    "id": "th-balloon-meadow",
+    "viewpoint": "balloon-meadow",
+    "alt": "A cream hot-air balloon with a vermilion band standing on the lawn behind South Shore Beach, the lake and the park belt beyond.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 8000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
+  },
+  {
     "id": "th-pedal-glider-lake",
     "viewpoint": "pedal-glider-lake",
     "alt": "From the pedal glider's pod 30 m over the lake off South Shore Beach: the instrument panel, the shore and the park belt.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 8000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
+  },
+  {
+    "id": "th-sailboat-lake",
+    "viewpoint": "sailboat-lake",
+    "alt": "A single-handed dinghy under way on the lake off South Shore Beach, her helmsman hiked out, the park belt behind.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 8000,
