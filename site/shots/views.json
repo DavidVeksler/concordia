@@ -189,6 +189,15 @@
     "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
   },
   {
+    "id": "th-pedal-glider-lake",
+    "viewpoint": "pedal-glider-lake",
+    "alt": "From the pedal glider's pod 30 m over the lake off South Shore Beach: the instrument panel, the shore and the park belt.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 8000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
+  },
+  {
     "id": "th-spine-shelter",
     "viewpoint": "spine-shelter",
     "alt": "A refuge capsule in the axial spine: a white drum on the green spine wall with amber markings and the tether rails beside it.",

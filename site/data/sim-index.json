@@ -1625,7 +1625,7 @@
       "id": "sat-night-side",
       "name": "Power Platform — Night Side",
       "group": "Exterior",
-      "purpose": "P1 from the anti-Sun side with only Earth light and the lamps: the bus outline, the truss line and at least 12 lamps.",
+      "purpose": "P1 from 430 m on the anti-Sun side with only Earth light and the lamps: the gold tanks along the bus, the lit work bay, the tether reels and at least 12 lamps.",
       "location": "space",
       "chapter": "exterior",
       "learnMore": "/places/exterior/#defence-and-satellites",
@@ -1936,6 +1936,14 @@
       "name": "South Shore Beach from the air",
       "group": "Residential",
       "purpose": "The beach, promenade and boat routes from above the lake.",
+      "location": "inside",
+      "chapter": "neighborhood"
+    },
+    {
+      "id": "pedal-glider-lake",
+      "name": "Pedal Glider: Along South Shore Beach",
+      "group": "Glider",
+      "purpose": "The pedal glider in flight 30 m over the lake, 70 m off South Shore Beach, pedalling along the shore at 7.5 m/s with the parasols and the sailboats below. Hold Space to pedal harder; near the floor 330 W climbs about 0.1 m/s.",
       "location": "inside",
       "chapter": "neighborhood"
     },
