@@ -40,9 +40,9 @@
     "note": "for /places/arbor-quarter/"
   },
   {
-    "id": "pl-megaframe-plate",
-    "viewpoint": "megaframe-plate-district",
-    "alt": "A raised plate district with balustrades and planters, an inhabited truss bridge and rows of blocks on the next plate.",
+    "id": "pl-end-wall-upper-terrace",
+    "viewpoint": "end-wall-upper-terrace",
+    "alt": "A garden promenade high on the end wall, with planted beds, shade trees and a glasshouse, and the whole valley of the city beyond the parapet.",
     "overlay": null,
     "skytime": 10,
     "ui": "clean",

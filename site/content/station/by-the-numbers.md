@@ -50,7 +50,7 @@ These are the station's design values, plus quantities worked out from them. Row
 | Rim speed | about 157 m/s | {% basis "physics" %} | How fast the ground moves | v = w r = 156.5 m/s (derived) |
 | Ground gravity | 1.00 g | {% basis "physics" %} | Weight equals Earth's | g = w^2 r / 9.80665 = 0.999 (derived) |
 | Gravity at height h | 1 - h / 2,500 m | {% basis "physics" %} | Weight falls in a straight line to the axis | g(h) = 1 - h / r |
-| Sky level (450 m) | 0.82 g | {% basis "physics" %} | Where the artificial sky hangs | g = 1 - 450 / 2,500 = 0.82 |
+| Sky level (750 m) | 0.70 g | {% basis "physics" %} | Where the artificial sky hangs | g = 1 - 750 / 2,500 = 0.70 |
 | Farm level (1,000 m) | 0.60 g | {% basis "physics" %} | Partial-gravity growing | 1 - 1,000 / 2,500 |
 | Hub terminal (r = 70 m) | 0.028 g | {% basis "physics" %} | Almost weightless at the axis | w^2 r / 9.80665 |
 | Head-to-foot gradient (1.8 m) | 0.07 percent of 1 g | {% basis "physics" %} | Too small to feel | w^2 x 1.8 / 9.80665 = 0.0007 g (derived) |
@@ -67,7 +67,7 @@ These are the station's design values, plus quantities worked out from them. Row
 | Air mass | 150 to 200 Mt; about 45 Mt per rotor | {% basis "physics" %} | Why volatiles are an industry |  |
 | Rotor wall load from the air | 257 MN per metre of length | {% basis "physics" %} | Tension bands carry the pressure, not a thin can | P x r = 101,682 Pa x 2,530 m at the liner = 257 MN/m |
 | Rotor wall load, total | 383 MN per metre of length | {% basis "design" %} | Air, the weight of the rotor's contents and the carbon bands' own weight | 257 + 98 + 28 |
-| Megaframe | piers to 1,000 or 1,500 m, plates to 800 m; 120 spokes per rotor from the crowns to hub rings at the axis | {% basis "design" %} | The prebuilt lattice that holds the elevated city, with two load paths: out to the bands, in to the hub rings |  |
+| Megaframe | piers to 1,000 or 1,500 m, beams at both heights and none below the sky; 120 spokes per rotor from the crowns to hub rings at the axis | {% basis "design" %} | The prebuilt lattice that holds the elevated city, with two load paths: out to the bands, in to the hub rings |  |
 | Megaframe mass | about 6 Mt per rotor (estimate) | {% basis "challenge" %} | About 150 kg per m2 of floor, about fifty times lighter than the same volume built solid | 300 Mt / 6 Mt = 50 (derived) |
 | Shield example | 1 m at 1.6 t/m3 = about 621 Mt | {% basis "design" %} | Order of magnitude for regolith cover | 1 m x 1.6 t/m3 x 388 km2 |
 | End wall | 2,436 m tall, 24 cells | {% basis "design" %} | An inhabited cliff at each rotor end | 2,500 m - 64 m bore |
@@ -124,7 +124,7 @@ The finished station is about 2.09 x 10^12 kg, about two billion tonnes. The tab
 | Heat to reject | up to 40 GW at 380 to 500 K | {% basis "physics" %} | All power ends up as heat | P = emissivity x sigma x A x T^4 |
 | Radiator flux at 450 K | about 2.1 kW/m2 | {% basis "physics" %} | One-sided panel | q = emissivity x sigma x T^4, emissivity about 0.9 (derived) |
 | Radiator area | about 19 km2 at 450 K | {% basis "physics" %} | What the heat needs | 40 GW / 2.1 kW/m2 (derived) |
-| Sky brightness | 900 cd/m2 mean | {% basis "design" %} | Daylight feel |  |
+| Sky brightness | 1,050 cd/m2 mean | {% basis "design" %} | Daylight feel |  |
 | Sky power | 2.2 GW average | {% basis "design" %} | Four rotors, day phases 6 h apart | up to 2.6 GW |
 | Day length | 10 to 14 h by rotor | {% basis "design" %} | Each rotor keeps its own clock |  |
 

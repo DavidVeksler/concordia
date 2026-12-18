@@ -57,8 +57,8 @@ export function gravityAtHeight(hM) { return (CONCORDIA.omega ** 2 * radiusAtHei
 // from/to are heights above the ground in a Concordia rotor (m).
 export const LANDMARKS = [
   { id: 'ground', name: 'Ground', from: 0, to: 0, note: 'Street level and the groundside residential band (to 150 m).' },
-  { id: 'sky', name: 'Sky', from: 450, to: 450, note: 'The artificial sky and its windows, 450 m up.' },
-  { id: 'plates', name: 'Plates', from: 625, to: 800, note: 'The plate quarters hung from the 625 m ring beam, up to 800 m.' },
+  { id: 'terraces', name: 'High terraces', from: 529, to: 625, note: 'Gardens and growing halls on the end-wall ledges at 529 and 625 m, under the sky.' },
+  { id: 'sky', name: 'Sky', from: 750, to: 750, note: 'The artificial sky, 750 m up.' },
   { id: 'farms', name: 'Farms', from: 1000, to: 1000, note: 'Crop galleries and process halls on the 1,000 m ring level.' },
   { id: 'frame', name: 'Frame top', from: 1500, to: 1500, note: 'Top of the megaframe: specialist process and crop research.' },
   { id: 'hub', name: 'Hub terminal', from: 2430, to: 2430, note: 'The ascender terminal at the hub, radius 70 m. Transfer to zero g starts here.' },

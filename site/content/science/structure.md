@@ -53,7 +53,7 @@ Each rotor has a public stair down beside a megaframe pier. Walk the one in Tsio
 
 ## The megaframe and its spokes {#the-megaframe}
 
-A lattice called the {% term "megaframe" %} rises from the ground as far as 1,500 m up. Its ribs, ring beams at 625, 1,000 and 1,500 m, and axial members divide each rotor into 24 cells with bays 654 m around and 480 m long. It thins as weight falls with height. {% basis "design" %}
+A lattice called the {% term "megaframe" %} rises from the ground as far as 1,500 m up. Its piers, with ring and axial beams at 1,000 and 1,500 m, divide each rotor into 24 cells with bays 654 m around and 480 m long. No beam crosses the air below the artificial sky, so a street sees piers and nothing between them. The frame thins as weight falls with height. {% basis "design" %}
 
 Piers pass through the ground and spread into roots in the root deck, so a pier's 2 GN reaches the bands as an even 6.4 kPa over its bay instead of a point load that would kink them.
 
@@ -111,7 +111,7 @@ The shell is a stationary open truss 21 km long carrying shielding cassettes, ra
 
 ## What it feels like
 
-You never see the bands. You can see the underframe through a glass floor at a pier's plinth or on a maintenance tour. Above the artificial sky, from the upper plates or a glider, the spokes are fine lit lines running up to the axis. {% basis "fiction" %}
+You never see the bands. You can see the underframe through a glass floor at a pier's plinth or on a maintenance tour. Above the artificial sky, from the upper decks or a glider, the spokes are fine lit lines running up to the axis. {% basis "fiction" %}
 
 Each rotor was brought to speed in small steps, pausing to look for resonances. As it filled and turned, the joint on every bay line opened 2.2 m. {% basis "physics" %} [Building Concordia](/station/building-concordia/) tells that story.
 
@@ -151,7 +151,7 @@ g(h) = (2,500 − h) / 2,500 × 1 g
 cantilever limit: L_max = 40 m / g
 {% endeq %}
 
-A plate reaches 40 m from a pier at 1 g and 100 m at 0.4 g, so piers shrink from 45 m square at the base to 15 m at 1,500 m.
+A plate reaches 40 m from a pier at 1 g and 100 m at 0.4 g, so decks spread wider as they go up. The piers stay 45 m square to 1,000 m, because no beam props them below that, and go on 28 m wide to 1,500 m.
 {% enddeeper %}
 
 {% deeper "The force on an end wall" basis="physics" %}

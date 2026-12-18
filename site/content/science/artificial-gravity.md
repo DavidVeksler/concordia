@@ -63,13 +63,13 @@ The size has a second payoff. The {% term "gravity gradient" %} across a standin
 
 ## Weight fades with height
 
-Weight depends on how fast you go around, and that falls as you move toward the axis. It falls in a straight line. At the 450 m sky you weigh 82 percent of your ground weight. At 1,000 m, 60 percent. At 2,000 m, 20 percent. At the axis you float. {% basis "physics" %}
+Weight depends on how fast you go around, and that falls as you move toward the axis. It falls in a straight line. At the 750 m sky you weigh 70 percent of your ground weight. At 1,000 m, 60 percent. At 2,000 m, 20 percent. At the axis you float. {% basis "physics" %}
 
 {% diagram "gravity-vs-height" "Gravity falls in a straight line from 1 g at the ground to zero at the axis." %}
 
-This line decides where things go. Houses, schools, parks and hospitals sit near the ground, where bones and balance work as they always have. Offices and low-gravity entertainment climb higher. Crop galleries and process halls sit at 1,000 m, in the upper fringe above the housing plates. The axis, with no weight at all, is where you transfer between rotors and the stationary {% term "spine" %}. {% basis "design" %}
+This line decides where things go. Houses, schools, parks and hospitals sit near the ground, where bones and balance work as they always have. Offices and low-gravity entertainment climb higher. Crop galleries and process halls sit at 1,000 m, above the artificial sky. The axis, with no weight at all, is where you transfer between rotors and the stationary {% term "spine" %}. {% basis "design" %}
 
-{% shots "sc-residential-street" "A street at the ground: weight is the full 1 g, so stairs, cups and bicycles behave as they do on Earth." "pl-megaframe-plate" "A plate at 625 m: weight here is 0.75 g, so the same staircase is a quarter easier to climb. The street below has not moved; only your distance from the axis has." %}
+{% shots "sc-residential-street" "A street at the ground: weight is the full 1 g, so stairs, cups and bicycles behave as they do on Earth." "pl-end-wall-upper-terrace" "A terrace 529 m up the end wall: weight here is 0.79 g, so the same staircase is a fifth easier to climb. The street below has not moved; only your distance from the axis has." %}
 
 {% explore viewpoint="complete-habitat" overlay="gravity" label="Gravity overlay" %}
 {% explore viewpoint="artificial-sky-breakthrough" %}
@@ -96,7 +96,7 @@ Set a radius and a target gravity, and see how fast the cylinder has to turn. Th
 
 {% widget "spin-calculator" "A calculator for the spin rate needed for a given radius and gravity. For Concordia: radius 2,500 m, 1 g, 0.598 turns per minute, 100.4 s per turn." %}
 
-{% widget "gravity-at-height" "A slider for gravity against height above the ground. Weight is 1 minus height divided by 2,500 m: 0.82 g at 450 m, 0.60 g at 1,000 m, 0.20 g at 2,000 m, zero at the axis." %}
+{% widget "gravity-at-height" "A slider for gravity against height above the ground. Weight is 1 minus height divided by 2,500 m: 0.70 g at 750 m, 0.60 g at 1,000 m, 0.20 g at 2,000 m, zero at the axis." %}
 
 {% deeper "The equation" basis="physics" %}
 Centripetal acceleration at radius r, for angular rate ω, is the weight you feel.
@@ -118,8 +118,8 @@ g(h) = 1 g × (2,500 − h) / 2,500
 | Height | Radius | Gravity |
 | --- | --- | --- |
 | Ground | 2,500 m | 1.00 g |
-| Sky | 2,050 m | 0.82 g |
-| Plate quarters | 1,875 m | 0.75 g |
+| High end-wall terraces | 1,875 m | 0.75 g |
+| Sky | 1,750 m | 0.70 g |
 | Crop galleries | 1,500 m | 0.60 g |
 | Upper frame | 500 m | 0.20 g |
 | Hub terminal | 70 m | 0.028 g |

@@ -41,7 +41,7 @@ hundreds of m | gap between Concordia's air and its shield | design
 
 ## A closed shell and a shield that stands still
 
-Island Three is half window. Its wall alternates three strips of land with three of glass, and three hinged mirrors outside swing open to make day and shut to make night. Concordia has no exterior windows. Residents get a display sky 450 m up, powered by solar platforms far from the hull. Nothing transparent holds air, and no moving mirror can fail and end daylight. {% basis "design" %}
+Island Three is half window. Its wall alternates three strips of land with three of glass, and three hinged mirrors outside swing open to make day and shut to make night. Concordia has no exterior windows. Residents get a display sky 750 m up, powered by solar platforms far from the hull. Nothing transparent holds air, and no moving mirror can fail and end daylight. {% basis "design" %}
 
 The stationary shield is not new. The 1975 torus already had one, "separated by only a meter or two" from the tube. Concordia keeps the idea and gives it depth. The stationary shell is an open truss 64 m thick, of removable cassettes that crawlers swap like roof tiles, standing 20 m outside the rotor's outer skin. The air is sealed inside the rotor wall, behind that gap. The gap is a service vacuum where robots work, so nobody in a suit has to. Island Three's cosmic-ray shield is its own air: O'Neill's 1974 design counted on the depth of the atmosphere. A hit on Concordia's skin costs shield, never air. {% basis "design" %}
 

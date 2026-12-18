@@ -27,7 +27,7 @@ The force a floor or wall pushes back with, which is what a scale reads. In a sp
 Weight made by rotation instead of by a planet's mass. At a 2,500 m radius, 0.6 turns a minute gives 1 g at the ground. See [artificial gravity](/science/artificial-gravity/).
 
 ### Artificial sky
-A lit ceiling about 450 m above the ground of each rotor, built to look like open sky. It is a display membrane, not a window, and the air above it is the same air as below. See [light and sky](/science/light-and-sky/).
+A lit ceiling about 750 m above the ground of each rotor, built to look like open sky. It is a display membrane, not a window, and the air above it is the same air as below. See [light and sky](/science/light-and-sky/).
 
 ### Ascender
 A radial lift that carries about 150 people between the ground and the hub in roughly 10 minutes. Its cabin tilts to match the changing apparent vertical. See [ascenders and sky](/places/ascenders-and-sky/).

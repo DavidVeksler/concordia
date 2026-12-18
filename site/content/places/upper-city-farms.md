@@ -39,7 +39,7 @@ Ordinary food leaves on freight pods from the dock: crates of salad, trays of lo
 
 ## Why farm at 0.6 g {#why-up-here}
 
-Partial gravity is preferred to none for growing, and a food factory does not need to be near the streets. Putting farms at 0.4 to 0.6 g keeps the 1 g ground for parks, schools and homes. Above about 800 m, the frame holds an atmospheric service district with utilities, crop galleries and process halls.
+Partial gravity is preferred to none for growing, and a food factory does not need to be near the streets. Putting farms at 0.4 to 0.6 g keeps the 1 g ground for parks, schools and homes. Above the artificial sky, from 1,000 m up, the frame holds an atmospheric service district with utilities, crop galleries and process halls.
 
 {% shot "sc-facility-1000m-exterior" "The 1,000 m service tier from the open fringe: glazed grow galleries lit white and magenta, with vessels and air handlers. Weight here is 0.60 g." %}
 
@@ -68,7 +68,7 @@ The grow hall is one end of the city's food loop. Nitrate from the sewer lane an
 {% endfacts %}
 
 {% deeper "Facility levels and methods" %}
-Three levels of the frame carry service uses. At 625 m (0.75 g), one slot in four on the plate quarters is a utility plant for reclaimed water, nutrients and ventilation. At 1,000 m (0.60 g) are the crop galleries and process halls. At 1,500 m (0.40 g) are specialist process and crop research halls.
+Two levels of the frame carry service uses. At 1,000 m (0.60 g) are the crop galleries, laboratories and process halls, with the plants that supply them with reclaimed water, nutrients and ventilation. More growing halls stand on the end-wall ledges at 529 and 625 m, under the sky. At 1,500 m (0.40 g) are specialist process and crop research halls.
 
 The farms use {% term "hydroponics" %}, aeroponics, stacked crops, fungi, algae, precision fermentation, microbial protein, insect larvae, fish tanks and hen barns. The grow hall's twelve decks give about 500,000 m² of growing area.
 

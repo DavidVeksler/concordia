@@ -8,7 +8,7 @@ import { h, field, segmented, checkbox, button, outputs, frame, fixed, bindState
 
 export const EXPLORE = { viewpoint: 'glider-take-off' };
 const STEP = 0.02; // s of simulated time per integrator step
-const SKY_M = 450;
+const SKY_M = 750;
 const spinName = (side) => (side > 0 ? 'spinward' : 'antispinward');
 const kw = (w) => (w >= 995 ? `${fixed(w / 1000, 2)} kW` : `${fixed(w, 0)} W`);
 const metres = (m) => `${fixed(Math.abs(m), 0)} m`;
@@ -118,8 +118,8 @@ export function mount(el) {
     h('div', { class: 'w-grid' },
       h('div', { class: 'w-controls' }, height.el, heading.el, speed.el,
         h('div', { class: 'w-btns', role: 'group', 'aria-label': 'Starting points' },
-          preset('Sky, with the spin', 450, 1, 14),
-          preset('Sky, against the spin', 450, -1, 14),
+          preset('Sky, with the spin', SKY_M, 1, 14),
+          preset('Sky, against the spin', SKY_M, -1, 14),
           preset('Cancel your weight', 2200, -1, weightlessSpeed(2200)),
           preset('What happens if the motor stops?', 2200, -1, weightlessSpeed(2200), () => { cutAt = 4; })),
         hold.el, pitch.el, power.el),
@@ -335,7 +335,7 @@ export function mount(el) {
       ctx.beginPath();
       for (let i = 0; i <= segs; i++) { const q = at(rad, phiG - span + (2 * span * i) / segs); const x = sx(q); const y = sy(q); if (i) ctx.lineTo(x, y); else ctx.moveTo(x, y); }
       ctx.stroke();
-      if (hh === SKY_M || stepH >= 250 || hh % 200 === 0) label(c, hh === SKY_M ? 'sky 450 m' : `${hh} m`, 6, sy(at(rad, phiG)) - 3, 'left', hh === SKY_M ? c.warm : c.muted);
+      if (hh === SKY_M || stepH >= 250 || hh % 200 === 0) label(c, hh === SKY_M ? `sky ${SKY_M} m` : `${hh} m`, 6, sy(at(rad, phiG)) - 3, 'left', hh === SKY_M ? c.warm : c.muted);
     }
     ctx.setLineDash([]);
 

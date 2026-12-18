@@ -52,7 +52,7 @@ Pick a height, then slide the airspeed. The dot is the lift your wing needs, the
 
 The result changes with height and airspeed:
 
-- **The zero moves with height.** The floor turns at 0.0626 rad/s everywhere, so its speed is that rate times your distance from the axis. At the ground that is 156.5 m/s, at the sky 128 m/s, at 2,200 m only 18.8 m/s. The cancellation speed shrinks in the same proportion.
+- **The zero moves with height.** The floor turns at 0.0626 rad/s everywhere, so its speed is that rate times your distance from the axis. At the ground that is 156.5 m/s, at the sky 110 m/s, at 2,200 m only 18.8 m/s. The cancellation speed shrinks in the same proportion.
 - **Past the zero, lift comes back.** Fly faster than the floor and you circle the axis backwards. At twice the floor speed you need exactly your standing weight again.
 - **The glider can only reach it near the axis.** Its 4 kW motor tops out around 21 m/s. Cancelling at the ground would mean 563 km/h and about 1.6 MW against 7 kN of drag. Above about 2,150 m the cancellation speed drops inside the glider's reach. {% basis "design" %}
 
@@ -103,7 +103,7 @@ Nothing in a rotor pulls things toward the floor. Let go of something and the on
 - **Near the axis that straight line is slow and long.** Cargo let go 50 m from the axis moves at only 3.1 m/s. In vacuum it coasts for 13 minutes, then the floor sweeps into it almost sideways at 157 m/s. It moves nearly tangentially until the rotating floor reaches it.
 - **The air changes that.** The air turns faster than the drifting cargo, so the headwind pushes it spinward and spins it up. More spin carries it outward faster, and drag caps its speed. The same parcel in air lands in under 4 minutes at 38 m/s.
 
-{% widget "release-lab" "Two views of an object let go inside the rotor, from outside and from the floor, with air or in vacuum. A steel ball let go at the 450 m sky lands 221 m antispinward of the spot below after 11.4 s. Cargo let go 50 m from the axis takes 13 minutes in vacuum and is hit sideways at 157 m/s; with air it lands after 220 s at 38 m/s." %}
+{% widget "release-lab" "Two views of an object let go inside the rotor, from outside and from the floor, with air or in vacuum. A steel ball let go at the 750 m sky lands 561 m antispinward of the spot below after 17.0 s. Cargo let go 50 m from the axis takes 13 minutes in vacuum and is hit sideways at 157 m/s; with air it lands after 220 s at 38 m/s." %}
 
 The air supplies the angular momentum and energy, which it receives from the rotor. Drag pushes the object toward the air's own motion, so it hands over angular momentum. The rotor's air holds 45 million tonnes and is kept turning by the floor and the walls, so the share one parcel takes is far too small to measure. {% basis "physics" %}
 
@@ -113,7 +113,7 @@ Direction matters even at ordinary speeds. At the ground at 14 m/s the glider mo
 
 On final you can see the spin. A glider coming down with its wings level does not hold a straight line: the Coriolis effect on its sink bends the track antispinward by about 0.6 degrees a second, and the pilot feels nothing at all. {% basis "physics" %}
 
-Climb and both weight and air thin out: 0.82 g and 95 percent of ground density at the sky ([the table](/science/air-water-food/)). The least power the glider needs falls from about 2.0 kW at the ground to about 250 W 2,000 m up.
+Climb and both weight and air thin out: 0.70 g and 93 percent of ground density at the sky ([the table](/science/air-water-food/)). The least power the glider needs falls from about 2.0 kW at the ground to about 250 W 2,000 m up.
 
 {% deeper "The equations, the model and its assumptions" basis="physics" %}
 The flight is integrated in the inertial frame, where a rotor has no gravity. The air turns rigidly with the rotor, so at position **r** it moves at **u** = **ω** × **r**. A body's velocity relative to the air is **w** = **v** − **u**, and the only forces are aerodynamic (and thrust, for the glider):

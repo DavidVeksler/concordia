@@ -66,7 +66,7 @@ Follow new places | #follow |
 
 ## What is Concordia
 
-Concordia uses rotation to provide artificial gravity. Its four habitation rotors each turn once every 100 seconds, which presses the ground under your feet with the same pull as Earth. Streets, parks, lakes and farms run along the inside of each rotor, and the sky is a lit ceiling 450 m up.
+Concordia uses rotation to provide artificial gravity. Its four habitation rotors each turn once every 100 seconds, which presses the ground under your feet with the same pull as Earth. Streets, parks, lakes and farms run along the inside of each rotor, and the sky is a lit ceiling 750 m up.
 
 About 400,000 people live here today. The station is built for 1.0 to 1.2 million. Factories, a shipyard and a spaceport share the same axis, with shared transport for cargo and passengers.
 

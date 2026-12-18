@@ -67,7 +67,7 @@ About 2 percent of the food by mass is shipped from Earth, roughly 40 g per pers
 
 ## Food in the upper city
 
-Plant food grows at the top of the city, in the upper fringe above about 800 m. Housing stops there. What sits above is an atmospheric service district: crop galleries, nutrient vessels, process halls and utility plants. The air is the shared air of the rotor, and the gravity is 0.6 g at 1,000 m, where rotor 1's farm stands.
+Plant food grows at the top of the city, on the frame above the artificial sky, from 1,000 m up. Nobody lives there. It is an atmospheric service district: crop galleries, nutrient vessels, process halls and utility plants. The air is the shared air of the rotor, and the gravity is 0.6 g at 1,000 m, where rotor 1's farm stands.
 
 Crops grow without soil, in water ({% term "hydroponics" %}) or in a mist around bare roots ({% term "aeroponics" %}), stacked on decks. The farm hall is 288 m long, 124 m wide and 96 m tall, with 12 decks in 24 bays, and four aeroponic towers 72 m tall stand beside it. Next to the crops sit the fish tanks, the hen barns, the larva halls and fermentation vessels that make protein and other food from microbes, and a process wing: wash, sort, pack, bakery, bottling and cold store. A bridge joins the farm to the ascender tower, and ordinary freight carries the food down. {% basis "design" %}
 
@@ -102,7 +102,7 @@ With ω = 0.0626 rad/s, R = 287 J/(kg·K) and T = 293 K, the exponent at the gro
 | Height | Radius | Pressure |
 | --- | --- | --- |
 | Ground | 2,500 m | 101.3 kPa |
-| Sky | 2,050 m | 96.6 kPa |
+| Sky | 1,750 m | 94.1 kPa |
 | Crop galleries | 1,500 m | 92.3 kPa |
 | Upper frame | 500 m | 88.1 kPa |
 | Axis | 0 m | 87.6 kPa |

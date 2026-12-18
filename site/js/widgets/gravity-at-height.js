@@ -49,7 +49,7 @@ export function mount(el) {
     widgetHeader({ explore: EXPLORE, state: st }),
     h('div', { class: 'w-grid' },
       h('div', { class: 'w-controls' }, height.el, jumps,
-        h('p', { class: 'w-ref-line' }, 'Concordia: 1 g at the ground (2,500 m from the axis), 0.82 g under the sky, 0.60 g at the farms.'),
+        h('p', { class: 'w-ref-line' }, 'Concordia: 1 g at the ground (2,500 m from the axis), 0.70 g at the sky, 0.60 g at the farms.'),
         out.el, where),
       h('div', { class: 'w-figure' }, svg)));
 

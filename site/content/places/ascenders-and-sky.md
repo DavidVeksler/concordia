@@ -31,7 +31,7 @@ The cabin is 26 m long and 7.6 m wide, with window seats, rails and a glass floo
 
 {% shot "pl-ascender-250m" "From 250 m the neighbourhood is still familiar and the horizon is beginning to curve upward." %}
 
-At about 450 m the cabin reaches the sky. The artificial sky is a ceiling of luminous panels hung on hoops and stay cables, and from below it looks like a clear day. Each ascender tower passes through a permanent round opening, 140 m across, with a lit drum standing on its rim. As the cabin passes through, the view opens onto panel frames, maintenance paths, and the city on the far side of the rotor, hanging upside down in the distance.
+At about 800 m the cabin reaches the sky, which stands a little higher round each tower than over the streets. The artificial sky is a ceiling of luminous panels hung on hoops and stay cables, and from below it looks like a clear day. Each ascender tower passes through a permanent round opening, 140 m across, with a lit drum standing on its rim. As the cabin passes through, the view opens onto panel frames, maintenance paths, and the city on the far side of the rotor, hanging upside down in the distance.
 
 {% shot "pl-ascender-cabin" "The panoramic cabin with its glass floor gallery and the city curving up beyond the glass." %}
 
@@ -65,8 +65,7 @@ The boarding deck is 50 m up, at a radius of 2,450 m. The hub terminal is at a r
 | Stage | Gravity |
 | --- | --- |
 | Boarding deck, 50 m | 0.98 g |
-| Sky, about 450 to 550 m | about 0.8 g |
-| 625 m | 0.75 g |
+| Sky, 797 m at the towers | 0.68 g |
 | 1,000 m | 0.60 g |
 | 1,500 m | 0.40 g |
 | Hub skin | 0.056 g |

@@ -12,7 +12,7 @@ const power = (w) => (w >= 1e6 ? `${fixed(w / 1e6, 1)} MW` : w >= 995 ? `${fixed
 
 export function mount(el) {
   const height = field({ label: 'Height above the ground', unit: 'm', min: 0, max: 2450, step: 10, value: 2200, onChange: update,
-    hint: 'Radius is 2,500 m minus the height. The sky is at 450 m, the axis at 2,500 m.' });
+    hint: 'Radius is 2,500 m minus the height. The sky is at 750 m, the axis at 2,500 m.' });
   const speed = field({ label: 'Airspeed, flying antispinward', unit: 'm/s', min: 1, max: 350, log: true, value: 8, digits: 1, onChange: update });
   const st = bindState('flying-backward', { h: height, v: speed }, () => update());
 

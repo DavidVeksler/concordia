@@ -6,7 +6,7 @@ import { R, OMEGA, BODIES, release, toRotating, earthFall } from './glider-core.
 import { h, field, segmented, button, outputs, frame, fixed, bindState, widgetHeader } from './ui.mjs';
 
 export const EXPLORE = { chapter: 'axisTransfer' }; // the axis, where a still object floats
-const SKY_M = 450;
+const SKY_M = 750;
 const CIRC = 2 * Math.PI * R;
 const side = (m) => (m < 0 ? 'antispinward' : 'spinward');
 

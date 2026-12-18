@@ -1,9 +1,9 @@
 ---
 title: "The megaframe: a second city above the streets"
 h1: "The megaframe city"
-description: 'Above Concordia''s streets a prebuilt lattice carries a second city of plates, bridges and atria up to 800 m, and each rotor ends in an inhabited cliff 2,436 m tall.'
-lead: 'Above the streets, a lattice of piers and ring beams holds a second city on plates, bridges and terraces. The lattice is the {% term "megaframe" %}. It was built first, and the city grew inside it.'
-hero: pl-megaframe-plate
+description: 'Above Concordia''s artificial sky a prebuilt lattice carries farms, laboratories and works at 1,000 and 1,500 m, and each rotor ends in an inhabited cliff 2,436 m tall.'
+lead: 'Above the artificial sky, a lattice of piers and ring beams holds a second city of farms, laboratories and works. The lattice is the {% term "megaframe" %}. It was built first, and the city grew inside it.'
+hero: pl-end-wall-upper-terrace
 nav: places
 order: 3
 group: ground
@@ -11,29 +11,33 @@ spec:
   - "highest pier crowns"
   - "spokes per rotor, crowns to the axis"
   - "height of the end wall cliff"
-updated: 2026-11-09
+updated: 2026-12-18
 related:
   - /places/arbor-quarter/
   - /places/ascenders-and-sky/
   - /science/structure/
-map: "#vp-megaframe-plate-district"
+map: "#vp-end-wall-upper-terrace"
 ---
 
 ## What you see
 
-The frame is pale sintered regolith and steel. Primary piers rise through the ground from roots in the underframe below it, 45 m square at the base, and climb toward the axis in three stages, with ring beams at 625 m, 1,000 m and 1,500 m. From each pier's crown, at 1,000 or 1,500 m, a tension {% term "spoke" %} runs on to a {% term "hub ring" %} at the axis: 120 spokes per rotor, merging in pairs 2,000 m above the ground. Between them, bays 654 m around and 480 m along the rotor hold plates, atria and inhabited bridges.
+The frame is pale sintered regolith and steel. Primary piers rise through the ground from roots in the underframe below it, 45 m square, and climb to 1,000 m with no beam or deck between them, so from the street the air is open from wall to wall. The first ring beams join them there, above the sky, and a second set at 1,500 m. From each pier's crown, at 1,000 or 1,500 m, a tension {% term "spoke" %} runs on to a {% term "hub ring" %} at the axis: 120 spokes per rotor, merging in pairs 2,000 m above the ground. Between them, bays 654 m around and 480 m along the rotor hold the decks.
 
-On a plate at 625 m you weigh about three quarters of your ground weight. The upper megaframe serves industry on all four rotors. Logistics buildings, laboratories, utilities and enclosed growing halls occupy the plates. Higher levels carry specialist process vaults and crop research facilities. [Upper city farms](/places/upper-city-farms/)
+On a deck at 1,000 m you weigh 60 percent of your ground weight. The upper megaframe serves industry on all four rotors: enclosed growing halls, laboratories, process vaults and the plants that supply them, with crop research higher up. Logistics and most utilities run below the streets, in the decks of the underframe. Gardens and more growing halls stand on the high ledges of the end walls, in sight of the streets. [Upper city farms](/places/upper-city-farms/)
 
 {% shot "pl-megaframe-midg" "Piers and ring beams at mid height, with partial decks, bridges and bay infill." %}
 
-The oldest parts of the frame have large joints and a restrained Art Deco look. The industrial blocks have loading shutters, ribbed cladding and high window bands. Trusses under each flush plate connect the deck to the frame, and enclosed service bridges link some of the plates. From the street you see the foot of a pier rising into the artificial sky. From a plate, you can look up and see the frame and facilities on the far side of the rotor.
+The oldest parts of the frame have large joints and a restrained Art Deco look. The industrial blocks have loading shutters, ribbed cladding and high window bands. Trusses under each deck connect it to the frame, and enclosed galleries and a people mover link the decks. From the street you see piers rising into the artificial sky. From a deck, you can look up and see the frame and facilities on the far side of the rotor.
 
 ## The end walls
 
 Buildings and terraces occupy the disc-shaped end of each rotor. The {% term "end wall" %} is an inhabited cliff 2,436 m tall, from the ground to the 64 m bore at the axis. Its 24 cells are 654 m wide at the rim and narrow to 131 m at 2,000 m of height. Ledges, viaducts and terraces step up the face, with trains on the track strips.
 
 {% shot "pl-end-wall-terrace" "A viaduct terrace on the end wall with a train, planters and terraced blocks above the city." %}
+
+The sky meets the wall between 700 and 760 m up. Below it, the ledges hold homes beside the ribs, parks, glasshouses and growing halls up to 625 m, and the highest look down the whole valley of the city.
+
+{% shot "sc-end-wall-upper-terrace" "The garden promenade on the 529 m ledge, at 0.79 g, with the valley of the city past the parapet." %}
 
 Most of the face is near the ground: 64 percent of the disc area lies in the outer 1,000 m of height, so the cliff is broad at the foot and narrows like a tower toward the axis. Low-gravity halls, vaults and gardens fill the upper ring ledges, where the ribs thin toward the bore.
 
@@ -53,27 +57,26 @@ The frame transfers building loads to the rotor structure. Every building rests 
 
 The last metre of freight is flown. Goods come down sealed shafts inside the piers, and from a dock on each pier small battery drones carry parcels to nearby roofs: up to 2 per dock, about 200 in the air over a rotor, cruising 70 to 100 m up, above the roofs and clear of the streets, and holding 10 s over a roof before they return. None crosses the sky.
 
-Because the frame was built while the rotor stood still but was designed for full spin, the city could be filled in over time. Try the overlay: {% explore viewpoint="megaframe-plate-district" overlay="structural" label="Structural overlay" %}
+Because the frame was built while the rotor stood still but was designed for full spin, the city could be filled in over time. Try the overlay: {% explore viewpoint="mid-gravity-megaframe" overlay="structural" label="Structural overlay" %}
 
 ## Key numbers
 
 {% facts %}
 1,500 m | highest pier crowns
-800 m | top of the housing plates
 24 | cells around each end wall
 2,436 m | height of the end wall cliff
-3 | ring beams, at 625, 1,000 and 1,500 m
+2 | levels of ring beams, at 1,000 and 1,500 m
 120 | spokes per rotor, crowns to the axis
 {% endfacts %}
 
 {% deeper "Piers, beams and gravity" %}
-Pier size shrinks as the load above it shrinks. These are the design values: 45 m square up to 625 m, 28 m square up to 1,000 m, and 15 m square up to 1,500 m. The load at the base of a primary pier is about 2 GN. The whole frame is about 6 million tonnes per rotor, roughly 150 kg per square metre of floor, about fifty times lighter than the same volume built solid. Axial members run every 480 m.
+These are the design values: piers 45 m square up to 1,000 m and 28 m square up to 1,500 m. A pier stands 1,000 m without a prop, so it keeps its full width all the way. The heaviest pier carries almost 4 GN. The frame was solved whole: with any one spoke lost it would still take 3.5 times its load before it buckled. It weighs about 11.5 million tonnes per rotor, against about 300 million for the same volume built solid. Piers stand every 480 m along the rotor.
 
 | Level | Height | Gravity |
 | --- | --- | --- |
-| First ring beam | 625 m | 0.75 g |
-| Second ring beam | 1,000 m | 0.60 g |
-| Third ring beam | 1,500 m | 0.40 g |
+| Artificial sky | 750 m | 0.70 g |
+| First ring beam | 1,000 m | 0.60 g |
+| Second ring beam | 1,500 m | 0.40 g |
 
 Gravity at height h above the ground is g = 1 − h / 2,500 m.
 {% enddeeper %}
@@ -82,7 +85,7 @@ Gravity at height h above the ground is g = 1 − h / 2,500 m.
 
 ## Visit
 
-{% explore viewpoint="megaframe-base" %} {% explore viewpoint="mid-gravity-megaframe" %} {% explore viewpoint="megaframe-plate-district" %} {% explore viewpoint="end-wall-foot" %} {% explore viewpoint="end-wall-terrace" %} {% explore viewpoint="end-wall-axis" %}
+{% explore viewpoint="megaframe-base" %} {% explore viewpoint="mid-gravity-megaframe" %} {% explore viewpoint="end-wall-upper-terrace" %} {% explore viewpoint="end-wall-foot" %} {% explore viewpoint="end-wall-terrace" %} {% explore viewpoint="end-wall-axis" %}
 
 ## Nearby
 

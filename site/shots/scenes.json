@@ -72,9 +72,9 @@
     "note": "scene atlas"
   },
   {
-    "id": "sc-megaframe-plate-district",
-    "viewpoint": "megaframe-plate-district",
-    "alt": "A raised plate district with a balustrade, planters, block rows and a truss bridge, and the opposite city overhead.",
+    "id": "sc-end-wall-upper-terrace",
+    "viewpoint": "end-wall-upper-terrace",
+    "alt": "A garden promenade high on the end wall, with planted beds, shade trees and a glasshouse, and the whole valley of the city beyond the parapet.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,

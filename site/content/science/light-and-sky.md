@@ -1,8 +1,8 @@
 ---
 title: "The artificial sky of a space habitat"
 h1: "Light and the artificial sky"
-description: Concordia has no giant windows. Its blue sky is a lit ceiling of panels 450 m up, bright enough for daylight at street level, running days of 10 to 14 hours for 2.2 GW.
-lead: Concordia has no big windows. The sky is a ceiling of light panels hung 450 m above the ground, and it is bright enough that the street below sits in daylight. Each rotor runs its own clock and its own weather, with days from 10 to 14 hours long.
+description: Concordia has no giant windows. Its blue sky is a lit ceiling of panels 750 m up, bright enough for daylight at street level, running days of 10 to 14 hours for 2.2 GW.
+lead: Concordia has no big windows. The sky is a ceiling of light panels hung 750 m above the ground, and it is bright enough that the street below sits in daylight. Each rotor runs its own clock and its own weather, with days from 10 to 14 hours long.
 nav: science
 order: 6
 updated: 2026-10-10
@@ -17,18 +17,18 @@ banner: sc-residential-street
 
 The hull needs thick shielding. Its outer layers are regolith and slag cassettes, because that mass is what stops radiation and debris. A window big enough to light a city would be a hole in that shield. It would also face a Sun that sweeps around the rotor once every 100 seconds, flashing across the floor instead of lighting it. {% basis "physics" %}
 
-So the shell stays opaque, and the city is lit from inside. The {% term "artificial sky" %} hangs about 450 m above the ground, give or take 100 m, as a light, segmented, replaceable structure. It is not a pressure boundary: the air above it is the same air as below. At that height your {% term "apparent weight" %} is about 82 percent of what it is on the ground.
+So the shell stays opaque, and the city is lit from inside. The {% term "artificial sky" %} hangs about 750 m above the ground, give or take 50 m, as a light, segmented, replaceable structure. It is not a pressure boundary: the air above it is the same air as below. At that height your {% term "apparent weight" %} is about 70 percent of what it is on the ground.
 
 {% shot "sci-sky-noon" "Noon under the sky of Tsiolkovsky (Rotor 1)." %}
 
 ## A ceiling that glows
 
-From the street, the sky looks like a plain blue sky. From above it is a membrane of 8 m cassettes with a light emitter every 25 mm, about 51 billion emitters per rotor, over 31.8 km² of surface. As a display, it lets operators choose the colour, brightness and time of day. {% basis "challenge" %}
+From the street, the sky looks like a plain blue sky. From above it is a membrane of 8 m cassettes with a light emitter every 25 mm, about 43 billion emitters per rotor, over 27.1 km² of surface. As a display, it lets operators choose the colour, brightness and time of day. {% basis "challenge" %}
 
 {% facts %}
-900 cd/m² | average sky brightness | design
+1,050 cd/m² | average sky brightness | design
 3,000 lx | light on the ground | design
-31.8 km² | glowing membrane per rotor | design
+27.1 km² | glowing membrane per rotor | design
 2.2 GW | average power, all four rotors | design
 {% endfacts %}
 
@@ -63,21 +63,21 @@ At noon one rotor's sky draws 1.5 GW. Because the four rotors run their days 6 h
 Four round openings, each 140 m across, pass the ascender towers through the membrane, and every pier crosses it through a fitted 57 m eye. That is where you break through the sky and see the machinery behind it.
 
 {% deeper "Where the numbers come from" basis="physics" %}
-One rotor's membrane is 31.8 km², and 1.5 GW over that area is 47 W/m² of electrical input. The emitters are 25 mm apart, so 31.8 × 10⁶ m² ÷ (0.025 m)² = 5.1 × 10¹⁰ of them.
+One rotor's membrane is 27.1 km², and 1.5 GW over that area is 55 W/m² of electrical input. The emitters are 25 mm apart, so 27.1 × 10⁶ m² ÷ (0.025 m)² = 4.3 × 10¹⁰ of them.
 
-A uniform ceiling of brightness L that fills the whole hemisphere overhead lights the floor to π × L. With the 900 cd/m² average that is about 2,800 lx, the same as the 3,000 lx design value for open ground.
+A uniform ceiling of brightness L that fills the whole hemisphere overhead lights the floor to π × L, which is 3,300 lx for the 1,050 cd/m² average. Here the sky fills 1,750 ÷ 2,500 = 0.70 of the view, weighted by angle, and the city curving up on both sides fills the rest. Light the city returns adds about 30 percent, so the ground gets 3,300 × 0.70 × 1.3, about 3,000 lx.
 
 Overall efficiency is the light delivered divided by the power drawn. The ground is 38.8 km² and gets 3,000 lx, so it receives 3,000 × 38.8 × 10⁶ = 1.16 × 10¹¹ lm. At 1.5 GW that is 78 lm/W for the whole system, panel to ground.
 
 | Item | Value |
 | --- | --- |
-| Sky altitude | 450 m (350 to 550 m) |
-| Mean luminance | 900 cd/m² |
-| Zenith / horizon | 700 / 1,300 cd/m² |
+| Sky altitude | 750 m (700 to 800 m) |
+| Mean luminance | 1,050 cd/m² |
+| Zenith / horizon | 820 / 1,520 cd/m² |
 | Ground illuminance | about 3,000 lx |
 | Power per rotor at noon | 1.5 GW |
 | Four rotors, 6 h apart | 2.2 GW average, 2.6 GW peak |
-| Sun patch | 18 degrees, 143 m |
+| Sun patch | 18 degrees, 238 m |
 {% enddeeper %}
 
 <!-- facts: section 4 (Windows and the artificial sky), section 5 -->
