@@ -3,10 +3,10 @@ title: "Concordia game controller guide"
 h1: "Game controller controls"
 crumb: Controller
 description: "Every game controller button in the Concordia simulation: walking, flying, the glider, Roadster, racer, shuttles and quadcopter, with setup tips for Xbox and PlayStation pads."
-lead: The simulation plays with a standard game controller as well as the keyboard and mouse. This page lists what every stick, trigger and button does in each mode, and how to get a pad recognised.
+lead: The whole simulation plays on a standard game controller. This page lists what every stick, trigger and button does in each mode, and how to get a pad recognised.
 nav: journey
 order: 21
-updated: 2026-12-04
+updated: 2026-12-17
 related:
   - /guide/
   - /games/
@@ -16,107 +16,114 @@ banner: sc-rotor3-rooftop-panorama
 
 ## Set up
 
-Plug in or pair any pad that the browser reports as a **standard** controller. That covers Xbox pads, PlayStation pads and most others, and the layout below uses Xbox names. Press any button once, because browsers hide a pad until it is touched. A message reads **GAMEPAD CONNECTED**, and `Back` (also called View, Share or Select) shows a reminder of the controls in the current mode.
+Plug in or pair any pad that the browser reports as a **standard** controller. That covers Xbox pads, PlayStation pads and most others, and the names below are Xbox names. Press any button once, because browsers hide a pad until it is touched. A message reads **GAMEPAD CONNECTED**.
 
-- **PlayStation names:** A is Cross, B is Circle, X is Square, Y is Triangle, LB and RB are L1 and R1, LT and RT are L2 and R2, L3 and R3 are the stick clicks, Back is Share and Start is Options.
-- **Not recognised:** if the message says the pad is not mapped, switch the pad to its Xbox (X-input) mode and reconnect it. Many third-party pads have a switch or a button combination for this.
-- **When it listens:** the pad drives Explore mode. It pauses while a panel is open, while the browser window is in the background and during Story rides and scripted views. The keyboard and touch controls keep working beside it.
+- **PlayStation names:** A is Cross, B is Circle, X is Square, Y is Triangle, LB and RB are L1 and R1, LT and RT are L2 and R2, L3 and R3 are the stick clicks, View is Share or Create, and Start is Options.
+- **Not recognised:** if the message says the pad is not mapped, switch the pad to its Xbox (X-input) mode and reconnect it.
 - **Dead zone:** stick movements under 12 percent are ignored, so a worn stick does not drift.
 
-## Walk, fly and space
-
-This is the default set. It applies on foot on the rotor floor, flying inside the station and in space outside the hull.
+## The same everywhere
 
 | Control | What it does |
 | --- | --- |
-| Left stick | Move and strafe |
-| Right stick | Look around |
-| `A` | Jump |
-| `Y` | Take off, or land when flying |
-| `B` | Open the vehicle picker |
-| `X` | Take the ride on offer, when the screen shows one |
-| Left stick click or `RB` | Boost |
-| `RT` `LT`, or D-pad up and down | Climb and descend |
-| D-pad left and right | Roll, in space only |
-| `Back` | Show a reminder of the controls |
+| `Start` | Menu: every action of the current mode, and its controller layout |
+| `View` | Habitat map |
+| `Y` | Vehicles on foot; get out or stow when in one |
+| `X` | On foot, do what the on-screen prompt says |
+| `R3` | Change the camera in a vehicle, level the view on foot |
+| D-pad down | Assisted or manual, where the vehicle has both |
 
-## The vehicle picker
+## Menus, map and vehicle hangar
 
-Press `B` to open the picker, then choose with one button. `B` again closes it.
+In a menu, the map, settings or another panel, the D-pad or left stick moves the highlight, `A` selects, `B` closes, `LB` and `RB` change tabs, and the right stick scrolls.
 
-| Button | Vehicle |
-| --- | --- |
-| `A` | Glider |
-| `X` | Roadster |
-| `Y` | Quadcopter |
-| `RB` | Rocket racer |
-| `LB` | Dock shuttle |
-| D-pad up | Rail shuttle |
+In the vehicle hangar, the D-pad, left stick, `LB` or `RB` browse, `A` launches the vehicle shown, `X` launches the shuttle on the rail, `B` or `Y` closes, the right stick turns the model, `LT` and `RT` zoom, and `R3` resets the view.
+
+## Walk, fly and space
+
+| Control | Walk | Fly | Space |
+| --- | --- | --- | --- |
+| Left stick | Move | Move | Move |
+| Right stick | Look | Look | Look |
+| `A` | Jump, twice to fly | Up | Up |
+| `B` | Take off | Land | Down |
+| `RT` | Run | Up | Up |
+| `LT` | Save a picture | Down | Down |
+| `RB` | Run | Roll right | Roll right |
+| `LB` | Drop a coin | Roll left | Roll left |
+| `L3` | Run | Boost | Boost |
+| D-pad up and down | Speed up and down | Speed up and down | Speed up and down |
+| D-pad left | Time of day | Time of day | Enter orbit |
+| D-pad right | Night | Night | Next target |
 
 ## Glider
 
 | Control | What it does |
 | --- | --- |
-| Left stick | Pitch and roll. Pull back to climb. A setting in the glider card reverses the pitch |
-| Right stick | Look around |
-| `RT` `LT` | Power up and down |
+| Left stick | Pitch and turn. Pull back to climb. A setting reverses the pitch |
+| `RT` `LT` | More and less power |
 | `LB` `RB`, or D-pad left and right | Rudder |
-| `A` or D-pad down | Air brakes |
-| D-pad up | Flare |
-| `B` | Stow the glider on the ground |
-| `X` | Ball |
-| `Y` | Change the view |
-| `Start` | Switch between assisted and manual flight |
-| `Back` | Show the glider card |
+| `A` | Air brakes |
+| `B` or D-pad up | Flare |
+| `X` | Drop the ball |
+| `Y` | Stow the glider on the ground |
+| `L3` | Save a picture |
 
 ## Roadster
 
 | Control | What it does |
 | --- | --- |
-| Left stick or D-pad left and right | Steer |
-| `RT` `LT`, or D-pad up and down | Accelerate, and brake or reverse |
+| Left stick, or D-pad left and right | Steer |
+| `RT` `LT` | Accelerate, and brake or reverse |
 | `A` | Handbrake |
-| `X` | Thrust |
+| `B` | Roof by a tap, reset to the road by a hold |
 | `RB` | Launch boost |
-| Right stick click | Roof, by a tap or a hold |
-| `LB` | Driving assist on or off |
-| `Y` | Change the view |
-| `Start` | Lights |
-| `B` | Get out |
-| `Back` | Show the driving card |
+| `LB` | Traction thrust |
+| `X` or D-pad up | Headlights |
+| `L3` | Save a picture |
 
 ## Racer and shuttles
 
-The rocket racer outside the hull and the shuttles share one set, with a few differences marked below.
-
 | Control | What it does |
 | --- | --- |
-| Left stick | Strafe sideways and lift up or down |
-| Right stick | Pitch and yaw |
-| `RT` `LT` | Burn forward and retro back |
-| D-pad left and right | Roll |
-| D-pad up | Racer: drop a flare. Shuttle: open or close the arrays |
-| `A` or `RB` | Boost |
-| `LB` | Switch between assisted and manual flight |
-| `X` | Brake |
-| `Y` | Change the view |
-| Right stick click (hold) | Relaunch |
-| `B` | Cancel, or stow the vehicle |
-| `Back` | Show the vehicle card |
+| Left stick | Slide sideways, up and down |
+| Right stick | Aim the nose |
+| `RT` `LT` | Burn forward and reverse |
+| `LB` `RB`, or D-pad left and right | Roll |
+| `A` | Boost |
+| `X` | Space brake |
+| `B` | Racer: flare. Shuttle: arrays. Lantern: coilguns |
+| D-pad up | Lantern: interceptor. Otherwise the same as `B` |
+| `L3` (hold) | Relaunch |
 
 ## Quadcopter
 
 | Control | What it does |
 | --- | --- |
 | Left stick | Move forward, back and sideways |
-| Right stick | Look around |
 | `RT`, `A` or D-pad up | Climb |
-| `LT` or D-pad down | Descend |
-| D-pad left and right | Turn (yaw) |
-| Left stick click (hold) | Acro mode |
-| `Y` | Change the view |
-| `B` | Exit, after landing |
-| `Back` | Show the quadcopter card |
+| `LT`, `B` or D-pad down | Descend |
+| `LB` `RB`, or D-pad left and right | Turn |
+| `X` or `L3` (hold) | Acrobatic mode |
+
+## Utility tug
+
+| Control | What it does |
+| --- | --- |
+| Left stick | Move |
+| `RT` `LT`, `A` to lift off | Up and down |
+| `LB` `RB` | Turn |
+| `X` | Dock or undock |
+| `B` | Parachute |
+| D-pad up | Route to the next stop |
+| D-pad down | Return to the home dock |
+| D-pad left | Airlock |
+| D-pad right | Help card |
+| `L3` (hold) | Manual control |
+
+## Story and rides
+
+In a Story chapter or on a passenger ride, `A` continues, `X` or `Y` runs the on-screen prompt, `B` cancels or closes, either stick looks around and `Start` opens the menu.
 
 ## Related
 
