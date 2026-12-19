@@ -407,6 +407,15 @@
       "map": "/map/#vp-end-wall-terrace"
     },
     {
+      "id": "end-wall-winter-garden",
+      "name": "Noordung: Winter Garden",
+      "group": "Upper Habitat",
+      "purpose": "Walk through the glass doors to the flowering cherries. Turn at the benches for a stroll between the apple trees, 246 metres above Noordung.",
+      "location": "inside",
+      "chapter": "ascender",
+      "science": "/places/megaframe-city/#the-end-walls"
+    },
+    {
       "id": "end-wall-sky-balcony",
       "name": "End Wall: Sky Balcony",
       "group": "Upper Habitat",
@@ -763,7 +772,7 @@
       "id": "momentum-control-bay",
       "name": "Momentum Control Bay",
       "group": "Infrastructure",
-      "purpose": "From above ring 1 near the rotor 04 end wall, look along the bay: the four reaction rings in their housings (catwalks, bearing stacks, struts to the spine clamps, ring boards), the stationary spine and the industrial frame beyond (docs/28 section 6; moved into the bay 2026-10-08, the old pose was inside rotor 04).",
+      "purpose": "From the forward shield bulkhead, above the axis between rings 1 and 2, look along the bay: reaction rings 2 to 4 in their housings (catwalks, bearing stacks, struts to the spine clamps, ring boards), the stationary spine and the industrial frame beyond (docs/28 section 6; moved into the bay 2026-10-08, the old pose was inside rotor 04).",
       "location": "inside",
       "chapter": "counterRotation",
       "learnMore": "/places/industrial-rotor/#how-it-works-in-brief",

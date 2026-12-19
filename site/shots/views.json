@@ -1,5 +1,14 @@
 [
   {
+    "id": "th-end-wall-winter-garden",
+    "viewpoint": "end-wall-winter-garden",
+    "alt": "Glass doors open onto a paved path between flowering cherries and raised beds in Noordung’s winter garden.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "Winter Garden map thumbnail and arrival picture"
+  },
+  {
     "id": "sc-rotor2-civic-street",
     "viewpoint": "rotor2-civic-street",
     "alt": "An open green lawn edged with blossom trees, with a lake and the far side of the city curving up beyond.",

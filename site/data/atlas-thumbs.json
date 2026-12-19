@@ -1,6 +1,7 @@
 {
   "_": "Atlas rows with no site scene: viewpoint -> shot id (site/shots/views.json). make-atlas-thumbs.mjs cuts public/site/atlas/<viewpoint>.avif from the shot; src/main.ts shows a thumbnail for these rows instead of the glyph tile. Every atlas row needs one: npm run atlas-thumbs:check (gap 1.38). `stills` are loading-screen pictures only (src/arrival.ts; arrival:check), for rows that keep a glyph tile or another row's thumbnail. `captured` rows have no shot: scripts/site/building-thumbs.mjs cuts them from the sim.",
   "thumbs": {
+    "end-wall-winter-garden": "th-end-wall-winter-garden",
     "spaceport-tower-access": "th-spaceport-tower-access",
     "spaceport-freighter-access": "th-spaceport-freighter-access",
     "spaceport-freighter-bridge": "th-spaceport-freighter-bridge",
