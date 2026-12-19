@@ -502,19 +502,19 @@
   {
     "viewpoint": "shuttle-bay-interior",
     "title": "Inside the shuttle",
-    "blurb": "The 98-couch cabin of the shuttle in bay 1, its window band and aisle lighting, empty between flights.",
+    "blurb": "The lounge and cabin of the shuttle in bay 1, with berths for the five-day trip over the couches.",
     "shot": "sc-shuttle-bay-interior"
   },
   {
     "viewpoint": "shuttle-bay-2-interior",
     "title": "Inside the shuttle, bay 2",
-    "blurb": "The cabin of the shuttle in bay 2, the same 98-couch layout as bay 1, empty between flights.",
+    "blurb": "The cabin of the shuttle in bay 2, the same layout as bay 1, empty between flights.",
     "shot": "sc-shuttle-bay-2-interior"
   },
   {
     "viewpoint": "shuttle-bay-3-interior",
     "title": "Inside the shuttle, bay 3",
-    "blurb": "The cabin of the shuttle in bay 3, the same 98-couch layout as bay 1, empty between flights.",
+    "blurb": "The cabin of the shuttle in bay 3, the same layout as bay 1, empty between flights.",
     "shot": "sc-shuttle-bay-3-interior"
   },
   {

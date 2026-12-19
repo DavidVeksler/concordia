@@ -52,7 +52,7 @@ It gives up 4.6 km/s, and the spaceplane leaves the lower tip at 5.34 km/s. The 
 
 ## Why the arrival splits across two vehicles {#two-vehicles}
 
-The Concordia shuttle never touches air. It is a carrier with four engines and a vacuum cabin module with 98 couches, 165 tonnes at launch. A shuttle built to land would haul wings, flaps and a heat shield to L5 and back on every trip. The cabin module weighs 27 tonnes dry, 0.28 tonnes per seat, against 0.6 for the old lifting-body coach. {% basis "design" %}
+The Concordia shuttle never touches air. It is a carrier with four engines and a passenger module for 100 people, 184 tonnes at launch. A shuttle built to land would haul wings, flaps and a heat shield to L5 and back on every trip. The passenger module weighs 32 tonnes dry, 0.32 tonnes a person with a berth, a lounge and a galley included, against 0.6 per seat for the old lifting-body coach. {% basis "design" %}
 
 So the trip is cut in two. The shuttle falls for 5 days from L5 and docks at a transfer station, a bare truss 420 m long in a 950 by 47,527 km orbit, one lap in 14.8 hours. Passengers cross to a spaceplane: a lifting body that lands on a runway and never goes farther from Earth than the station. The skyhook is the way down. {% basis "design" %}
 

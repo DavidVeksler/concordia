@@ -1927,9 +1927,89 @@
       "id": "shuttle-rail",
       "name": "Shuttle Launch Rail (Sled)",
       "group": "Shuttle",
-      "purpose": "The Concordia shuttle on the mass-driver sled at the staging point of the launch rail. G launches it at 1.5 g to the release speed; the controls are yours at the end of the rail (docs/specs/flyable-shuttle-spec.md).",
+      "purpose": "The Concordia shuttle on the mass-driver sled at the staging point of the launch rail. G launches it at 1 g to the release speed; the controls are yours at the end of the rail (docs/specs/flyable-shuttle-spec.md).",
       "location": "space",
       "chapter": "exterior"
+    },
+    {
+      "id": "shuttle-boarding",
+      "name": "Shuttle: Boarding in Bay 1",
+      "group": "Shuttle",
+      "purpose": "CX-07 in bay 1 before a launch: the transfer bridge on its side hatch, power, data and cooling plugged in at the tail, the keel down in its guideway.",
+      "location": "space",
+      "chapter": "launch"
+    },
+    {
+      "id": "shuttle-launch-couch",
+      "name": "Shuttle: Launch Couch",
+      "group": "Shuttle",
+      "purpose": "Strapped in at row 6 for 55 seconds at one g: ninety-eight couches facing the launch, the berths over them shut away.",
+      "location": "space",
+      "chapter": "launch"
+    },
+    {
+      "id": "shuttle-cruise",
+      "name": "Shuttle: Coasting to Earth",
+      "group": "Shuttle",
+      "purpose": "The morning of day three: arrays and radiators out, engines off, Earth ahead. Two arrays hold 270 square metres of cells to the Sun.",
+      "location": "space",
+      "chapter": "earthTransfer"
+    },
+    {
+      "id": "shuttle-carrier",
+      "name": "Shuttle: Propulsion Carrier",
+      "group": "Shuttle",
+      "purpose": "The back half of the ship: the storm shelter, the oxygen and methane tanks in their truss, the service bay and four vacuum engines.",
+      "location": "space",
+      "chapter": "earthTransfer"
+    },
+    {
+      "id": "shuttle-docking-port",
+      "name": "Shuttle: Docking Port",
+      "group": "Shuttle",
+      "purpose": "The nose with its cover swung open: the soft capture ring and its three guide petals, twelve hooks, two seals and the hatch behind them.",
+      "location": "space",
+      "chapter": "earthTransfer"
+    },
+    {
+      "id": "shuttle-cabin-day",
+      "name": "Shuttle: Cabin by Day",
+      "group": "Shuttle",
+      "purpose": "Day three of five in the main cabin. The couches were for one minute; the sixty-four berths in the vault over them are for the trip.",
+      "location": "space",
+      "chapter": "earthTransfer"
+    },
+    {
+      "id": "shuttle-cabin-night",
+      "name": "Shuttle: Cabin by Night",
+      "group": "Shuttle",
+      "purpose": "The same cabin at ship's midnight: screens drawn on the berths, amber lines along the floor and the hatches, the rest dark.",
+      "location": "space",
+      "chapter": "earthTransfer"
+    },
+    {
+      "id": "shuttle-lounge",
+      "name": "Shuttle: Observation Lounge",
+      "group": "Shuttle",
+      "purpose": "Two hours before arrival, 30,000 kilometres out. The lounge turns its lights down and the windows have Earth in them.",
+      "location": "space",
+      "chapter": "earthTransfer"
+    },
+    {
+      "id": "shuttle-galley",
+      "name": "Shuttle: Galley",
+      "group": "Shuttle",
+      "purpose": "Past the six washrooms: hot and cold water, two ovens, the meal trays in their rack, the air monitor on the wall, and the round hatch to the storm shelter.",
+      "location": "space",
+      "chapter": "earthTransfer"
+    },
+    {
+      "id": "shuttle-shelter",
+      "name": "Shuttle: Storm Shelter",
+      "group": "Shuttle",
+      "purpose": "A hundred places in five rings behind eighteen centimetres of water. In a solar storm everyone aboard waits here, a day at most.",
+      "location": "space",
+      "chapter": "earthTransfer"
     },
     {
       "id": "look-market-gardens",
@@ -2408,6 +2488,10 @@
     {
       "id": "earth-station-berth",
       "name": "Station: Spaceplane Berth"
+    },
+    {
+      "id": "earth-station-shuttle",
+      "name": "Station: Shuttle at Port 1"
     },
     {
       "id": "earth-skyhook-hub",
@@ -5305,7 +5389,7 @@
       "id": "launch-track",
       "group": "launch-track",
       "title": "Launch track",
-      "blurb": "A 10 km electromagnetic track along the top of the hull throws passenger craft toward Earth at 1.5 g, to 540 m/s in about 37 seconds.",
+      "blurb": "A 14.7 km electromagnetic track along the top of the hull throws passenger craft toward Earth at 1 g, to 540 m/s in about 55 seconds.",
       "href": "/science/getting-there/#the-launcher-first-leg-only",
       "map": "/map/#vp-launcher-track-external",
       "viewpoint": "launcher-track-external",

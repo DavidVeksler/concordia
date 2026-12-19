@@ -718,5 +718,104 @@
     "ui": "clean",
     "settleMs": 12000,
     "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+  },
+  {
+    "id": "th-shuttle-boarding",
+    "viewpoint": "shuttle-boarding",
+    "alt": "The boarding bridge over Bay 1, its glazed walk leading to the open hatch of the cream and vermilion Earth shuttle.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
+  },
+  {
+    "id": "th-shuttle-launch-couch",
+    "viewpoint": "shuttle-launch-couch",
+    "alt": "The view from a launch couch: the couch ahead with its small display, and folded berths in the curved ceiling above.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
+  },
+  {
+    "id": "th-shuttle-cruise",
+    "viewpoint": "shuttle-cruise",
+    "alt": "The Earth shuttle coasting with its solar arrays and radiators spread behind the cream passenger module.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
+  },
+  {
+    "id": "th-shuttle-carrier",
+    "viewpoint": "shuttle-carrier",
+    "alt": "The open propulsion carrier behind the passenger module: spherical tanks in a truss, plumbing and four engine bells.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
+  },
+  {
+    "id": "th-shuttle-docking-port",
+    "viewpoint": "shuttle-docking-port",
+    "alt": "The nose of the Earth shuttle with its cover open and the docking ring exposed.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
+  },
+  {
+    "id": "th-shuttle-cabin-day",
+    "viewpoint": "shuttle-cabin-day",
+    "alt": "The passenger cabin by day: rows of navy couches under an arched ceiling of berths, some open, some behind green curtains.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
+  },
+  {
+    "id": "th-shuttle-cabin-night",
+    "viewpoint": "shuttle-cabin-night",
+    "alt": "The passenger cabin at night: every berth curtain closed, low amber light and a line of floor lights along the aisle.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
+  },
+  {
+    "id": "th-shuttle-lounge",
+    "viewpoint": "shuttle-lounge",
+    "alt": "Two travellers at the rounded windows of the observation lounge, with the Earth outside and the route map beside them.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
+  },
+  {
+    "id": "th-shuttle-galley",
+    "viewpoint": "shuttle-galley",
+    "alt": "The shuttle galley, with a traveller at the meal lockers and the round hatch of the storm shelter beyond.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
+  },
+  {
+    "id": "th-shuttle-shelter",
+    "viewpoint": "shuttle-shelter",
+    "alt": "The storm shelter seen along its axis: rings of navy places around the wall, enough for everyone aboard.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
+  },
+  {
+    "id": "th-earth-station-shuttle",
+    "viewpoint": "earth-station-shuttle",
+    "alt": "The Earth shuttle docked by its nose at port 1 of the transfer station.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
   }
 ]

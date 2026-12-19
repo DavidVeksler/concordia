@@ -29,7 +29,7 @@ L5 was chosen for five reasons: low-energy access to lunar material, access to E
 
 The passenger launcher is a track about 14.7 km long on the outside of the hull. A carrier on a levitated keel starts at rest at the spaceport end, accelerates at about 1 g for 55 seconds and leaves the end at about 540 m/s. Nothing touches the track at speed. {% basis "challenge" %}
 
-It costs 24 GJ per launch, 0.44 GW on average and 0.89 GW at the peak, a few percent of the station's power. In return the shuttle saves about 28 tonnes of propellant. It does not reach Earth by itself. 540 m/s is two thirds of the push the trip needs, and the rest comes from the shuttle's own engines. The station does not turn quickly, so launches go in scheduled windows. {% basis "design" %}
+It costs 27 GJ per launch, 0.49 GW on average and 0.99 GW at the peak, a few percent of the station's power. In return the shuttle saves about 31 tonnes of propellant. It does not reach Earth by itself. 540 m/s is two thirds of the push the trip needs, and the rest comes from the shuttle's own engines. The station does not turn quickly, so launches go in scheduled windows. {% basis "design" %}
 
 {% shots "sci-launch-track" "The track from outside: gantries and a levitated keel run 14.7 km along the hull. Nothing touches the track at speed." "sci-launcher-cabin" "The ride from inside: 98 couches, a window band and a shelter bulkhead, held at about 1 g for 55 seconds." %}
 
@@ -50,7 +50,7 @@ It costs 24 GJ per launch, 0.44 GW on average and 0.89 GW at the peak, a few per
 | Midcourse | about 20 m/s | Trim |
 | Station capture | 546 m/s | At 950 km perigee |
 
-The return leg is estimated at 926 m/s; it still loops past the Moon, because a direct return would cost 1,447 m/s. With methane and oxygen engines at 380 s specific impulse, the shuttle needs 66 tonnes of propellant for a round trip and carries 68, 53 t of oxygen and 15 t of methane. The oxygen is the part that comes from the Moon. Only the carbon and hydrogen for the methane have to come from elsewhere (see [materials](/science/materials/)). {% basis "physics" %}
+The return leg is estimated at 926 m/s; it still loops past the Moon, because a direct return would cost 1,447 m/s. With methane and oxygen engines at 380 s specific impulse, the shuttle needs 74 tonnes of propellant for a round trip and carries 76, 59 t of oxygen and 17 t of methane. The oxygen is the part that comes from the Moon. Only the carbon and hydrogen for the methane have to come from elsewhere (see [materials](/science/materials/)). {% basis "physics" %}
 
 ## Five days, straight down
 
@@ -58,7 +58,7 @@ The path takes 5 days. A {% term "transfer orbit" %} is a path from one orbit to
 
 The Moon never comes closer than 372,000 km, so it looks the size it does from Earth the whole trip. {% basis "physics" %}
 
-A path past the Moon, a {% term "gravity assist" %}, saves 31 m/s but takes 15 days. Falling direct costs about 1.5 tonnes more propellant on a 165 tonne stack and saves 10 days. Faster gets expensive: 4 days costs another 2 tonnes, 3 days another 12. {% basis "design" %}
+A path past the Moon, a {% term "gravity assist" %}, saves 31 m/s but takes 15 days. Falling direct costs about 1.7 tonnes more propellant on a 184 tonne stack and saves 10 days. Faster gets expensive: 4 days costs another 2 tonnes, 3 days another 14. {% basis "design" %}
 
 Then comes the capture. At a {% term "perigee" %} of 950 km the shuttle fires its engines for 546 m/s and enters the transfer station's orbit, 950 by 47,527 km, one lap in about 14.8 hours. This burn is what turns a fly-by into an arrival. The perigee stays above 950 km because a skyhook sweeps everything below 750 km.
 
@@ -68,7 +68,7 @@ Then comes the capture. At a {% term "perigee" %} of 950 km the shuttle fires it
 
 ## The station, the skyhook and the spaceplane
 
-The Concordia shuttle never enters an atmosphere. It is a 64 m stack of two parts. The carrier holds propellant and four 160 kN methalox engines. A vacuum cabin module holds 98 couches, 96 passengers and 2 attendants. The stack weighs 165 tonnes at launch. {% basis "design" %}
+The Concordia shuttle never enters an atmosphere. It is a 64 m stack of two parts. The carrier holds propellant and four 160 kN methalox engines. The passenger module, 7.5 m across, takes 96 passengers and 4 crew. They are strapped into couches for the launch and then have five days without weight, with a berth each, a lounge with metre-wide windows, a galley and six washrooms. Behind the galley is a storm shelter with a place for everyone, inside 22 tonnes of water. The stack weighs 184 t at launch. {% basis "design" %}
 
 The shuttle docks at a transfer station, a bare truss about 420 m long that does not spin, and the passengers cross to a spaceplane. The spaceplane is a lifting body that lands on a runway and never goes farther from Earth than the station. {% basis "design" %}
 
@@ -83,7 +83,7 @@ The released spaceplane reaches the 120 km entry interface 110 seconds later at 
 {% explore chapter="transferStation" label="Dock at the transfer station" %} {% explore chapter="earthArrival" label="Arrive at Earth" %}
 
 {% deeper "Worked example: launch, capture and the skyhook" basis="physics" %}
-Launcher: a = 9.94 m/s², which is 1.01 g. Over L = 14,668 m, v = √(2aL) = √(2 × 9.94 × 14,668) = 540 m/s, in t = v ÷ a = 54.3 s (54.5 s with a half-second ramp at the start). The energy for a 165 t stack is ½mv² = 0.5 × 165,000 × 540² = 24.1 GJ, in line with 24 GJ over 54.5 s, an average of 0.44 GW. The peak is at release: m a v = 165,000 × 9.94 × 540 = 0.89 GW.
+Launcher: a = 9.94 m/s², which is 1.01 g. Over L = 14,668 m, v = √(2aL) = √(2 × 9.94 × 14,668) = 540 m/s, in t = v ÷ a = 54.3 s (54.5 s with a half-second ramp at the start). The energy for a 183.5 t stack is ½mv² = 0.5 × 183,500 × 540² = 26.8 GJ, over 54.5 s an average of 0.49 GW. The peak is at release: m a v = 183,500 × 9.94 × 540 = 0.985 GW.
 
 Departure: the station moves round Earth at √(μ ÷ 384,400) = 1.018 km/s. At the top of an ellipse from 384,400 km down to r = 7,321 km (a = 195,861 km) the speed is √(μ × (2 ÷ 384,400 − 1 ÷ 195,861)) = 0.197 km/s, so the launcher and the departure burn must take off 1.018 − 0.197 = 0.821 km/s: 540 m/s from the track, 281 m/s from the engines. Half the ellipse takes π × √(a³ ÷ μ) = 431,000 s, 4.99 days.
 
