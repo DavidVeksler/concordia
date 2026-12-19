@@ -138,6 +138,30 @@
     "shot": "sc-end-wall-upper-terrace"
   },
   {
+    "viewpoint": "icarus-hall",
+    "title": "Icarus Hall",
+    "blurb": "A glass hall 420 m long, hung from the spokes 2,100 m above the city of Tsiolkovsky (Rotor 1). At 0.16 g people run off a terrace with a 6 m² wing on their shoulders and glide the length of it.",
+    "shot": "sc-icarus-hall"
+  },
+  {
+    "viewpoint": "icarus-launch-deck",
+    "title": "Icarus Hall launch deck",
+    "blurb": "Terrace 25, where the Swift pilots start. Eleven metres of run, then the lip. Step onto the strip and press G to take a wing yourself.",
+    "shot": "sc-icarus-launch-deck"
+  },
+  {
+    "viewpoint": "icarus-flight-school",
+    "title": "Icarus Hall flight school",
+    "blurb": "First lessons hang from a frame over a mat. Students learn to steer by moving their weight, and the board shows how the hall turns and what they weigh in it.",
+    "shot": "sc-icarus-flight-school"
+  },
+  {
+    "viewpoint": "icarus-glider",
+    "title": "Fly a Swift in Icarus Hall",
+    "blurb": "You are 2 m off the terrace in an IC-1 Swift, at 6 m/s and 0.15 g. Trade height for distance, round the hoops if you can, and land on the green.",
+    "shot": "sc-icarus-glider"
+  },
+  {
     "viewpoint": "low-g-atrium",
     "title": "Low-gravity atrium",
     "blurb": "High in the frame, near 0.32 g, long-span structure opens into sparse atmospheric process halls. Everything is lighter here, including the way people move through it.",

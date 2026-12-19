@@ -81,6 +81,42 @@
     "note": "scene atlas"
   },
   {
+    "id": "sc-icarus-hall",
+    "viewpoint": "icarus-hall",
+    "alt": "A wide glass hall with white arches seen from a launch deck, a pilot under a hang glider on the left and a long green landing field below.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-icarus-launch-deck",
+    "viewpoint": "icarus-launch-deck",
+    "alt": "A pilot with a white and red hang glider running toward the edge of a bamboo deck in a glass hall.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-icarus-flight-school",
+    "viewpoint": "icarus-flight-school",
+    "alt": "Students and instructors around suspended hang gliders and padded mats under a long bamboo ceiling.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-icarus-glider",
+    "viewpoint": "icarus-glider",
+    "alt": "A red and yellow hang glider in flight over a striped green field inside a long glass hall.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "scene atlas"
+  },
+  {
     "id": "sc-low-g-atrium",
     "viewpoint": "low-g-atrium",
     "alt": "A tall open atrium of long-span steel framing with sparse process facilities and hazy air above a city below.",

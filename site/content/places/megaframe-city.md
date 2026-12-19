@@ -49,6 +49,20 @@ The end wall of Tsiolkovsky has a 188 m runway on a terrace 246 m above the city
 
 {% explore viewpoint="end-wall-glider-apron" %}
 
+### Icarus Hall
+
+A flight conservatory hangs between four spokes of Tsiolkovsky, 2,100 m above the streets and 400 m from the axis. It is 420 m long, 180 m wide and 90 m high, under white arches and pale glass, with the axial spine in view overhead. Local gravity is 0.16 g, close to the Moon's, and the air is at 87 percent of street density.
+
+{% shot "sc-icarus-hall" "Terrace 25. A pilot walks a Swift to the runway strip; the landing field runs 316 m down the hall." %}
+
+That is enough to fly. A wing has to lift the weight under it, so with a sixth of the weight the same wing flies 2.3 times slower. The IC-1 Swift has 6 m² of sail and holds level at 6.3 m/s, about the speed of a hard run. It glides nine metres forward for each metre down, so a pilot off the 40 m terrace crosses most of the hall. Holding height takes about 91 W at the wing, which a person can make: the pedal-driven IC-2 Kestrel stays up for lap after lap.
+
+The hall also turns. A wing that sinks is pushed antispinward, and a wing that crosses the hall gets a little heavier or lighter, so the lanes run along the axis. Beginners start in harnesses over a mat and go on to the 12 m terrace. Cable lines carry pilots and wings from the field back up.
+
+Visitors come by ascender: the cabin stops at the hall's own landing. Three galleries and a round restaurant look down the length of the field.
+
+{% explore viewpoint="icarus-hall" %} {% explore viewpoint="icarus-glider" %} {% explore viewpoint="icarus-flight-school" %}
+
 ## How it works in brief
 
 The frame transfers building loads to the rotor structure. Every building rests on its bay structure and the bay on the primary frame. The frame has two load paths: outward through the pier roots to the rotor's tension bands, because outward is down, and inward through the spokes to the hub rings. [Structure](/science/structure/) explains the pressure vessel, {% term "hoop stress" %} and the frame in detail.

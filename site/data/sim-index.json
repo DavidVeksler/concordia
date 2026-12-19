@@ -337,6 +337,46 @@
       "chapter": "ascender"
     },
     {
+      "id": "icarus-hall",
+      "name": "Icarus Hall",
+      "group": "Upper Habitat",
+      "purpose": "Stand on the 25 m launch terrace of a glass hall where people fly under their own power. At 0.16 g a 6 m² wing carries a pilot at running speed.",
+      "location": "inside",
+      "chapter": "ascender",
+      "learnMore": "/places/megaframe-city/#icarus-hall",
+      "map": "/map/#vp-icarus-hall"
+    },
+    {
+      "id": "icarus-launch-deck",
+      "name": "Icarus Hall: Launch Deck",
+      "group": "Upper Habitat",
+      "purpose": "Behind the runway strip of Terrace 25. Pilots clip in, run 11 m and step off the lip. Press G on the strip to fly a Swift.",
+      "location": "inside",
+      "chapter": "ascender",
+      "learnMore": "/places/megaframe-city/#icarus-hall",
+      "map": "/map/#vp-icarus-launch-deck"
+    },
+    {
+      "id": "icarus-flight-school",
+      "name": "Icarus Hall: Flight School",
+      "group": "Upper Habitat",
+      "purpose": "Students learn the wing in suspended harnesses over mats before their first jump. The board shows which way the hall turns and what they weigh.",
+      "location": "inside",
+      "chapter": "ascender",
+      "learnMore": "/places/megaframe-city/#icarus-hall",
+      "map": "/map/#vp-icarus-flight-school"
+    },
+    {
+      "id": "icarus-glider",
+      "name": "Icarus Hall: Fly the Swift",
+      "group": "Glider",
+      "purpose": "You are off Terrace 25 in an IC-1 Swift at 6 m/s. A and D turn, W and S trade height for speed, Shift slows you for the landing on the green.",
+      "location": "inside",
+      "chapter": "ascender",
+      "learnMore": "/places/megaframe-city/#icarus-hall",
+      "map": "/map/#vp-icarus-glider"
+    },
+    {
       "id": "low-g-atrium",
       "name": "Low-G Atrium",
       "group": "Upper Habitat",
