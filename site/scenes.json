@@ -243,7 +243,8 @@
     "viewpoint": "ascender-cabin",
     "title": "Inside the ascender cabin",
     "blurb": "The panoramic cabin at 650 m, where weight is 0.74 g. Seats, rails and a glass floor gallery face the city curving up beyond the glass, with a live altitude and gravity readout.",
-    "shot": "sc-ascender-cabin"
+    "shot": "sc-ascender-cabin",
+    "vehicle": true
   },
   {
     "viewpoint": "ascender-tower",
@@ -309,7 +310,8 @@
     "viewpoint": "express-exterior",
     "title": "The express on its guideway",
     "blurb": "Five cars in a row run the spine at 140 m/s on levitation bogies. The cab nose carries a destination board and running lights.",
-    "shot": "sc-express-exterior"
+    "shot": "sc-express-exterior",
+    "vehicle": true
   },
   {
     "viewpoint": "aft-bay-gallery",
@@ -364,7 +366,8 @@
     "viewpoint": "industrial-cargo-tug",
     "title": "A cargo tug on its rail",
     "blurb": "A cargo tug carries a pod along one of the axial rails in Ehricke's outer band. Tugs move slowly and deliberately along these rails, hauling containers between the two ends of the rotor.",
-    "shot": "sc-industrial-cargo-tug"
+    "shot": "sc-industrial-cargo-tug",
+    "vehicle": true
   },
   {
     "viewpoint": "facility-1000m-exterior",
@@ -448,7 +451,8 @@
     "viewpoint": "lantern-bridge",
     "title": "The Lantern's bridge",
     "blurb": "The bridge of the response cutter CC-01 Lantern at its berth: the round tactical table, wraparound screens and a suited crew at their stations.",
-    "shot": "sc-lantern-bridge"
+    "shot": "sc-lantern-bridge",
+    "vehicle": true
   },
   {
     "viewpoint": "spaceport-control-room",
@@ -497,7 +501,8 @@
     "viewpoint": "shuttle-bay-external",
     "title": "Concordia shuttle",
     "blurb": "A shuttle waits in its bay on the launch track between flights: ivory hull, stowed arrays, edge lights and floodlight masts.",
-    "shot": "sc-shuttle-bay-external"
+    "shot": "sc-shuttle-bay-external",
+    "vehicle": true
   },
   {
     "viewpoint": "shuttle-bay-interior",
@@ -587,7 +592,8 @@
     "viewpoint": "hauler-tow",
     "title": "Bag hauler under tow",
     "blurb": "An asteroid hauler on approach: a 110 m truss, two 60 m solar wings and a thruster plate pushing a 22 m metal asteroid cinched in its net bag. Thrust is about 37 N, so a haul takes years.",
-    "shot": "sc-hauler-tow"
+    "shot": "sc-hauler-tow",
+    "vehicle": true
   },
   {
     "viewpoint": "hauler-stern",
@@ -629,7 +635,8 @@
     "viewpoint": "compute-cargo-tug",
     "title": "The cartridge tug",
     "blurb": "Raft R01's tug, loaded with chip cartridges and outbound from the depot to a cluster dock. It carries four a trip.",
-    "shot": "dc-tug"
+    "shot": "dc-tug",
+    "vehicle": true
   },
   {
     "viewpoint": "compute-depot",
@@ -725,7 +732,8 @@
     "viewpoint": "look-airship",
     "title": "An airship over the parks of Tsiolkovsky",
     "blurb": "A passenger airship drifts about 280 m above the park quarters of Tsiolkovsky at 5 to 10 m/s and turns on the spot at each end of its leg. Airships are sightseeing craft that fly below the sky.",
-    "shot": "sc-look-airship"
+    "shot": "sc-look-airship",
+    "vehicle": true
   },
   {
     "viewpoint": "look-forest-edge",

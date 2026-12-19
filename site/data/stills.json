@@ -373,5 +373,17 @@
  "th-utility-tug-dock": "810805d088b0",
  "th-utility-tug-skin-rail": "6a32d232baac",
  "th-utility-tug-spine": "af8df20cbeae",
- "th-utility-tug-upper": "ddb57648dd95"
+ "th-utility-tug-upper": "ddb57648dd95",
+ "vh-balloon": "fc079dfd8d04",
+ "vh-courier": "2d58f5398810",
+ "vh-cutter": "e5730f784651",
+ "vh-freighter": "2d77b16e4df2",
+ "vh-glider": "0426e03b7d8d",
+ "vh-pedalGlider": "2a1c030bff30",
+ "vh-quadcopter": "19c1ad047118",
+ "vh-racer": "84f175e1b6ac",
+ "vh-roadster": "4a6fee188556",
+ "vh-sailboat": "341c50a11559",
+ "vh-shuttle": "25b36bdc0dae",
+ "vh-utilityTug": "a716b69d4648"
 }
