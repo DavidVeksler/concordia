@@ -33,7 +33,7 @@ These are the station's design values, plus quantities worked out from them. Row
 | Hull surface | about 388 km2 | {% basis "design" %} | Sets the shielding and radiator areas | 2 pi r L + 2 pi r^2 = 388 km2 (derived) |
 | Population now | about 400,000 | {% basis "fiction" %} | Rotors fill one at a time |  |
 | Design population | 1.0 to 1.2 million | {% basis "design" %} | Four rotors with elevated building |  |
-| Finished mass | about 2.09 x 10^12 kg, two billion tonnes | {% basis "design" %} | Why Earth launch cannot supply it | sum of the mass budget below (derived) |
+| Finished mass | about 1.77 x 10^12 kg, 1.8 billion tonnes | {% basis "design" %} | Why Earth launch cannot supply it | sum of the mass budget below (derived) |
 
 <!-- facts: sections 1, 4 -->
 
@@ -69,7 +69,7 @@ These are the station's design values, plus quantities worked out from them. Row
 | Rotor wall load, total | 383 MN per metre of length | {% basis "design" %} | Air, the weight of the rotor's contents and the carbon bands' own weight | 257 + 98 + 28 |
 | Megaframe | piers to 1,000 or 1,500 m, beams at both heights and none below the sky; 120 spokes per rotor from the crowns to hub rings at the axis | {% basis "design" %} | The prebuilt lattice that holds the elevated city, with two load paths: out to the bands, in to the hub rings |  |
 | Megaframe mass | about 6 Mt per rotor (estimate) | {% basis "challenge" %} | About 150 kg per m2 of floor, about fifty times lighter than the same volume built solid | 300 Mt / 6 Mt = 50 (derived) |
-| Shield example | 1 m at 1.6 t/m3 = about 621 Mt | {% basis "design" %} | Order of magnitude for regolith cover | 1 m x 1.6 t/m3 x 388 km2 |
+| Shield | about 308 Mt of slag tile and regolith | {% basis "design" %} | The largest single use of lunar material | 1,210 kg/m2 x 164 km2 + 1,600 kg/m2 x 67 km2 + 1.5 Mt of debris cover |
 | End wall | 2,436 m tall, 24 cells | {% basis "design" %} | An inhabited cliff at each rotor end | 2,500 m - 64 m bore |
 | Spine | 120 m diameter, never rotates | {% basis "design" %} | Zero-g transport and utility core |  |
 | Bridge | 300 m between end walls, 45 m above ground | {% basis "design" %} | Links same-spin neighbours |  |
@@ -80,16 +80,16 @@ These are the station's design values, plus quantities worked out from them. Row
 
 ## Mass budget
 
-The finished station is about 2.09 x 10^12 kg, about two billion tonnes. The table lists what is included: the four habitation rotors with their air, Ehricke (the industrial rotor), and the shielding example. The spine, ports, radiators and yards are small next to these rows and are not itemised.
+The finished station is about 1.77 x 10^12 kg, about 1.8 billion tonnes. The table lists what is included: the four habitation rotors with their air, Ehricke (the industrial rotor), and the shielding. The spine, ports, radiators and yards are small next to these rows and are not itemised.
 
 | Part | Mass | Basis | Why | Formula |
 | --- | --- | --- | --- | --- |
 | Four habitation rotors, air included | 1.36 x 10^12 kg | {% basis "design" %} | Each rotor is planned at 3.41 x 10^11 kg, end caps included, about 45 Mt of it air | 4 x 3.41 x 10^11 kg |
 | Ehricke (the industrial rotor) | 1 x 10^11 kg | {% basis "design" %} | The rotating mass of the industrial rotor |  |
-| Stationary shielding | about 6.2 x 10^11 kg | {% basis "design" %} | One metre of regolith at 1.6 t/m3 over the hull | 1 m x 1,600 kg/m3 x 388 km2 (derived) |
-| **Total** | **about 2.09 x 10^12 kg** | {% basis "design" %} | Still of the order of 10^12 kg | 1.364 + 0.1 + 0.621 = 2.085 x 10^12 kg (derived) |
-| In International Space Stations | about 5 million | {% basis "design" %} | One ISS is 419,725 kg | 2.085 x 10^12 / 419,725 = 4.97 x 10^6 (derived) |
-| Momentum rings, share of the total | about 0.42 percent | {% basis "design" %} | About 8.75 Mt of rim | 8.75 x 10^9 / 2.085 x 10^12 = 0.42 percent (derived) |
+| Stationary shielding | about 3.1 x 10^11 kg | {% basis "design" %} | Slag tiles and regolith cassettes around the city | 1,210 kg/m2 over a rotor, 1,600 over gaps and ends (derived) |
+| **Total** | **about 1.77 x 10^12 kg** | {% basis "design" %} | Still of the order of 10^12 kg | 1.364 + 0.1 + 0.308 = 1.772 x 10^12 kg (derived) |
+| In International Space Stations | about 4.2 million | {% basis "design" %} | One ISS is 419,725 kg | 1.772 x 10^12 / 419,725 = 4.22 x 10^6 (derived) |
+| Momentum rings, share of the total | about 0.49 percent | {% basis "design" %} | About 8.75 Mt of rim | 8.75 x 10^9 / 1.772 x 10^12 = 0.49 percent (derived) |
 
 <!-- facts: section 4 -->
 

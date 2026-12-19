@@ -26,17 +26,17 @@ A {% term "solar particle event" %} is a storm. The Sun throws out a burst of pr
 
 Shielding requires mass. On Earth, the air above your head is about 1,000 grams of material over every square centimetre. A spacecraft has a few grams. NASA recommends at least 20 g/cm² for missions longer than six months. {% basis "physics" %}
 
-Concordia uses lunar material for bulk shielding. A layer of {% term "regolith" %} one metre thick at 1.6 tonnes per cubic metre is 160 g/cm², eight times NASA's guideline for a long mission. Covering the 388 km² of the station's surface at that thickness takes about 621 million tonnes. {% basis "design" %} For the same hazards at the scale of a crewed vehicle or a lunar base, see the [radiation and shielding table of the CheatSheets space habitat guide](https://cheatsheets.davidveksler.com/space-habitats-life-support.html#radiation-shielding). That is why the station was built factory-first: asteroid haulers brought the first metal, and lunar mining and a mass driver were running at scale ahead of the first rotor (see [how Concordia was built](/station/building-concordia/)). {% basis "fiction" %}
+Concordia uses lunar material for bulk shielding. A layer of {% term "regolith" %} one metre thick at 1.6 tonnes per cubic metre is 160 g/cm², eight times NASA's guideline for a long mission. Concordia carries that much wherever nothing else stands in the way, and about three quarters of it over the rotors, whose own walls and ground add the rest. The whole shield weighs about 308 million tonnes. {% basis "design" %} For the same hazards at the scale of a crewed vehicle or a lunar base, see the [radiation and shielding table of the CheatSheets space habitat guide](https://cheatsheets.davidveksler.com/space-habitats-life-support.html#radiation-shielding). That is why the station was built factory-first: asteroid haulers brought the first metal, and lunar mining and a mass driver were running at scale ahead of the first rotor (see [how Concordia was built](/station/building-concordia/)). {% basis "fiction" %}
 
-{% diagram "shield-stack" "Seven layers from space to the air: impact layer, vacuum, regolith cassettes, structural shell, service vacuum, water, pressure vessel." %}
+{% diagram "shield-stack" "Seven layers from space to the air: slag tile, vacuum, regolith cassettes, structural shell, service vacuum, water, pressure vessel." %}
 
-The stack has seven layers. A sacrificial layer on the outside breaks up small debris. A vacuum gap lets the fragments spread. The thick regolith and slag cassettes stop what is left and thin the radiation. A structural shell carries the load. Behind it lies a service vacuum for robots and plumbing, then a layer of water and other hydrogen-rich material, which stops particles well. The rotating pressure vessel with the air is the last layer, 20 m of vacuum and the whole rotor wall inward of the shell. From below the ground, a ray crosses 4,914 kg/m² of rotor wall and shell, more than the 4,500 kg/m² of the 1975 torus. {% basis "design" %}
+The stack has seven layers. Replaceable tiles of cast slag, 12 cm thick, take the impacts on the outside. A 1 m gap lets the fragments spread. The regolith cassettes behind it stop what is left, and together the two layers thin the radiation. A structural shell carries the load. Behind it lies a service vacuum for robots and plumbing, then a layer of water and other hydrogen-rich material, which stops particles well. The rotating pressure vessel with the air is the last layer, 20 m of vacuum and the whole rotor wall inward of the shell. From below the ground, a ray crosses about 4,500 kg/m² of rotor wall and shell, the same as the shield of the 1975 torus. {% basis "design" %}
 
-Particle-transport calculations set the thickness for each location, and the shield is thickest where people sleep or heal: over bedrooms, hospitals, command centres and shelters. The 1 m example gives the scale.
+Particle-transport calculations set the thickness for each location, and the shield is thickest where people sleep or heal: over bedrooms, hospitals, command centres and shelters. The thicknesses here are planning figures.
 
 The shield has gaps by design. The open industrial bay and the shipyard cage are not shielded, because robots do most of the work there and people go in pressurised capsules. And there are no large windows to space anywhere in a rotor. Large windows would interrupt the shielding. The sky overhead is a display. {% basis "design" %}
 
-{% shots "sci-rad-hull" "Up close the shield is a mosaic of regolith and slag cassettes, with repair seams and a rail for the crawlers that swap them." "sci-ov-shielding" "From 5 km with the shielding overlay: the same cassettes form the outer layer, with a standoff vacuum behind. The open industrial bay is one of the shield's two planned gaps." %}
+{% shots "sci-rad-hull" "Up close the shield is a mosaic of cast slag tiles, with repair seams and a rail for the crawlers that swap them." "sci-ov-shielding" "From 5 km with the shielding overlay: the same tiles form the outer layer, with a gap and the regolith cassettes behind. The open industrial bay is one of the shield's two planned gaps." %}
 {% explore viewpoint="exterior-hull-close" %}
 {% explore viewpoint="exterior-5km-systems" overlay="shielding" label="Shielding overlay" %}
 
@@ -56,7 +56,7 @@ Radiation dose limits provide another design constraint. NASA limits an astronau
 
 Debris protection depends on object size and whether tracking systems can detect it. Around Earth, radar tracks objects larger than about 10 cm. Between 1 and 10 cm, objects are numerous and not individually tracked. Below 1 cm, shielding handles them. The International Space Station withstands impacts up to about 1 cm on its critical parts. {% basis "physics" %}
 
-The trick behind that shielding is the {% term "Whipple shield" %}: a thin outer bumper spaced out from the wall. The bumper breaks a fast projectile into a cloud, and the cloud spreads its energy over a wide patch of the wall behind. Concordia's thick stack works this way. The 1 to 10 cm range, which a catalogue cannot see and a thin shield cannot stop, is covered by metres of sintered regolith with bumper layers in front.
+The trick behind that shielding is the {% term "Whipple shield" %}: a thin outer bumper spaced out from the wall. The bumper breaks a fast projectile into a cloud, and the cloud spreads its energy over a wide patch of the wall behind. Concordia's thick stack works this way. Its outer tile is far thicker than a spacecraft's bumper, because it is also part of the radiation shield. The 1 to 10 cm range, which a catalogue cannot see and a thin shield cannot stop, is met by the tile, the gap and the regolith behind it.
 
 Anything larger than 10 cm gets a watch. Four defence sites, two at each end of the station, carry radar fences, an 85 m tracking dish, survey telescopes and lidar masts. Launcher batteries behind them hold heavy interceptors, rapid interceptors, point-defence guns and net launchers. The system detects and intercepts larger threats in successive layers. Directed-energy weapons are left out on purpose. The cargo mass drivers stay separate from defence, and incoming shipments from the Moon and asteroids are caught tens to hundreds of kilometres away, never aimed at the habitat. {% basis "challenge" %}
 
@@ -73,8 +73,9 @@ Shielding is measured in areal density, mass per unit area: ρ × t.
 
 {% eq %}
 Regolith: 1,600 kg/m³ × 1 m = 1,600 kg/m² = 160 g/cm²
-Station surface: A ≈ 388 km² = 3.88 × 10⁸ m²
-Mass: 1,600 × 3.88 × 10⁸ = 6.2 × 10¹¹ kg = 621 million tonnes
+Over the rotors: 1,210 kg/m² × 164 km² = 2.0 × 10¹¹ kg
+Gaps and ends: 1,600 kg/m² × 67 km² = 1.1 × 10¹¹ kg
+With a light debris cover elsewhere: 3.1 × 10¹¹ kg = 308 million tonnes
 {% endeq %}
 
 For scale, a column of sea-level air is P / g:

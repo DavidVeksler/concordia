@@ -62,7 +62,7 @@ Seven craft fly free of the hull. P1 is a tethered solar farm 7 km aft. P2 and P
 {% endfacts %}
 
 {% deeper "Hull stack and fleet" %}
-The layers from outside in: a 0.1 m sacrificial bumper, 5 m of standoff vacuum, 1 m of regolith or slag cassettes, a 1 m outer deck, a 55 m truss and a 2 m absorber face, then the 20 m service vacuum and the rotor wall with its hydrogen-rich local shielding and pressure vessel. The shell adds 2,100 kg/m² above the rotor wall's own mass, and a ray from below the ground crosses 4,914 kg/m² in all. For scale, 1 m of regolith at 1.6 t/m³ over the whole 388 km² is about 621 million tonnes.
+The layers from outside in: a 12 cm tile of cast slag, a 1 m gap, 0.56 m of regolith cassettes (0.8 m where no rotor wall stands behind), a 1 m outer deck, a 59 m truss and a 2 m absorber face, then the 20 m service vacuum and the rotor wall with its hydrogen-rich local shielding and pressure vessel. The shell adds 1,690 kg/m² above the rotor wall's own mass, and a ray from below the ground crosses about 4,500 kg/m² in all. The whole shield weighs about 308 million tonnes.
 
 Radiator banks: the top and bottom banks are fields of 2,200 × 1,000 m on 1,100 m stand-offs, and the side banks are 3,100 × 1,500 m on 1,600 m. At 450 K a single-sided radiator rejects about 2.1 kW/m².
 

@@ -28,7 +28,7 @@ Concordia draws 20 to 25 GW and is sized for about 40 GW. At 340 W/m2 delivered,
 
 Getting mass off Earth is the expensive step. Earth's escape velocity is 11.2 km/s. The Moon's is 2.38 km/s, and its surface gravity is 1.62 m/s2 against 9.80. The energy to escape one kilogram is about 22 times lower from the Moon: 2.8 MJ against 62.7 MJ.
 
-Launch prices have fallen a lot. NASA's Harry Jones compared them in 2018: about $54,500 per kg to low Earth orbit on the Space Shuttle, about $2,720 on Falcon 9. Fully reusable heavy launchers, refuelled in orbit, then took it to about $20 per kg to low orbit and about $100 per kg delivered to L5. Cheap launch is how the first factory, the asteroid haulers and the crews got up. It is still $200 trillion to launch a station of two billion tonnes. The Moon and the asteroids supply most of Concordia's bulk material. Earth supplies what is light and rare: chips, instruments, specialist parts and people.
+Launch prices have fallen a lot. NASA's Harry Jones compared them in 2018: about $54,500 per kg to low Earth orbit on the Space Shuttle, about $2,720 on Falcon 9. Fully reusable heavy launchers, refuelled in orbit, then took it to about $20 per kg to low orbit and about $100 per kg delivered to L5. Cheap launch is how the first factory, the asteroid haulers and the crews got up. It is still $180 trillion to launch a station of 1.8 billion tonnes. The Moon and the asteroids supply most of Concordia's bulk material. Earth supplies what is light and rare: chips, instruments, specialist parts and people.
 
 ## Room
 
@@ -73,11 +73,11 @@ Launch cost for the whole station with fully reusable heavy launchers (about $2 
 {% eq %}
 $2 million / 100,000 kg = $20 per kg to low orbit
 5 flights x $2 million / 100,000 kg = $100 per kg to L5
-$100 per kg x 2.09 x 10^12 kg = $2.1 x 10^14
-2.09 x 10^12 kg / 100,000 kg per load = 2.1 x 10^7 loads
+$100 per kg x 1.77 x 10^12 kg = $1.8 x 10^14
+1.77 x 10^12 kg / 100,000 kg per load = 1.8 x 10^7 loads
 {% endeq %}
 
-At the 2018 Falcon 9 price the same mass would have cost $2,720 x 2.09 x 10^12 = $5.7 x 10^15.
+At the 2018 Falcon 9 price the same mass would have cost $2,720 x 1.77 x 10^12 = $4.8 x 10^15.
 
 Solar area for 40 GW at 340 W/m2 delivered: 40 x 10^9 / 340 = 1.18 x 10^8 m2, or 118 km2.
 

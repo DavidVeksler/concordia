@@ -39,7 +39,7 @@ This chain was running before anyone lived on the station. The first asteroid ca
 
 ## Nitrogen from Earth's sky {#nitrogen}
 
-Asteroids cannot supply the nitrogen in the air. One rotor holds 45 million tonnes of air, 75.5 percent nitrogen by mass: 34 million tonnes per rotor, 136 million for four. Bennu, the asteroid OSIRIS-REx sampled, is 0.24 percent nitrogen and weighs 73 million tonnes, so it holds 0.18 million tonnes. One rotor's air is 193 Bennus of rock. Four rotors need 57 billion tonnes, about 1.9 million hauls of 30,000 tonnes, against 20,700 hauls for the whole hull shield. At 1 percent, the figure Pekka Janhunen estimates for Ceres, it is still 453,000 hauls. {% basis "design" %}
+Asteroids cannot supply the nitrogen in the air. One rotor holds 45 million tonnes of air, 75.5 percent nitrogen by mass: 34 million tonnes per rotor, 136 million for four. Bennu, the asteroid OSIRIS-REx sampled, is 0.24 percent nitrogen and weighs 73 million tonnes, so it holds 0.18 million tonnes. One rotor's air is 193 Bennus of rock. Four rotors need 57 billion tonnes, about 1.9 million hauls of 30,000 tonnes, against about 10,300 hauls for the whole hull shield. At 1 percent, the figure Pekka Janhunen estimates for Ceres, it is still 453,000 hauls. {% basis "design" %}
 
 The air comes from Earth. The atmosphere holds 3.9 x 10^18 kg of nitrogen and four rotors take 35 parts in a billion of it. Collectors fly a circular orbit at 120 km, ram the air in at 7.8 km/s, liquefy it, and cancel the drag with electric thrusters at 3,000 s specific impulse. The catch is 77 percent nitrogen and 22 percent oxygen by mass. The thrusters burn the oxygen first and need 27 percent of the catch in all, so 73 percent is kept. Electric tugs spiral the liquid nitrogen out to L5, burning some of it on the way, so each tonne delivered takes 1.7 tonnes caught. {% basis "design" %}
 
@@ -82,7 +82,7 @@ The lunar stores hold sintered regolith billets, aluminium and iron ingots, glas
 {% shot "sci-shipyard" "A large vessel built unsupported in the zero-g shipyard from the industrial stores." %}
 
 {% deeper "Scale and arithmetic" basis="physics" %}
-Shielding is the biggest single use. One metre of regolith at 1.6 t/m³ over the 388 km² hull is roughly 621 million tonnes. The air of the four rotors is 150 to 200 million tonnes of gas, and the water inventory is tens of millions of tonnes spread over lakes, tanks, farms and shielding.
+Shielding is the biggest single use. The slag tiles and regolith cassettes around the four rotors weigh about 308 million tonnes. The air of the four rotors is 150 to 200 million tonnes of gas, and the water inventory is tens of millions of tonnes spread over lakes, tanks, farms and shielding.
 
 If the water comes from asteroids that are 10 percent water by mass, every 10 million tonnes of water needs 100 million tonnes of carbonaceous rock. Lunar ice at 5.6 percent gives 56 kg of water per tonne of regolith, asteroids at 10 percent give 100 kg per tonne of rock.
 

@@ -198,7 +198,7 @@ A point of view that turns with the rotor. Inside it, loose things drift sideway
 Everything between a rotor's ground and the vacuum outside it: the ground deck, the underframe, the liner, the tension bands, insulation and the outer skin. It is about 32 m thick. See [structure](/science/structure/).
 
 ### Self-replicating factory
-A factory whose main product is more of itself: machines that mine, refine and build the next machines. Its output grows by doubling, which is how two billion tonnes went up in about ten years. See [who pays for Concordia](/station/economy/).
+A factory whose main product is more of itself: machines that mine, refine and build the next machines. Its output grows by doubling, which is how 1.8 billion tonnes went up in about ten years. See [who pays for Concordia](/station/economy/).
 
 ### Sintered regolith
 Lunar dust heated until grains fuse into solid stone, without melting. It is Concordia's main building material. See [materials](/science/materials/).

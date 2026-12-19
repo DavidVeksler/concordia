@@ -2677,15 +2677,15 @@
     {
       "slug": "shielding",
       "name": "Shielding",
-      "summary": "A thick blanket of regolith and slag, packed in cassettes, stops radiation and small debris. A vacuum gap stands off from the hull to take impacts. The shipyard cage and the industrial bay are open, so they carry no blanket.",
+      "summary": "Two layers stop radiation and debris: cast slag tiles on the outside take the impacts, and regolith cassettes stand behind them across a 1 m gap. The shipyard cage and the industrial bay are open, so they carry no blanket.",
       "learnMore": "/science/radiation-and-debris/",
       "callouts": [
         {
-          "text": "Regolith and slag cassettes",
+          "text": "Slag tiles over regolith cassettes",
           "href": "/science/radiation-and-debris/#mass-is-the-shield"
         },
         {
-          "text": "Standoff vacuum",
+          "text": "One metre of vacuum between them",
           "href": "/science/radiation-and-debris/#mass-is-the-shield"
         },
         {

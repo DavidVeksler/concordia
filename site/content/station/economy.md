@@ -3,7 +3,7 @@ title: "Who pays for a space city? Concordia's economy"
 h1: "Who pays for Concordia"
 crumb: Economy
 description: "No trend line from the 2020s builds a two-billion-tonne city by 2045. Here is what changed, who paid, what Concordia sells, why it sits at L5 and who lives here."
-lead: "Concordia's two billion tonnes took ten years to build using self-replicating industry, financed by the wealth of an automated Earth. Its factories need few workers. Residents own shares in the station and receive part of its energy revenue."
+lead: "Concordia's 1.8 billion tonnes took ten years to build using self-replicating industry, financed by the wealth of an automated Earth. Its factories need few workers. Residents own shares in the station and receive part of its energy revenue."
 nav: station
 order: 6
 hero: st-solar-infrastructure
@@ -23,15 +23,15 @@ The launch prices, construction rates and workforces of the 2020s cannot support
 
 <!-- facts: section 16 -->
 
-Concordia weighs about two billion tonnes. That is about 1.1 times what all the world's steelworks poured in 2024, 1.88 billion tonnes. {% basis "physics" %} Material started arriving at L5 in the mid 2030s and the fourth rotor reached full spin in 2044, so the station went up in about ten years: about 200 million tonnes a year, more than half a million tonnes a day, in vacuum, 384,400 km from the nearest steelworks. {% basis "fiction" %}
+Concordia weighs about 1.8 billion tonnes. That is nearly as much as all the world's steelworks poured in 2024, 1.88 billion tonnes. {% basis "physics" %} Material started arriving at L5 in the mid 2030s and the fourth rotor reached full spin in 2044, so the station went up in about ten years: about 180 million tonnes a year, almost half a million tonnes a day, in vacuum, 384,400 km from the nearest steelworks. {% basis "fiction" %}
 
-Launched from Earth, even at the 2030s price of about $100 per kg delivered to L5, that mass costs about $200 trillion ([the arithmetic](/station/building-concordia/)). Built by hand, it needs hundreds of thousands of workers in space before there is anywhere for them to live.
+Launched from Earth, even at the 2030s price of about $100 per kg delivered to L5, that mass costs about $180 trillion ([the arithmetic](/station/building-concordia/)). Built by hand, it needs hundreds of thousands of workers in space before there is anywhere for them to live.
 
 ## The technologies and financing assumed
 
-**Machines that build machines.** Artificial general intelligence arrived in 2030. About three years later a seed factory of about a thousand tonnes reached L5. Its first products expanded its manufacturing capacity. Twenty-one doublings take a thousand tonnes to two billion. In about ten years that requires doubling every five months or so. The story assumes AI-designed {% term "self-replicating factory" "self-replicating factories" %} that build and repair their successors at this rate. {% basis "fiction" %}
+**Machines that build machines.** Artificial general intelligence arrived in 2030. About three years later a seed factory of about a thousand tonnes reached L5. Its first products expanded its manufacturing capacity. Twenty-one doublings take a thousand tonnes to about two billion. In about ten years that requires doubling every five or six months. The story assumes AI-designed {% term "self-replicating factory" "self-replicating factories" %} that build and repair their successors at this rate. {% basis "fiction" %}
 
-Once machines make machines, a kilogram in space costs about what the energy to make it costs. Assume about 30 MJ to dig, refine and shape a kilogram of mixed regolith and asteroid metal. That is about 8 kWh, under 10 cents at a cent per kWh of space solar. {% basis "design" %} The construction years drew about 200 GW on average, roughly eight times what the finished city uses today. Building Concordia was the biggest power customer it ever had.
+Once machines make machines, a kilogram in space costs about what the energy to make it costs. Assume about 30 MJ to dig, refine and shape a kilogram of mixed regolith and asteroid metal. That is about 8 kWh, under 10 cents at a cent per kWh of space solar. {% basis "design" %} The construction years drew about 170 GW on average, roughly seven times what the finished city uses today. Building Concordia was the biggest power customer it ever had.
 
 **Capital from automation.** When most work on Earth was automated, income moved from wages to the owners of machines, energy and land. The companies that built artificial intelligence and their founders accumulated unprecedented capital. Expanding their computing capacity required more electricity. On Earth, permitting and grid connections take years, and nuclear plants a decade to build. Space-based panels offer continuous sunlight. {% basis "fiction" %}
 
@@ -83,7 +83,7 @@ The design selects this region for its access to lunar material and room for exp
 | Earth-Moon {% term "L5" %} region | Room for a station, power fields, depots, parked asteroids and the next build; a short haul from the Moon | 1.28 seconds to Earth, a 5-day trip home |
 | Near the Moon | A single yard close to lunar material | Little room for a cluster of objects kilometres across |
 | Geostationary | A quarter-second round trip to Earth | Deeper in Earth's gravity for lunar material, crowded and regulated |
-| Low Earth orbit | The shortest delay for computing | Drag, debris, no material, and two billion tonnes over people's heads |
+| Low Earth orbit | The shortest delay for computing | Drag, debris, no material, and 1.8 billion tonnes over people's heads |
 
 The cost is delay: 2.56 seconds for a round trip, so a live call to Earth feels like a bad satellite phone.
 
@@ -109,16 +109,16 @@ The 1967 Outer Space Treaty makes each state answer for its nationals' activitie
 Construction rate, from the canon schedule (material from the mid 2030s, fourth rotor at full spin in 2044):
 
 {% eq %}
-2.09 × 10^12 kg / 10 years ≈ 2.1 × 10^11 kg a year
-≈ 571,000 t a day
-2.09 × 10^9 t / 1.88 × 10^9 t ≈ 1.1 years
+1.77 × 10^12 kg / 10 years ≈ 1.8 × 10^11 kg a year
+≈ 485,000 t a day
+1.77 × 10^9 t / 1.88 × 10^9 t ≈ 0.94 years
 of world crude steel (2024)
 {% endeq %}
 
 Doublings from a 1,000 t seed:
 
 {% eq %}
-2.09 × 10^12 kg / 10^6 kg ≈ 2^21
+1.77 × 10^12 kg / 10^6 kg ≈ 2^20.8
 10 years / 21 ≈ 5.7 months a doubling
 (4.6 months over 8 years)
 {% endeq %}
@@ -127,8 +127,8 @@ Energy, assuming 30 MJ per kg:
 
 {% eq %}
 30 MJ = 8.3 kWh ≈ $0.08 at $0.01/kWh
-2.09 × 10^12 kg × 3 × 10^7 J/kg
-/ 3.16 × 10^8 s ≈ 198 GW for ten years
+1.77 × 10^12 kg × 3 × 10^7 J/kg
+/ 3.16 × 10^8 s ≈ 168 GW for ten years
 {% endeq %}
 
 Compute field at 200 GW, at the station's 340 W/m² delivered:

@@ -22,7 +22,7 @@ Every kilogram that leaves Earth has to be lifted out of a deep gravity well. Es
 
 Launch is cheap by the standards of the 2010s. Fully reusable heavy launchers carry more than 100 tonnes to low orbit for about $2 million a flight, and tanker flights refuel them in orbit. That is about $20 a kilogram to low orbit. L5 costs more, about $100 a kilogram, because every load bound there needs four tanker flights to fill the ship for the climb. Cheap launch is what made Concordia possible: the haulers, the first mining machines, the seed factory and the crews all flew up from Earth. {% basis "fiction" %}
 
-It is still far too dear for bulk. Two billion tonnes is 20 million full loads, about $200 trillion delivered to L5. Concordia therefore limits Earth imports: Earth sends the machines that make things, and things that are light, rare and hard to make. Everything heavy is dug up in space. {% basis "design" %}
+It is still far too dear for bulk. 1.8 billion tonnes is 18 million full loads, about $180 trillion delivered to L5. Concordia therefore limits Earth imports: Earth sends the machines that make things, and things that are light, rare and hard to make. Everything heavy is dug up in space. {% basis "design" %}
 
 {% facts %}
 62.7 MJ/kg | Energy to escape Earth | physics
@@ -40,7 +40,7 @@ $100/kg | Launch from Earth to L5 | fiction
 | Precision instruments, and people | Propellant, ships and solar arrays |
 | The first machines: haulers, excavators, furnaces | Copies of those machines, once the factory runs |
 
-The left column is light and expensive per kilogram. The right column is heavy and cheap per kilogram. Almost all of Concordia's two billion tonnes sits in the right column (see [Building Concordia](/station/building-concordia/)).
+The left column is light and expensive per kilogram. The right column is heavy and cheap per kilogram. Almost all of Concordia's 1.8 billion tonnes sits in the right column (see [Building Concordia](/station/building-concordia/)).
 
 <!-- facts: section 10 (Lunar regolith and asteroids), section 11 (Mining and the bag hauler) -->
 
@@ -76,7 +76,7 @@ At L5 the bagged rocks are parked well away from the station and cut up in vacuu
 
 ## Then: the Moon, at industrial scale
 
-Hauling asteroid material cannot meet the bulk shielding demand at this scale. One metre of regolith shielding over the 388 km² hull weighs about 621 million tonnes. At 30,000 tonnes a trip that is about 20,700 hauls. The bulk had to come from the Moon, days away instead of years, where the rock is already crushed and lying on the surface. {% basis "design" %}
+Hauling asteroid material cannot meet the bulk shielding demand at this scale. The shield around the four rotors weighs about 308 million tonnes. At 30,000 tonnes a trip that is about 10,300 hauls. The bulk had to come from the Moon, days away instead of years, where the rock is already crushed and lying on the surface. {% basis "design" %}
 
 Lunar {% term "regolith" %} needs no blasting. Refuelled heavy landers set down the first excavators, furnaces and power plants. Scrapers skim the top metres. Magnets pull out the grains of native iron that meteorite impacts have scattered through the soil, and electrostatic sorters separate the minerals. Plants on the surface split oxygen out of the rock, about 43 percent of it by mass, and leave metals and slag behind. Then an electromagnetic {% term "mass driver" %} throws the packaged product off the Moon at the 2.4 km/s escape speed, using only electricity. The idea is old: a 1977 NASA Ames summer study sketched a lunar launcher throwing 10.5 kg loads four times a second, 650,000 tonnes a year. {% basis "challenge" %} Capture facilities far from Concordia catch each load and hand it to tugs (see [materials](/science/materials/)).
 
@@ -113,7 +113,7 @@ Escape energy: ½v². Earth: 0.5 × (11.2 km/s)² = 62.7 MJ/kg. Moon: 0.5 × (2.
 
 Bulk: 750,000,000 t of shield ÷ 30,000 t per haul = 25,000 hauls.
 
-Launch from Earth: a fully reused heavy launcher at about $2 million a flight and 100 t a load is $20/kg to low orbit. Low orbit to L5 is 3.97 km/s. With 3.73 km/s exhaust the ship needs a mass ratio of e^(3.97 ÷ 3.73) = 2.9, so a 120 t ship with 100 t of cargo burns about 420 t of propellant: four tanker loads. Five launches per 100 t delivered gives about $100/kg. Two billion tonnes is 20 million cargo loads and about $200 trillion.
+Launch from Earth: a fully reused heavy launcher at about $2 million a flight and 100 t a load is $20/kg to low orbit. Low orbit to L5 is 3.97 km/s. With 3.73 km/s exhaust the ship needs a mass ratio of e^(3.97 ÷ 3.73) = 2.9, so a 120 t ship with 100 t of cargo burns about 420 t of propellant: four tanker loads. Five launches per 100 t delivered gives about $100/kg. 1.8 billion tonnes is 18 million cargo loads and about $180 trillion.
 {% enddeeper %}
 
 <!-- facts: section 10 (Lunar regolith and asteroids), section 11 (Mining and the bag hauler); real values from the sources below -->
