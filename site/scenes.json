@@ -638,6 +638,24 @@
     "shot": "dc-depot"
   },
   {
+    "viewpoint": "compute-pod-cutaway",
+    "title": "Inside a pod",
+    "blurb": "Pod 2-04 drawn cut open: the regolith shield, the enclosure, power and optical units, coolant manifolds and 208 cartridges, two of them drawn out.",
+    "shot": "dc-cutaway"
+  },
+  {
+    "viewpoint": "compute-panel-repair",
+    "title": "A panel repair",
+    "blurb": "A rail robot patches a punctured radiator panel. The valve above it is closed; the other 39 panels of the cluster carry on.",
+    "shot": "dc-panel-repair"
+  },
+  {
+    "viewpoint": "compute-downlink-front",
+    "title": "The downlink's telescopes",
+    "blurb": "The side of the optical downlink that faces Earth: sixteen four-metre telescopes on four shelves.",
+    "shot": "dc-downlink-front"
+  },
+  {
     "viewpoint": "aft-end-far",
     "title": "Aft works from 25 km",
     "blurb": "The aft face from far off: ribbed, red rim lights, a central tower, four landing masts with marker lights and two reactor masts.",

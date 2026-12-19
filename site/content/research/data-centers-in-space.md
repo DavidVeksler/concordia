@@ -218,11 +218,14 @@ Yes. The simulation draws the whole field: 140 platforms in 14 rafts, 60 to 115 
 | 11 km | {% explore viewpoint="compute-platform" label="One platform" %} | 4.2 km² blanket, compute spine, radiator wall edge-on |
 | 400 m | {% explore viewpoint="compute-cluster" label="A cluster" %} | 13 pods, coolant headers, the radiator wall 440 m out |
 | 115 m | {% explore viewpoint="compute-pods" label="Inside the pod frame" %} | 25 MW pods, supply and return pipes, the robot rail |
-| 18 m | {% explore viewpoint="compute-rail-robot" label="A rail robot" %} | inspection and panel repair on the truss |
+| 22 m | {% explore viewpoint="compute-pod-cutaway" label="A pod cut open" %} | shield, enclosure, power, coolant, 208 cartridges |
+| 18 m | {% explore viewpoint="compute-rail-robot" label="A rail robot" %} | inspection on the truss |
+| 24 m | {% explore viewpoint="compute-panel-repair" label="A panel repair" %} | the punctured panel, its closed valve, the robot at work |
 | 20 m | {% explore viewpoint="compute-optical-terminal" label="A laser terminal" %} | platform-to-platform optical link |
-| 400 m | {% explore viewpoint="compute-downlink" label="The downlink" %} | sixteen telescopes aimed at Earth |
-| 60 m | {% explore viewpoint="compute-cargo-tug" label="The cartridge tug" %} | chip cartridges on their way to a cluster |
-| 180 m | {% explore viewpoint="compute-depot" label="The service depot" %} | the crew-tended shop that stores the cartridges |
+| 400 m | {% explore viewpoint="compute-downlink" label="The downlink" %} | the downlink between its solar wings |
+| 80 m | {% explore viewpoint="compute-downlink-front" label="Its telescopes" %} | sixteen telescopes aimed at Earth |
+| 30 m | {% explore viewpoint="compute-cargo-tug" label="The cartridge tug" %} | chip cartridges on their way to a cluster |
+| 80 m | {% explore viewpoint="compute-depot" label="The service depot" %} | the crew-tended shop that stores the cartridges |
 
 In the simulation, `T` steps through the labelled pieces nearest you and the card's **Go there** flies to the one you pick.
 

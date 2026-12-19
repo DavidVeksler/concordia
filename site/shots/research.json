@@ -40,7 +40,7 @@
   {
     "id": "dc-pods",
     "viewpoint": "compute-pods",
-    "alt": "Grey shielded compute pods packed in a lattice frame, red and blue coolant pipes and a yellow rail running between them.",
+    "alt": "Pods in pale regolith cassettes packed in a tubular frame, with lagged coolant pipes, fibre trays and the robot rail between them.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 9000,
@@ -49,7 +49,7 @@
   {
     "id": "dc-rail-robot",
     "viewpoint": "compute-rail-robot",
-    "alt": "A boxy rail robot clamped to a truss between a red and a yellow coolant pipe, stopped at an inspection point.",
+    "alt": "A rail robot on a cluster truss, its arm reaching out to a lagged coolant header marked with a red band and a flow arrow.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 9000,
@@ -58,7 +58,7 @@
   {
     "id": "dc-terminal",
     "viewpoint": "compute-optical-terminal",
-    "alt": "A white gimballed laser telescope on a lattice mast at the end of a platform, aimed at the next platform.",
+    "alt": "A white laser telescope in its gimbal on the mast at the end of a platform, aimed at the next platform.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 9000,
@@ -76,7 +76,7 @@
   {
     "id": "dc-tug",
     "viewpoint": "compute-cargo-tug",
-    "alt": "A small cartridge tug with solar wings and a rack of chip cartridges, flying out from the depot to a cluster.",
+    "alt": "A cartridge tug with four cases locked in its bays, two tanks, a docking mast and solar wings.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 9000,
@@ -85,10 +85,37 @@
   {
     "id": "dc-depot",
     "viewpoint": "compute-depot",
-    "alt": "A small pressurised service depot on two solar wings, a cartridge store and a tug berth on its frame.",
+    "alt": "A service depot: a round pressurised workshop, racks of cartridge cases, an open tug berth, a solar wing and a radiator.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 9000,
     "note": "for /research/data-centers-in-space/ #counter-case: the crew-tended depot"
+  },
+  {
+    "id": "dc-cutaway",
+    "viewpoint": "compute-pod-cutaway",
+    "alt": "A pod drawn cut open: shield cassettes, enclosure, power and optical units, coolant manifolds and rows of compute cartridges, two drawn out.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 9000,
+    "note": "for /research/data-centers-in-space/ #physics: what is inside a pod"
+  },
+  {
+    "id": "dc-panel-repair",
+    "viewpoint": "compute-panel-repair",
+    "alt": "A rail robot reaching to the dark scar of a punctured radiator panel, framed in yellow, below a closed valve.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 9000,
+    "note": "for /research/data-centers-in-space/ #counter-case: an isolated panel under repair"
+  },
+  {
+    "id": "dc-downlink-front",
+    "viewpoint": "compute-downlink-front",
+    "alt": "Sixteen white telescopes on four shelves in front of a silver relay bus, a solar wing at each end.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 9000,
+    "note": "for /research/data-centers-in-space/ #power-or-bits: the telescopes that face Earth"
   }
 ]
