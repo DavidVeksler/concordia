@@ -51,7 +51,7 @@
   {
     "id": "art-station-cutaway",
     "static": true,
-    "alt": "Labeled longitudinal cutaway of Concordia showing upper habitats, ground cities, axial spine and stationary shielding, with an enlarged habitation section.",
-    "note": "Approved 2026-10-24. Direct Three.js section render with deterministic labels; no AI-generated structure. Source: docs/img/editorial-cutaway/threejs-labeled.webp."
+    "alt": "Labeled longitudinal cutaway of Concordia showing the upper districts above the sky, ground cities, axial spine and stationary shielding, with an enlarged section of the upper districts.",
+    "note": "Approved 2026-10-24, captured again 2026-12-18 for the 750 m sky. Direct Three.js section render with deterministic labels; no AI-generated structure. Source: docs/img/editorial-cutaway/threejs-labeled.webp."
   }
 ]

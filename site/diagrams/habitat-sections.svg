@@ -34,10 +34,10 @@
   <text x="310" y="864" font-size="15" fill="var(--muted)">radius to scale: the shell stands 20 m off the rotor skin</text>
   <polygon points="250.1,953.2 243.3,978.7 230.1,1001.5 211.5,1020.1 188.7,1033.3 163.2,1040.1 136.8,1040.1 111.3,1033.3 88.5,1020.1 69.9,1001.5 56.7,978.7 49.9,953.2 49.9,926.8 56.7,901.3 69.9,878.5 88.5,859.9 111.3,846.7 136.8,839.9 163.2,839.9 188.7,846.7 211.5,859.9 230.1,878.5 243.3,901.3 250.1,926.8" fill="var(--surface-2)" stroke="var(--muted)" stroke-width="5" stroke-linejoin="round"/>
   <circle cx="150" cy="940" r="95" fill="var(--bg)" stroke="var(--accent-2)" stroke-width="6"/>
-  <circle cx="150" cy="940" r="78" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <circle cx="150" cy="940" r="66.5" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="6 5"/>
 <path d="M116.2 927.7 A36 36 0 0 1 181.2 922.0" fill="none" stroke="var(--accent-2)" stroke-width="2.5"/><polygon points="181.2,922.0 172.3,916.7 181.0,911.7" fill="var(--accent-2)"/>
   <circle cx="150" cy="940" r="3" fill="currentColor"/>
-  <text x="310" y="910" fill="currentColor" font-weight="600">No windows</text><text x="310" y="931" font-size="15" fill="var(--muted)">the sky is a display, 450 m up</text>
+  <text x="310" y="910" fill="currentColor" font-weight="600">No windows</text><text x="310" y="931" font-size="15" fill="var(--muted)">the sky is a display, 750 m up</text>
   <text x="310" y="962" fill="currentColor" font-weight="600">Shield stands still</text><text x="310" y="983" font-size="15" fill="var(--muted)">20 m gap, 64 m deep shell</text>
   <text x="310" y="1014" fill="currentColor" font-weight="600">Four sealed rotors</text><text x="310" y="1035" font-size="15" fill="var(--muted)">each split into districts</text>
   <line x1="30" y1="385" x2="770" y2="385" stroke="currentColor" stroke-width="1" opacity="0.2"/>

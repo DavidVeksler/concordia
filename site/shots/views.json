@@ -173,7 +173,7 @@
   {
     "id": "th-glider-take-off",
     "viewpoint": "glider-take-off",
-    "alt": "From the glider cockpit on the residential street: the instrument panel, a tree-lined road ahead and the megaframe plates overhead.",
+    "alt": "From the glider cockpit on the residential street: the instrument panel, a tree-lined road ahead and the artificial sky overhead.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 8000,

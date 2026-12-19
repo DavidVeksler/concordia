@@ -56,7 +56,7 @@ Distances run from -10.5 km at the aft face to +10.5 km at the forward port fram
 
 ## Outside and inside {#inside-the-shield}
 
-{% shot "art-station-cutaway" "A labeled section through the modeled station, with the near half of the shield and the artificial-sky membranes removed to reveal ground cities, upper habitats and the axial spine." %}
+{% shot "art-station-cutaway" "A labeled section through the modeled station, with the near half of the shield and the artificial-sky membranes removed to reveal ground cities, the districts above the sky and the axial spine." %}
 
 [Open the full-size labeled cutaway](/site/shots/art-station-cutaway-full.webp)
 
