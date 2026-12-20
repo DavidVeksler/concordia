@@ -1,9 +1,10 @@
 [
   {
     "id": "sc-residential-street",
-    "viewpoint": "residential-street",
-    "alt": "A quiet residential street with low buildings, trees and paving, lit by an even daylight.",
+    "viewpoint": "street-first-light",
+    "alt": "A quiet residential street in daylight, with front gardens, blossom trees and the terraced end wall rising ahead.",
     "overlay": null,
+    "skytime": 10,
     "ui": "clean",
     "settleMs": 4000,
     "note": "scene atlas"
@@ -11,7 +12,7 @@
   {
     "id": "sc-groundside-park",
     "viewpoint": "groundside-park",
-    "alt": "A lakeside park with a pale path between blossom trees and the distant city curving up beyond the water.",
+    "alt": "A park path after sunset, lamps on the lawn, pale blossom by the lake and the lit city curving overhead.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -38,7 +39,7 @@
   {
     "id": "sc-brook-glen",
     "viewpoint": "brook-glen",
-    "alt": "A narrow stream stepping down between mossy banks and a stone path under trees.",
+    "alt": "A stone path and a narrow stream in a grassy glen in the early morning, haze behind a willow.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -47,7 +48,7 @@
   {
     "id": "sc-brook-falls",
     "viewpoint": "brook-falls",
-    "alt": "A small waterfall dropping into a plunge pool beside a grassed berm, with towers and the curve of the city rising behind.",
+    "alt": "A waterfall dropping beside a stone terrace wall, low evening sun turning the spray and the trees gold.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -56,7 +57,7 @@
   {
     "id": "sc-district-skyline",
     "viewpoint": "district-skyline",
-    "alt": "A cluster of tall crowned towers and spires rising above a park lawn, with the curve of the city beyond.",
+    "alt": "A park lawn at first light with mist under blossom trees, a pale arcaded hall and towers climbing the curve behind.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -65,7 +66,7 @@
   {
     "id": "sc-megaframe-base",
     "viewpoint": "megaframe-base",
-    "alt": "A massive structural rib rising out of a groundside neighborhood, with houses and streets at its feet.",
+    "alt": "Megaframe piers rising past clouds toward the sky, seen from beside the foot of one of them.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -74,7 +75,7 @@
   {
     "id": "sc-end-wall-upper-terrace",
     "viewpoint": "end-wall-upper-terrace",
-    "alt": "A garden promenade high on the end wall, with planted beds, shade trees and a glasshouse, and the whole valley of the city beyond the parapet.",
+    "alt": "A paved garden promenade beside a glasshouse high on the end wall, with a cloud bank past the parapet.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -137,7 +138,7 @@
   {
     "id": "sc-end-wall-terrace",
     "viewpoint": "end-wall-terrace",
-    "alt": "A terrace on a tall wall of windows, with a balustrade, clipped hedges and trailing vines high above the city.",
+    "alt": "A planted terrace beside tall stone blocks on the end wall, clouds at the same height and the ground far below.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -154,7 +155,7 @@
   {
     "id": "sc-end-wall-sky-balcony",
     "viewpoint": "end-wall-sky-balcony",
-    "alt": "A garden balcony high on a tall wall with a handrail and benches, looking down over a city under the sky.",
+    "alt": "A timber boardwalk at sunrise with walkers in silhouette between its rails, under lamps and a blossom tree.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -244,7 +245,7 @@
   {
     "id": "sc-ascender-tower",
     "viewpoint": "ascender-tower",
-    "alt": "A tall lattice tower with cabins on three tracks, seen from 140 m beside it at 800 m altitude.",
+    "alt": "A tall bronze lift tower standing in cloud, with fields on the curve of the rotor behind it.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,

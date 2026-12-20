@@ -1,8 +1,8 @@
 [
   {
     "id": "sci-sky-noon",
-    "viewpoint": "residential-street",
-    "alt": "A residential street at midday under a bright blue artificial sky, with low buildings, trees and the curved city rising ahead.",
+    "viewpoint": "street-first-light",
+    "alt": "A residential street at midday, with front gardens, blossom trees and the terraced end wall under a bright artificial sky.",
     "overlay": null,
     "skytime": 12,
     "ui": "clean",
@@ -358,6 +358,7 @@
     "viewpoint": "groundside-park",
     "alt": "Groundside Park inside Concordia: a lawn path past flowering trees, with the ground climbing away across the valley to a bright sky.",
     "overlay": null,
+    "skytime": 10,
     "ui": "clean",
     "settleMs": 4000,
     "note": "for /science/safety/: Concordia ground view paired with the 1975 painting"

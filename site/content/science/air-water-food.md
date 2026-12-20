@@ -35,7 +35,7 @@ Each rotor holds between 72 and 114 lakes, with the largest about 300 m on a sid
 
 The recovery rate matters more than the volume. The first benchmark was set in 2023, when the life support on the International Space Station reached 98 percent water recovery for a crew of a handful. {% basis "physics" %} Concordia runs the same chemistry in city utility plants two decades later, and its target is extremely high recovery rather than an absolutely closed loop. Whatever slips away is replaced with ice from the Moon's poles and from asteroids. {% basis "challenge" %} The station-scale version of this loop, with brine, drying and compaction stages, is in the [water and waste loop of the CheatSheets space habitat guide](https://cheatsheets.davidveksler.com/space-habitats-life-support.html#water-waste-loop).
 
-{% shot "sc-rotor3-lakeside-promenade" "A lake in Bernal. Each rotor holds 72 to 114 of them, and the water is also ballast, shielding and fire protection." %}
+{% shot "sc-rotor3-lakeside-promenade" "A lake in Bernal at dawn. Each rotor holds 72 to 114 of them, and the water is also ballast, shielding and fire protection." %}
 
 ## Follow the water
 

@@ -6,6 +6,7 @@ lead: "Concordia is a 21 km rotating city at the Earth-Moon L5 region that anyon
 nav: station
 order: 99
 hero: film-habitat-pullback
+ogShot: sc-tower-core-sunset
 updated: 2026-10-19
 schema: WebPage
 related:

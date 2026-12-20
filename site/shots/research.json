@@ -12,9 +12,8 @@
   {
     "id": "fr-shaft-tower",
     "viewpoint": "ascender-tower",
-    "alt": "Four bronze-latticed blade trusses carry cabins up and down on parallel tracks beside ring beams and service decks.",
+    "alt": "Parallel bronze guide tracks of a lift tower rising through cloud, tied together by rings and beams.",
     "overlay": null,
-    "skytime": 10,
     "ui": "clean",
     "settleMs": 4000,
     "note": "for /research/freight-system/ section 1: paired cars on guided shafts, the closest thing the sim builds today"

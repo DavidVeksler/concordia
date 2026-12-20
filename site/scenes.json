@@ -711,6 +711,72 @@
     "shot": "sc-earth-moon-context"
   },
   {
+    "viewpoint": "tower-core-sunset",
+    "title": "The tower core at sunset",
+    "blurb": "The core of Tsiolkovsky from 160 m up at 17:18, facing the end wall where its sun goes down. Clouds drift between the megaframe piers, and the low light catches every tower from the side.",
+    "shot": "sc-tower-core-sunset"
+  },
+  {
+    "viewpoint": "tower-core-twilight",
+    "title": "The tower core at twilight",
+    "blurb": "The same view of the Tsiolkovsky core an hour after sunset. The sky has gone violet, the windows are lit and the clouds between the piers are dark.",
+    "shot": "sc-tower-core-twilight"
+  },
+  {
+    "viewpoint": "tram-stop-first-light",
+    "title": "A tram stop at first light",
+    "blurb": "Beacon Way in Tsiolkovsky at 06:54. The streets are washed overnight, so the paving is still wet and carries the low sun back up the tracks.",
+    "shot": "sc-tram-stop-first-light"
+  },
+  {
+    "viewpoint": "street-first-light",
+    "title": "A residential street at first light",
+    "blurb": "The street by the family home at 06:54. Front gardens and cherry trees stand mirrored in the paving, which is washed each night and dries within about an hour of sunrise.",
+    "shot": "sc-street-first-light"
+  },
+  {
+    "viewpoint": "lake-path-first-light",
+    "title": "A lake path at first light",
+    "blurb": "A path beside a lake in Tsiolkovsky at 06:18, minutes after sunrise. Blossom hangs over the wet paving and the mist behind the trees has turned gold.",
+    "shot": "sc-lake-path-first-light"
+  },
+  {
+    "viewpoint": "lake-mist-sunrise",
+    "title": "Sunrise mist on the lake in Noordung",
+    "blurb": "The lake off South Shore Beach at 05:18, when the sun of Noordung has just come up. Mist forms over the cool water before dawn and is gone within about an hour and a half.",
+    "shot": "sc-lake-mist-sunrise"
+  },
+  {
+    "viewpoint": "orchard-first-light",
+    "title": "An orchard at first light",
+    "blurb": "An orchard in Tsiolkovsky at 06:42. The sun is still low enough to come in under the crowns, and it lights the haze between the rows.",
+    "shot": "sc-orchard-first-light"
+  },
+  {
+    "viewpoint": "among-the-clouds",
+    "title": "Among the clouds",
+    "blurb": "535 m above the floor of Tsiolkovsky at 07:00, level with its clouds. The lakes and parks show through the gaps below.",
+    "shot": "sc-among-the-clouds"
+  },
+  {
+    "viewpoint": "above-the-clouds",
+    "title": "Above the clouds in O'Neill",
+    "blurb": "640 m above the floor of O'Neill at 06:36, just under the artificial sky. The cloud tops lie below and the sun is rising at the end wall.",
+    "shot": "sc-above-the-clouds"
+  },
+  {
+    "viewpoint": "glass-towers-morning",
+    "title": "Glass towers over washed streets",
+    "blurb": "The core of Tsiolkovsky from a tram crossing at 07:00. The street washing has left the track beds wet, and the glass towers stand upside down in them.",
+    "shot": "sc-glass-towers-morning"
+  },
+  {
+    "viewpoint": "lakeside-benches-evening",
+    "title": "Lakeside benches in the evening",
+    "blurb": "The same lake path in Tsiolkovsky at 17:18, looking the other way. The sun is low over the water and the blossom is lit from behind.",
+    "shot": "sc-lakeside-benches-evening"
+  },
+  {
     "viewpoint": "look-market-gardens",
     "title": "Market gardens in Bernal",
     "blurb": "Crop strips, orchards and glasshouse edges fill whole columns of the rotor floor in Bernal, with a park belt and its lakes behind them. The farm hall above the sky still grows most of the food; the gardens supply the neighbourhoods fresh.",

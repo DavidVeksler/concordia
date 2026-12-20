@@ -47,7 +47,7 @@ Each rotor is generated from its own seed, with 72 to 114 lakes, about 40 distri
 {% mapsection "rotor-1" %}
 Tsiolkovsky was the first rotor to be spun up, and the first residents arrived in 2041. The Arbor Quarter, home of the story family, sits at the left edge of the plan, where the cut runs straight down its main street. The rotor turns retrograde, seen from the spaceport end, and is paired with Noordung through rotating bridges. Parks, lakes and plazas cover 32 percent of its floor.
 
-{% shot "pl-arbor-street" "Tsiolkovsky: the main street of the Arbor Quarter, the street the plan is cut along." %}
+{% shot "pl-arbor-street" "Tsiolkovsky at first light: the main street of the Arbor Quarter, the street the plan is cut along." %}
 {% endmapsection %}
 
 {% mapsection "rotor-2" %}
@@ -65,7 +65,7 @@ Bernal turns the opposite way from the first two rotors, prograde seen from the 
 {% mapsection "rotor-4" %}
 O'Neill is the forward rotor and the last one built; it reached full spin in 2044. Beyond its forward wall lie the momentum bay and the bearing gallery, where its hub faces the industrial rotor's and the two turn against each other. Its day is 12 hours.
 
-{% shot "sc-rotor4-tower-field" "O'Neill from 120 m up: a field of crowned towers and spires. The city generator uses a different seed for each rotor." %}
+{% shot "sc-rotor4-tower-field" "O'Neill from 120 m up: lakes, parkland and the edge of its tower core. The city generator uses a different seed for each rotor." %}
 {% endmapsection %}
 
 {% mapsection "industrial" %}

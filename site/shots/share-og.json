@@ -68,5 +68,25 @@
     "settleMs": 5000,
     "fovScale": 0.6,
     "note": "share preview only (growth G3): sc-shuttle-bay-external framed tighter"
+  },
+  {
+    "id": "og-complete-habitat",
+    "viewpoint": "complete-habitat",
+    "alt": "The whole Concordia station side on against black space, rotor names on the hull and the open industrial frame.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "fovScale": 0.6,
+    "note": "share preview only (growth G3): complete-habitat framed tighter"
+  },
+  {
+    "id": "og-aft-power-landing",
+    "viewpoint": "aft-power-landing",
+    "alt": "The spoked aft end of the station up close, with the landing masts that take the power tethers.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 5000,
+    "fovScale": 0.6,
+    "note": "share preview only (growth G3): aft-power-landing framed tighter"
   }
 ]

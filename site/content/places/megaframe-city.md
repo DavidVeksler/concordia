@@ -33,7 +33,7 @@ The oldest parts of the frame have large joints and a restrained Art Deco look. 
 
 Buildings and terraces occupy the disc-shaped end of each rotor. The {% term "end wall" %} is an inhabited cliff 2,436 m tall, from the ground to the 64 m bore at the axis. Its 24 cells are 654 m wide at the rim and narrow to 131 m at 2,000 m of height. Ledges, viaducts and terraces step up the face, with trains on the track strips.
 
-{% shot "pl-end-wall-terrace" "A viaduct terrace on the end wall with a train, planters and terraced blocks above the city." %}
+{% shot "pl-end-wall-terrace" "A viaduct terrace on the end wall, with planters, terraced blocks and the morning clouds at eye level." %}
 
 The sky meets the wall between 700 and 760 m up. Below it, the ledges hold homes beside the ribs, parks, glasshouses and growing halls up to 625 m, and the highest look down the whole valley of the city.
 

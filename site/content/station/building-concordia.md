@@ -75,7 +75,7 @@ The air for one rotor is about 45 million tonnes. Its nitrogen, 34 million tonne
 
 Rotors fill one at a time, so a defect found in rotor 1 can be corrected before the others take people. Rotors 2, 3 and 4 (Noordung, Bernal and O'Neill) follow. The fourth rotor reaches full spin in 2044. The construction rings are not taken apart: they are towed 200 km out to the next build site, where the yards have started the next station ([who pays](/station/economy/)).
 
-{% shots "sc-rotor2-civic-street" "Noordung: a civic street with a stately frontage and a green square." "sc-rotor3-terrace-street" "Bernal: a mid-rise terrace street, red roofs and a bike lane." "sc-rotor4-core-canyon" "O'Neill: the dense core, with arched frontages closing in." %}
+{% shots "sc-rotor2-civic-street" "Noordung: a civic street with a stately frontage and a green square." "sc-rotor3-terrace-street" "Bernal: a terrace street at first light, still wet from the night washing." "sc-rotor4-core-canyon" "O'Neill: the dense core, with arched frontages closing in." %}
 
 ## What the build looked like
 

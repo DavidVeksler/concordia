@@ -25,7 +25,7 @@ map: "#vp-ascender-cabin"
 
 Each rotor has four axis stations, spaced 90 degrees apart around the ring. Each station is a tower of four bronze-latticed blade trusses with three tracks, where cabins pass each other going up and down. The tower is built of 23 segments of 100 m.
 
-{% shot "pl-ascender-tower" "An ascender tower with cabins climbing and descending on three tracks." %}
+{% shot "pl-ascender-tower" "An ascender tower standing in cloud. Its cabins climb and descend on three tracks." %}
 
 The cabin is 26 m long and 7.6 m wide, with window seats, rails and a glass floor gallery. A live display shows altitude, gravity and the transfer ahead. For the first stretch the neighbourhood stays familiar below you while the horizon curves up.
 

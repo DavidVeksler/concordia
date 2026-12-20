@@ -10,8 +10,7 @@
   {
     "id": "art-station-city",
     "viewpoint": "district-skyline",
-    "alt": "A complete Three.js view of the inhabited city, with pale apartment blocks, mature trees, elevated decks and the megaframe beneath the artificial sky.",
-    "skytime": 10,
+    "alt": "A park lawn under a broad tree, pink blossom and drifting ground mist, with city towers climbing the curve behind.",
     "ui": "clean",
     "settleMs": 8000,
     "note": "Actual Three.js city for the inside/outside station pair. Restored 2026-11-14 after the image-to-image study proved inaccurate."

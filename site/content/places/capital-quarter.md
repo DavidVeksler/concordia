@@ -36,7 +36,7 @@ Three halls stand out, each on a block of its own with its name carved in bronze
 
 A round trading hall under a glass dome, held in a cage of bronze ribs. Three deep arches open to the street, and a colonnade faces the plaza at its back, with trees and café tables. Energy and compute for the whole station are priced and traded here, at counters anyone can walk up to. At night the dome glows over the quarter like a lantern. Concordia sells energy and computing capacity from its solar platforms, transmitting results to Earth as light. The [economy page](/station/economy/#what-concordia-sells) explains the output and revenue from these services.
 
-{% shot "pl-capital-exchange" "The Exchange: a glass dome in bronze ribs over three deep arches, seen from across the street." %}
+{% shot "pl-capital-exchange" "The Exchange after dark: a glass dome in bronze ribs over three deep arches, seen from across the street." %}
 
 {% explore viewpoint="capital-exchange" label="Stand in front of it" %}
 

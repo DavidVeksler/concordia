@@ -12,7 +12,7 @@
   {
     "id": "sci-glider-over-city",
     "viewpoint": "glider-over-city",
-    "alt": "A glider in flight above the rotor floor, with the city and lakes curving up ahead and overhead.",
+    "alt": "The view over a glider cockpit 300 m up, with a bank of cloud ahead and the city curving up beyond it.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -23,6 +23,7 @@
     "viewpoint": "groundside-park",
     "alt": "A lakeside park on the rotor floor, low housing around it and the curved city rising into the distance.",
     "overlay": null,
+    "skytime": 10,
     "ui": "clean",
     "settleMs": 4000,
     "note": "for /science/artificial-gravity/: ground at 1 g, horizon curving up"
@@ -66,7 +67,7 @@
   {
     "id": "sci-st-megaframe",
     "viewpoint": "megaframe-base",
-    "alt": "A foundational rib of the megaframe rising from a lived-in groundside neighbourhood toward the curved sky.",
+    "alt": "A megaframe pier seen from its foot, with clouds crossing the piers beyond and the terraced end wall behind.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -135,7 +136,7 @@
   {
     "id": "sci-hub-hero",
     "viewpoint": "complete-habitat",
-    "alt": "The complete Concordia habitat in cislunar space, four rotors, industrial rotor, shipyard cage and spaceport along one axis, Earth and Moon beyond.",
+    "alt": "The whole Concordia station side on in black space, rotor names on its hull and the open industrial frame between hull sections.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,

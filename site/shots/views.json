@@ -20,7 +20,7 @@
   {
     "id": "sc-rotor2-lakeshore",
     "viewpoint": "rotor2-lakeshore",
-    "alt": "A lakeside promenade with reeds and a jetty, sailboats on the water and the city climbing the curve behind.",
+    "alt": "Low sun glittering on a lake with reeds and a jetty, under a dark cloud edged with light.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -29,7 +29,7 @@
   {
     "id": "sc-rotor2-crowned-towers",
     "viewpoint": "rotor2-crowned-towers",
-    "alt": "Stone towers with stepped and gabled crowns seen from above, with megaframe ribs and the far side of the curved world beyond.",
+    "alt": "Stone towers with stepped crowns seen from above, an airship near a spire and low cloud over the curved city.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -38,7 +38,7 @@
   {
     "id": "sc-rotor3-terrace-street",
     "viewpoint": "rotor3-terrace-street",
-    "alt": "A mid-rise street with a bike lane, terraced frontages and the city curving up into the distance.",
+    "alt": "A wet street at first light mirroring its trees, with a row of brick terraced houses on the right.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -47,7 +47,7 @@
   {
     "id": "sc-rotor3-lakeside-promenade",
     "viewpoint": "rotor3-lakeside-promenade",
-    "alt": "Open lake water ringed by blossom trees, with lift towers and the upper city rising beyond.",
+    "alt": "A dark lake at dawn with thin mist along the far shore, pink blossom and low brown cloud overhead.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -56,7 +56,7 @@
   {
     "id": "sc-rotor3-rooftop-panorama",
     "viewpoint": "rotor3-rooftop-panorama",
-    "alt": "A wide aerial view along the rotor: parkland and blocks below, megaframe towers and the curved city rising ahead.",
+    "alt": "A wide view along the rotor at first light, with gold on the far wall and blossom among the rooftops below.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -74,7 +74,7 @@
   {
     "id": "sc-rotor4-lakeside-plaza",
     "viewpoint": "rotor4-lakeside-plaza",
-    "alt": "A paved lakeside plaza with a resident at the water's edge, reeds, trees and the city rising across the lake.",
+    "alt": "A paved lake shore at sunrise, with mist lying across the water and blossom trees on the far side.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -83,7 +83,7 @@
   {
     "id": "sc-rotor4-tower-field",
     "viewpoint": "rotor4-tower-field",
-    "alt": "A field of crowned towers and spires from above, with megaframe ribs climbing toward the sky.",
+    "alt": "A wide view over lakes and parkland with a few towers at the right, and a row of sunlit clouds above.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -110,7 +110,7 @@
   {
     "id": "sc-capital-exchange",
     "viewpoint": "capital-exchange",
-    "alt": "A domed stone market hall with a name board over its arched portico, across a street in a dense civic quarter.",
+    "alt": "A lit glass dome in bronze ribs above a stone hall at night, with office towers behind.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -119,7 +119,7 @@
   {
     "id": "sc-capital-charter-hall",
     "viewpoint": "capital-charter-hall",
-    "alt": "A stone hall with a columned portico and name board seen from its side, with gate towers and a vaulted roof above.",
+    "alt": "A stone hall with twin towers and a fan window, warm in the evening light against grey cloud.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -128,7 +128,7 @@
   {
     "id": "sc-capital-court",
     "viewpoint": "capital-court",
-    "alt": "A columned portico with a pediment and name board on a street of stone civic frontages, with people walking below.",
+    "alt": "A pale stone courthouse with columns and a clock tower, glass towers behind it and a clear blue morning sky.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -146,7 +146,7 @@
   {
     "id": "sc-estates-lake-terrace",
     "viewpoint": "estates-lake-terrace",
-    "alt": "A district of villas in gardens along a curving street seen from above, with a lake and parkland beyond.",
+    "alt": "Villas with green roofs among blossom trees seen from above in early light, with a misty lake beyond.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -155,7 +155,7 @@
   {
     "id": "ms-lakeside-promenade",
     "viewpoint": "rotor3-lakeside-promenade",
-    "alt": "Open lake water ringed by blossom trees, with lift towers and the curved city rising beyond the far shore.",
+    "alt": "Thin mist on a lake at dawn, with blossom trees on the far shore and the city climbing the curve behind.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -164,7 +164,7 @@
   {
     "id": "ms-lakeshore",
     "viewpoint": "rotor2-lakeshore",
-    "alt": "Reeds and a jetty at a stone shore, sailboats on a calm lake, and the curved city with its lift towers rising behind.",
+    "alt": "Reeds and a jetty at a lake shore in the evening, the sun low on the water under a lit cloud.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -182,7 +182,7 @@
   {
     "id": "th-glider-take-off",
     "viewpoint": "glider-take-off",
-    "alt": "From the glider cockpit on the residential street: the instrument panel, a tree-lined road ahead and the artificial sky overhead.",
+    "alt": "From the glider cockpit on a wet street at sunrise: the instrument panel, blossom trees and the road ahead.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 8000,
@@ -191,7 +191,7 @@
   {
     "id": "th-glider-over-city",
     "viewpoint": "glider-over-city",
-    "alt": "From the glider cockpit 300 m up: the instrument panel against the city, its lakes and towers, with the rotor curving away.",
+    "alt": "From the glider cockpit 300 m up: the instrument panel, a cloud bank ahead and the city curving up beyond.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 8000,
@@ -200,7 +200,7 @@
   {
     "id": "th-balloon-meadow",
     "viewpoint": "balloon-meadow",
-    "alt": "A cream hot-air balloon with a vermilion band standing on the lawn behind South Shore Beach, the lake and the park belt beyond.",
+    "alt": "A cream hot-air balloon with a vermilion band on a lawn at dawn, with ground mist under the blossom trees.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 8000,
@@ -209,7 +209,7 @@
   {
     "id": "th-pedal-glider-lake",
     "viewpoint": "pedal-glider-lake",
-    "alt": "From the pedal glider's pod 30 m over the lake off South Shore Beach: the instrument panel, the shore and the park belt.",
+    "alt": "From the pedal glider's pod over the lake in the evening: the instruments, the wooded shore and lit clouds.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 8000,
@@ -218,7 +218,7 @@
   {
     "id": "th-sailboat-lake",
     "viewpoint": "sailboat-lake",
-    "alt": "A single-handed dinghy under way on the lake off South Shore Beach, her helmsman hiked out, the park belt behind.",
+    "alt": "A single-handed dinghy on dark water at dawn, with a bank of mist and a second sail behind.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 8000,
@@ -335,7 +335,7 @@
   {
     "id": "sc-look-market-gardens",
     "viewpoint": "look-market-gardens",
-    "alt": "Crop strips and glasshouse edges on the rotor floor, a park belt with lakes beyond, and the ground rising along the ring.",
+    "alt": "Long strips of crops on the rotor floor with cloud shadows on them, and small clouds in front of the far side.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 6000,
@@ -371,7 +371,7 @@
   {
     "id": "sc-look-forest-edge",
     "viewpoint": "look-forest-edge",
-    "alt": "A dense band of forest canopy behind low blocks and small lakes, with the megaframe and upper city rising beyond.",
+    "alt": "City blocks and a rail line from above, with a wide band of forest behind them in late, hazy light.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 6000,
@@ -380,7 +380,7 @@
   {
     "id": "sc-look-tower-core",
     "viewpoint": "look-tower-core",
-    "alt": "A cluster of glass and stone towers in front of a green park belt with two lakes.",
+    "alt": "City towers beside a park belt with two lakes, seen from above in warm evening light under broken cloud.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 6000,
@@ -826,5 +826,104 @@
     "ui": "clean",
     "settleMs": 12000,
     "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page"
+  },
+  {
+    "id": "sc-tower-core-sunset",
+    "viewpoint": "tower-core-sunset",
+    "alt": "The towers of a city core facing a gold sunset, with clouds drifting between tall megaframe piers.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas, station map pin; interior restage"
+  },
+  {
+    "id": "sc-tower-core-twilight",
+    "viewpoint": "tower-core-twilight",
+    "alt": "The same city core an hour later, under a violet sky, with lit windows and dark clouds between the piers.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas, station map pin; interior restage"
+  },
+  {
+    "id": "sc-tram-stop-first-light",
+    "viewpoint": "tram-stop-first-light",
+    "alt": "A tram stop at sunrise, wet paving shining beside the tracks and thin mist over the lawns.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas, station map pin; interior restage"
+  },
+  {
+    "id": "sc-street-first-light",
+    "viewpoint": "street-first-light",
+    "alt": "A residential street at sunrise, with cherry trees and front gardens mirrored in wet paving.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas, station map pin; interior restage"
+  },
+  {
+    "id": "sc-lake-path-first-light",
+    "viewpoint": "lake-path-first-light",
+    "alt": "Blossom trees over a wet lakeside path at sunrise, with gold mist behind them.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas, station map pin; interior restage"
+  },
+  {
+    "id": "sc-lake-mist-sunrise",
+    "viewpoint": "lake-mist-sunrise",
+    "alt": "Banks of mist lying on a calm lake at sunrise, with the low sun reflected in the water.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas, station map pin; interior restage"
+  },
+  {
+    "id": "sc-orchard-first-light",
+    "viewpoint": "orchard-first-light",
+    "alt": "Low sunlight coming through the crowns of an orchard into morning haze.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas, station map pin; interior restage"
+  },
+  {
+    "id": "sc-among-the-clouds",
+    "viewpoint": "among-the-clouds",
+    "alt": "Clouds at eye level high inside the rotor, with lakes and parks far below.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas, station map pin; interior restage"
+  },
+  {
+    "id": "sc-above-the-clouds",
+    "viewpoint": "above-the-clouds",
+    "alt": "Cloud tops seen from above inside the rotor, facing the sunrise.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas, station map pin; interior restage"
+  },
+  {
+    "id": "sc-glass-towers-morning",
+    "viewpoint": "glass-towers-morning",
+    "alt": "Glass towers rising over a tram crossing, reflected in wet paving in the early morning.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas, station map pin; interior restage"
+  },
+  {
+    "id": "sc-lakeside-benches-evening",
+    "viewpoint": "lakeside-benches-evening",
+    "alt": "Benches by a lake in the evening, low sun on the water and blossom lit from behind.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas, station map pin; interior restage"
   }
 ]

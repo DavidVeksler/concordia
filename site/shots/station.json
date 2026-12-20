@@ -11,7 +11,7 @@
   {
     "id": "st-district-skyline",
     "viewpoint": "district-skyline",
-    "alt": "A city district seen from street level, with pale mid-rise blocks, trees and a steel lattice rising overhead under a lit artificial sky.",
+    "alt": "A city park in early light, with wet paths, blossom trees and towers rising along the curve of the rotor.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -20,7 +20,7 @@
   {
     "id": "st-megaframe-base",
     "viewpoint": "megaframe-base",
-    "alt": "The foot of the urban megaframe, with massive steel piers rising from the ground between buildings and parkland on the rotor floor.",
+    "alt": "The foot of a megaframe pier, with other piers rising through clouds toward the artificial sky.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,

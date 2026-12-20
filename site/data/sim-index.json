@@ -2233,6 +2233,116 @@
       "chapter": "neighborhood"
     },
     {
+      "id": "tower-core-sunset",
+      "name": "Tsiolkovsky: Tower Core at Sunset",
+      "group": "Residential",
+      "purpose": "The whole skyline of the Tsiolkovsky core at 17:18, from 160 m up and facing the sunset at the end wall, with clouds drifting between the megaframe piers.",
+      "location": "inside",
+      "chapter": "neighborhood",
+      "learnMore": "/places/megaframe-city/#what-you-see",
+      "map": "/map/#vp-tower-core-sunset"
+    },
+    {
+      "id": "tower-core-twilight",
+      "name": "Tsiolkovsky: Tower Core at Twilight",
+      "group": "Residential",
+      "purpose": "The Tsiolkovsky core from the same place an hour after the sunset view: a violet sky, lit windows and dark clouds between the piers.",
+      "location": "inside",
+      "chapter": "neighborhood",
+      "learnMore": "/places/megaframe-city/#what-you-see",
+      "map": "/map/#vp-tower-core-twilight"
+    },
+    {
+      "id": "tram-stop-first-light",
+      "name": "Tsiolkovsky: Tram Stop at First Light",
+      "group": "Residential",
+      "purpose": "A tram stop in Tsiolkovsky at 06:54, the paving still wet from the night washing, the low sun straight down the tracks and mist on the lawns.",
+      "location": "inside",
+      "chapter": "neighborhood",
+      "learnMore": "/places/arbor-quarter/#what-you-see",
+      "map": "/map/#vp-tram-stop-first-light"
+    },
+    {
+      "id": "street-first-light",
+      "name": "Tsiolkovsky: Residential Street at First Light",
+      "group": "Residential",
+      "purpose": "The residential street near the family home at 06:54, front gardens and cherry trees mirrored in paving washed overnight.",
+      "location": "inside",
+      "chapter": "neighborhood",
+      "learnMore": "/places/arbor-quarter/#what-you-see",
+      "map": "/map/#vp-street-first-light"
+    },
+    {
+      "id": "lake-path-first-light",
+      "name": "Tsiolkovsky: Lake Path at First Light",
+      "group": "Residential",
+      "purpose": "A lakeside path in Tsiolkovsky at 06:18, blossom over wet paving and gold mist behind the trees.",
+      "location": "inside",
+      "chapter": "neighborhood",
+      "learnMore": "/places/arbor-quarter/#what-you-see",
+      "map": "/map/#vp-lake-path-first-light"
+    },
+    {
+      "id": "lake-mist-sunrise",
+      "name": "Noordung: Sunrise Mist on the Lake",
+      "group": "Residential",
+      "purpose": "The lake off South Shore Beach in Noordung at 05:18, banks of mist on the water and the sun rising behind them.",
+      "location": "inside",
+      "chapter": "neighborhood",
+      "learnMore": "/places/arbor-quarter/#what-you-see",
+      "map": "/map/#vp-lake-mist-sunrise"
+    },
+    {
+      "id": "orchard-first-light",
+      "name": "Tsiolkovsky: Orchard at First Light",
+      "group": "Residential",
+      "purpose": "An orchard in Tsiolkovsky at 06:42, the sun low enough to come in under the crowns and light the haze between the rows.",
+      "location": "inside",
+      "chapter": "neighborhood",
+      "learnMore": "/places/arbor-quarter/#what-you-see",
+      "map": "/map/#vp-orchard-first-light"
+    },
+    {
+      "id": "among-the-clouds",
+      "name": "Tsiolkovsky: Among the Clouds",
+      "group": "Residential",
+      "purpose": "535 m above the floor of Tsiolkovsky at 07:00, level with the clouds, with lakes and parks below.",
+      "location": "inside",
+      "chapter": "neighborhood",
+      "learnMore": "/places/ascenders-and-sky/#what-you-see",
+      "map": "/map/#vp-among-the-clouds"
+    },
+    {
+      "id": "above-the-clouds",
+      "name": "O'Neill: Above the Clouds",
+      "group": "Residential",
+      "purpose": "640 m above the floor of O'Neill at 06:36, over the cloud tops and facing the sunrise.",
+      "location": "inside",
+      "chapter": "neighborhood",
+      "learnMore": "/places/ascenders-and-sky/#what-you-see",
+      "map": "/map/#vp-above-the-clouds"
+    },
+    {
+      "id": "glass-towers-morning",
+      "name": "Tsiolkovsky: Glass Towers, Washed Streets",
+      "group": "Residential",
+      "purpose": "The Tsiolkovsky core from a tram crossing at 07:00, the towers reflected in wet track beds.",
+      "location": "inside",
+      "chapter": "neighborhood",
+      "learnMore": "/places/megaframe-city/#what-you-see",
+      "map": "/map/#vp-glass-towers-morning"
+    },
+    {
+      "id": "lakeside-benches-evening",
+      "name": "Tsiolkovsky: Lakeside Benches, Evening",
+      "group": "Residential",
+      "purpose": "Benches by a lake in Tsiolkovsky at 17:18, low sun on the water and blossom lit from behind.",
+      "location": "inside",
+      "chapter": "neighborhood",
+      "learnMore": "/places/arbor-quarter/#what-you-see",
+      "map": "/map/#vp-lakeside-benches-evening"
+    },
+    {
       "id": "rotor2-civic-street",
       "name": "Noordung: Civic Street",
       "group": "Residential",

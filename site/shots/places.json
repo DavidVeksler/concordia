@@ -1,10 +1,9 @@
 [
   {
     "id": "pl-arbor-street",
-    "viewpoint": "residential-street",
-    "alt": "A quiet residential street of mid-rise blocks lined with trees, with the curved city rising ahead under a bright artificial sky.",
+    "viewpoint": "street-first-light",
+    "alt": "A residential street at first light, wet paving shining under blossom trees, with the terraced end wall rising ahead.",
     "overlay": null,
-    "skytime": 10,
     "ui": "clean",
     "settleMs": 4000,
     "note": "for /places/arbor-quarter/ hero"
@@ -12,9 +11,8 @@
   {
     "id": "pl-arbor-park",
     "viewpoint": "groundside-park",
-    "alt": "A lakeside park with a path to the water, low housing around it and the distant curved city beyond the far shore.",
+    "alt": "A park path at night under lamps, blossom trees along the lake and the lit city hanging overhead.",
     "overlay": null,
-    "skytime": 10,
     "ui": "clean",
     "settleMs": 4000,
     "note": "for /places/arbor-quarter/"
@@ -22,9 +20,8 @@
   {
     "id": "pl-arbor-skyline",
     "viewpoint": "district-skyline",
-    "alt": "A cluster of crowned towers and spires with a lit landmark, seen across a park lawn at eye height.",
+    "alt": "A park at first light: wet paths, pink blossom and ground mist, with the towers of the city climbing the curve behind.",
     "overlay": null,
-    "skytime": 10,
     "ui": "clean",
     "settleMs": 4000,
     "note": "for /places/arbor-quarter/"
@@ -42,9 +39,8 @@
   {
     "id": "pl-end-wall-upper-terrace",
     "viewpoint": "end-wall-upper-terrace",
-    "alt": "A garden promenade high on the end wall, with planted beds, shade trees and a glasshouse, and the whole valley of the city beyond the parapet.",
+    "alt": "A garden promenade high on the end wall in the morning, with planted beds and trees, and clouds beyond the parapet.",
     "overlay": null,
-    "skytime": 10,
     "ui": "clean",
     "settleMs": 4000,
     "note": "for /places/megaframe-city/ hero"
@@ -62,9 +58,8 @@
   {
     "id": "pl-end-wall-terrace",
     "viewpoint": "end-wall-terrace",
-    "alt": "A viaduct terrace on the end wall cliff, with a train on its track strip, planters and terraced blocks above the city.",
+    "alt": "A planted viaduct terrace high on the end wall in the morning, with clouds level with the track and parkland far below.",
     "overlay": null,
-    "skytime": 10,
     "ui": "clean",
     "settleMs": 4000,
     "note": "for /places/megaframe-city/"
@@ -102,9 +97,8 @@
   {
     "id": "pl-ascender-tower",
     "viewpoint": "ascender-tower",
-    "alt": "An ascender tower of four bronze-latticed blade trusses with cabins climbing and descending on three tracks toward the distant axis.",
+    "alt": "A bronze lift tower rising out of a bank of cloud into a blue sky, with the rotor floor curving up behind.",
     "overlay": null,
-    "skytime": 10,
     "ui": "clean",
     "settleMs": 4000,
     "note": "for /places/ascenders-and-sky/"
@@ -350,7 +344,7 @@
   {
     "id": "pl-capital-exchange",
     "viewpoint": "capital-exchange",
-    "alt": "A domed stone market hall with a name board over its arched portico, across a street with a blossom tree in Noordung.",
+    "alt": "The Exchange at night: a lit glass dome over three arches, with people walking on the pavement across the street.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -359,7 +353,7 @@
   {
     "id": "pl-capital-charter-hall",
     "viewpoint": "capital-charter-hall",
-    "alt": "The front of Charter Hall: tall arched windows and a columned portico under a name board, with the towers of the quarter behind.",
+    "alt": "Charter Hall in evening light: two stone towers and a vaulted hall behind columns, under heavy cloud.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -368,7 +362,7 @@
   {
     "id": "pl-capital-court",
     "viewpoint": "capital-court",
-    "alt": "A columned portico with a pediment and a black name board on a street of stone civic frontages, with a resident on the steps.",
+    "alt": "The Court in early light: a columned portico and a clock tower in pale stone under a deep blue sky.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -377,12 +371,11 @@
   {
     "id": "pl-arbor-brook",
     "viewpoint": "brook-falls",
-    "alt": "A small waterfall drops from a stone lip into a plunge pool beside a grassed berm, with the curved city climbing the sky behind.",
+    "alt": "A small waterfall beside a stone wall in a park, its spray filled with gold by the low evening sun.",
     "overlay": null,
-    "skytime": 15.5,
     "ui": "clean",
     "settleMs": 4000,
-    "note": "for /places/arbor-quarter/ section Arbor Brook and the /see/brook-falls/ share page; skytime 15.5, at 17.5 the low sun burns out the left third of this view"
+    "note": "for /places/arbor-quarter/ section Arbor Brook and the /see/brook-falls/ share page"
   },
   {
     "id": "pl-houses-park",

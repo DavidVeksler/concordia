@@ -28,11 +28,11 @@ map: "#vp-residential-street"
 
 Ground level has the layout of a city neighbourhood. Mid-rise blocks of about five floors line streets with plane trees, columnar limes and cherry trees. Arterials are 36 m wide, with a metro or tram surface line, two cycle tracks and two rows of trees. Side streets are 12 m, quiet and walkable.
 
-{% shot "pl-arbor-park" "A lake park seen along the path toward the water, with low housing around it." %}
+{% shot "pl-arbor-park" "A lake park after sunset, the path lit toward the water and the city lights hanging overhead." %}
 
 Parks and lakes take about a third of the ground. A rotor holds 72 to 114 lakes, and rotor 1 has 2,242 blocks. Each of the roughly 40 districts has a landmark: an armillary sphere, a twin-blade obelisk, a lantern tower or a ring-and-needle, lit at night. Civic halls add clock towers and porticoes.
 
-{% shot "pl-arbor-skyline" "Crowned towers and spires seen from a park lawn. Every district has a signature landmark." %}
+{% shot "pl-arbor-skyline" "A park lawn at first light, with mist under the blossom and wet paths from the night washing. The towers stand on the curve behind." %}
 
 Trees line the streets and fill the parks. Rotor 1 has about 88,000 of them, planted along streets and in the parks, and at least 30 percent of the groundside area is public open space. The sky schedules the weather and it never rains ([light and sky](/science/light-and-sky/)). Air movement is engineered too, so the breeze in the park is a design choice.
 
