@@ -67,7 +67,7 @@
   {
     "id": "pl-sky-breakthrough",
     "viewpoint": "artificial-sky-breakthrough",
-    "alt": "An ascender cabin rises through the open floor of the artificial sky, with the curved city and a lit ceiling ahead.",
+    "alt": "Looking down through the round opening in the artificial sky, ringed in gold, with the ascender shaft passing through to green ground below.",
     "overlay": null,
     "skytime": 10,
     "ui": "clean",
@@ -77,7 +77,7 @@
   {
     "id": "pl-ascender-250m",
     "viewpoint": "ascender-250m",
-    "alt": "From the first stretch of the climb, the neighbourhood below stays familiar while the horizon begins to curve upward.",
+    "alt": "Straight up the ascender shaft from the cabin: framework converging overhead with blue sky and cloud on both sides.",
     "overlay": null,
     "skytime": 10,
     "ui": "clean",
@@ -182,7 +182,7 @@
   {
     "id": "pl-industrial-material-flow",
     "viewpoint": "industrial-rotor-wide",
-    "alt": "The industrial rotor with the material flow overlay showing where lunar feedstock and asteroid volatiles are stored and move.",
+    "alt": "Inside the open industrial rotor: racks and tanks on the rim floor and a lit cargo module hung in the truss.",
     "overlay": "material-flow",
     "ui": "clean",
     "settleMs": 5000,
@@ -281,7 +281,7 @@
   {
     "id": "pl-aft-power-landing",
     "viewpoint": "aft-power-landing",
-    "alt": "Four tall landing masts carry HVDC tethers that run aft toward the distant solar farm.",
+    "alt": "The spoked aft face of the station close up, with the hull curving away and landing hardware at its edge.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -317,7 +317,7 @@
   {
     "id": "pl-exterior-hull",
     "viewpoint": "exterior-hull-close",
-    "alt": "Close on the hull: shielding cassettes, repair seams, a maintenance rail and the service robot at an open slot.",
+    "alt": "The station hull face on: large smooth shield tiles with fine joints, a service rail and a robot holding a framed panel.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -380,7 +380,7 @@
   {
     "id": "pl-houses-park",
     "viewpoint": "mansion-park-front",
-    "alt": "Detached houses with steep roofs behind a garden hedge, facing a park lawn.",
+    "alt": "A blossom tree on a park lawn, with detached houses and more pink trees behind it.",
     "overlay": null,
     "skytime": 10,
     "ui": "clean",
@@ -390,7 +390,7 @@
   {
     "id": "pl-houses-crescent",
     "viewpoint": "mansion-crescent",
-    "alt": "A curved terrace of three-storey pale stone houses with mansard roofs facing a lawn.",
+    "alt": "A curved terrace of three-storey brick and stone houses with green roofs facing a lawn, the terraced end wall behind.",
     "overlay": null,
     "skytime": 10,
     "ui": "clean",
@@ -400,7 +400,7 @@
   {
     "id": "pl-houses-estate",
     "viewpoint": "mansion-estate",
-    "alt": "An estate house with a wing on each side behind a hedge and lawn, across the street from the park belt.",
+    "alt": "A long stone house seen through large trees across a wet street, with a lamp and blossom on the lawn.",
     "overlay": null,
     "skytime": 10,
     "ui": "clean",

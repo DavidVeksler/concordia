@@ -20,7 +20,7 @@
   {
     "id": "jr-metro",
     "chapter": "metro",
-    "alt": "A metro platform 46 m above the street, looking along an elevated viaduct with the train set waiting at the platform.",
+    "alt": "An empty metro platform at Arbor with glass screen doors, a yellow edge line and green city beyond the far side.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -29,7 +29,7 @@
   {
     "id": "jr-plaza",
     "chapter": "plaza",
-    "alt": "A wide plaza at the foot of the ascender tower, with a ring sculpture and the boarding lift entrance.",
+    "alt": "A plaza at the foot of the ascender with a bronze statue and a round glass boarding lift.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -101,7 +101,7 @@
   {
     "id": "jr-launch",
     "chapter": "launch",
-    "alt": "The passenger cabin before launch, with rows of couches, a window band and the long launch track running ahead.",
+    "alt": "A launch track runs along the outside of the hull with a craft on it, under a sign reading EM Launch 01.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -128,7 +128,7 @@
   {
     "id": "jr-earth-arrival",
     "chapter": "earthArrival",
-    "alt": "Earth filling the window as the stack falls toward a low perigee, with clouds and coastlines below.",
+    "alt": "A white spaceplane above the cloud tops, with the thin blue line of the atmosphere along Earth behind it.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 15000,

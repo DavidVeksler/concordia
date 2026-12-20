@@ -41,7 +41,7 @@ The rotor holds stores of semi-processed material from two sources.
 
 **Asteroid stock** comes from small asteroids bagged and hauled into the L5 region: metal-rich bodies first, for iron-nickel, then carbonaceous ones for water ice, carbon feedstock, nitrogen compounds and metal concentrates. The Moon has little carbon, hydrogen or nitrogen, so these stores are what the farms and the chemical plants draw on. The air's nitrogen is the exception: it arrives as a liquid skimmed from Earth's upper atmosphere ([how](/science/materials/#nitrogen)).
 
-{% shot "pl-industrial-material-flow" "The industrial rotor with the material flow overlay marking the lunar and asteroid streams." %}
+{% shot "pl-industrial-material-flow" "Inside the industrial rotor, where the lunar and asteroid streams are stored and moved." %}
 
 Open the overlay on the view above: {% explore viewpoint="industrial-rotor-wide" overlay="material-flow" label="Material flow overlay" %}. The full story of how the material gets here, and what the Moon and the asteroids each supply, is in [Mining](/science/mining/), [Materials](/science/materials/) and [Building Concordia](/station/building-concordia/).
 

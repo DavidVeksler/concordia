@@ -47,7 +47,7 @@ The stationary shield is not new. The 1975 torus already had one, "separated by 
 
 The risk was always small and slow: the 1975 study put a 1 m meteoroid hole at once in 10 million years, and a day or more to lose most of the air through it. {% basis "physics" %} Concordia uses replaceable outer shielding and keeps impacts there from reaching the pressure vessel.
 
-{% shots "sci-safe-cassettes" "The hull from 200 m: shielding cassettes set between ribs, swapped one at a time." "sci-sky-from-above" "The back of the artificial sky: the window is a display." %}
+{% shots "sci-safe-cassettes" "The hull from 200 m: shield tiles between service channels, swapped one at a time." "sci-sky-from-above" "The back of the artificial sky: the window is a display." %}
 {% explore viewpoint="exterior-hull-close" %}
 {% explore viewpoint="exterior-5km-systems" overlay="shielding" label="Shielding overlay on the hull" %}
 

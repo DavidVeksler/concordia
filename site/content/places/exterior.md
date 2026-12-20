@@ -26,7 +26,7 @@ stepIn: complete-habitat
 
 The outer shell is a deep open truss, 64 m thick, with removable shielding cassettes on its surface. The habitat's pressure vessels sit inside the rotor walls, behind a 20 m vacuum gap and the whole shell, so puncturing a shielding panel does not vent a home. The cassettes are compacted regolith and slag in 32 m tiles, 504 around the ring, between ribs every 128 m along the axis and every 98 m around it.
 
-{% shot "pl-exterior-hull" "Close on the hull: shielding cassettes, repair seams, a maintenance rail and the service robot at an open slot." %}
+{% shot "pl-exterior-hull" "Close on the hull: cast slag tiles, a maintenance rail and the service robot holding a panel." %}
 
 The surface contains shielding cassettes from different periods of construction and maintenance. Cassettes come in four types, fitted over the years and replaced as they wear, so some panels are years older than others. Rails run along the hull for crawlers that swap them. The shielding is broken in two places: over the open industrial bay, and from the shipyard to the port, where an open cage lets finished ships leave. See [Radiation and debris](/science/radiation-and-debris/) for how the stack works.
 

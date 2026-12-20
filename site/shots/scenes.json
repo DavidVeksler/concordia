@@ -129,7 +129,7 @@
   {
     "id": "sc-end-wall-foot",
     "viewpoint": "end-wall-foot",
-    "alt": "A planted cliff-like end wall with stepped ledges and struts above a train viaduct, rising toward the sky.",
+    "alt": "Looking up a terraced end wall of balconies and windows, with a blossom tree at left and cloud above.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -173,7 +173,7 @@
   {
     "id": "sc-end-wall-axis",
     "viewpoint": "end-wall-axis",
-    "alt": "Concentric ledge rings with vaulted halls and gardens on a curved end wall, thinning toward the axis.",
+    "alt": "The upper end wall of a rotor: pale curved bands, steel struts and cables above the dark back of the artificial sky.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -182,7 +182,7 @@
   {
     "id": "sc-axis-station-plaza",
     "viewpoint": "axis-station-plaza",
-    "alt": "A broad plaza with a ring sculpture and the boarding lift entrance at the base of a tall tower.",
+    "alt": "A broad paved plaza with a glass boarding lift, pale station walls and blossom trees below the terraced city.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -209,7 +209,7 @@
   {
     "id": "sc-farm-packaging-dispatch",
     "viewpoint": "farm-packaging-dispatch",
-    "alt": "A loading dock with crates of salad, trays of bread, bottles and pallets being loaded onto freight pods.",
+    "alt": "A wide dispatch hall with a row of loaded pallets and two workers in front of a large open loading door.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -218,7 +218,7 @@
   {
     "id": "sc-ascender-250m",
     "viewpoint": "ascender-250m",
-    "alt": "A view from an ascender cabin at 250 m above a neighborhood, with the city horizon rising on all sides.",
+    "alt": "Straight up the ascender shaft from the cabin: framework converging overhead with blue sky and cloud on both sides.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -227,7 +227,7 @@
   {
     "id": "sc-artificial-sky-breakthrough",
     "viewpoint": "artificial-sky-breakthrough",
-    "alt": "An ascender cabin rises through the open floor of the artificial sky, with a curved city and lit ceiling stretching away.",
+    "alt": "Looking down through the round opening in the artificial sky, ringed in gold, with the ascender shaft passing through to green ground below.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -407,7 +407,7 @@
   {
     "id": "sc-facility-1000m-exterior",
     "viewpoint": "facility-1000m-exterior",
-    "alt": "Glass-faced grow galleries glowing white and magenta beside tanks, pipework and air handlers high in the city.",
+    "alt": "White production decks with tanks, sheds and green growing beds standing on the dark upper side of the artificial sky.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -596,7 +596,7 @@
   {
     "id": "sc-shuttle-bay-interior",
     "viewpoint": "shuttle-bay-interior",
-    "alt": "The cabin of a parked shuttle with cream panelling, a bronze shelter door and the first rows of acceleration couches.",
+    "alt": "The lounge of the shuttle in its bay: cream panelling, small round tables, a route display and a doorway to the galley.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -605,7 +605,7 @@
   {
     "id": "sc-shuttle-bay-2-interior",
     "viewpoint": "shuttle-bay-2-interior",
-    "alt": "The cabin of the shuttle parked in bay 2 with cream panelling, a bronze shelter door and the first rows of couches.",
+    "alt": "The lounge of the shuttle parked in bay 2: cream panelling, small round tables, a route display and a doorway to the galley.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -614,7 +614,7 @@
   {
     "id": "sc-shuttle-bay-3-interior",
     "viewpoint": "shuttle-bay-3-interior",
-    "alt": "The cabin of the shuttle parked in bay 3 with cream panelling, a bronze shelter door and the first rows of couches.",
+    "alt": "The lounge of the shuttle parked in bay 3: cream panelling, small round tables, a route display and a doorway to the galley.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -758,7 +758,7 @@
   {
     "id": "sc-aft-power-landing",
     "viewpoint": "aft-power-landing",
-    "alt": "Four tall masts with cables running aft from the end of a station.",
+    "alt": "The spoked aft face of the station close up, with the hull curving away and landing hardware at its edge.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -776,7 +776,7 @@
   {
     "id": "sc-aft-thruster-ring",
     "viewpoint": "aft-thruster-ring",
-    "alt": "A ring of shielded thruster pods canted outward around a station's end face.",
+    "alt": "The dark rim of the aft face close up, with a gold band, heavy ribs and a thruster pod in shadow.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,

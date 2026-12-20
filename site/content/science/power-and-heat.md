@@ -36,7 +36,7 @@ Power arrives at the aft end on four landing masts, each 500 m tall, standing 1,
 
 Behind the masts the spine holds the converter hall, rows of valve halls, breaker bays and capacitor banks that turn the line into the station's own grids.
 
-{% shot "sci-power-landing" "The four landing masts at the aft end." %}
+{% shot "sci-power-landing" "The aft end, where the power tethers land." %}
 
 ## Starting from nothing
 

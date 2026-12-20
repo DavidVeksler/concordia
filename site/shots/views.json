@@ -272,7 +272,7 @@
   {
     "id": "th-shuttle-rail",
     "viewpoint": "shuttle-rail",
-    "alt": "The Concordia shuttle on the mass-driver sled, the launch rail running away to the horizon.",
+    "alt": "The launch rail on its supports, running away along the curve of the station hull.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 8000,

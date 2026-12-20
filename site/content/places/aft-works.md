@@ -24,7 +24,7 @@ map: "#vp-aft-converter-hall"
 
 From 25 km the aft face reads as a shielded disc. Twenty-four buttress ribs, every 15 degrees, cross three ring frames at radii of 1,150 m, 1,900 m and 2,700 m. At the rim a girder and a louvred Whipple skirt carry 62 red marker lights, and in the centre a tower 350 m tall holds the blast iris over the service port. A white beacon on the tower pulses every 12 seconds.
 
-{% shot "pl-aft-power-landing" "Four tall landing masts carry HVDC tethers running aft toward the solar farm." %}
+{% shot "pl-aft-power-landing" "The aft face of the station, where the power tethers from the solar farm land." %}
 
 Four landing masts, each 500 m tall, stand at a radius of 1,900 m. Eight tethers run from the masts straight aft, about 7 km, to the hub of the solar farm, marked by a light every 250 m. The farm is a tethered power platform, held against the pull of the tethers by its own thrusters.
 

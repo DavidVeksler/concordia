@@ -2,7 +2,7 @@
   {
     "id": "sky-breakthrough",
     "viewpoint": "artificial-sky-breakthrough",
-    "alt": "An ascender cabin rises through the open floor of the artificial sky, with the curved city and a lit ceiling stretching away ahead.",
+    "alt": "Looking down through the round opening in the artificial sky, ringed in gold, with the ascender shaft passing through to green ground below.",
     "overlay": null,
     "skytime": 10,
     "ui": "clean",
@@ -91,7 +91,7 @@
   {
     "id": "sci-rad-hull",
     "viewpoint": "exterior-hull-close",
-    "alt": "A close view of the station hull with shielding cassettes, repair seams, a maintenance rail and the service robot at an open slot.",
+    "alt": "The station hull face on: large smooth shield tiles with fine joints, a service rail and a robot holding a framed panel.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,

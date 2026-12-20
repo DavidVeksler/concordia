@@ -19,7 +19,7 @@ The Moon's surface is covered in {% term "regolith" %}, a fine broken rock. Abou
 
 From regolith the station makes aluminium alloys and steel, glass, basalt-like mineral fibres, glass-ceramics and ceramics. Heated until the grains fuse, it becomes {% term "sintered regolith" %}, the pale warm-grey stone that city blocks and the megaframe are made of. Compacted regolith and slag fill the cartridges of the hull shield. This is {% term "in-situ resource utilization" %} at city scale: almost all bulk material is extraterrestrial, and Earth launch is kept for high-value, low-mass items. {% basis "design" %}
 
-{% shot "sci-hull-cartridges" "Shielding cartridges of compacted regolith on the hull." %}
+{% shot "sci-hull-cartridges" "The hull's outer slag tiles, with the regolith shielding behind them." %}
 
 ## What the Moon lacks
 

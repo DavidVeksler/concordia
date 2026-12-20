@@ -40,7 +40,7 @@
   {
     "id": "sci-power-landing",
     "viewpoint": "aft-power-landing",
-    "alt": "Four tall HVDC landing masts on the aft end of the station, with tethers running away toward the distant solar farm.",
+    "alt": "The spoked aft face of the station close up, with the hull curving away and landing hardware at its edge.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -112,7 +112,7 @@
   {
     "id": "sci-hull-cartridges",
     "viewpoint": "exterior-25m-materials",
-    "alt": "Close view of the hull's cartridge frames of compacted regolith, with repairs, a service rail, plumbing and serial markings.",
+    "alt": "Shield tiles on the hull close up, with a service rail, pipes and a robot arm holding a framed panel.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -157,7 +157,7 @@
   {
     "id": "sci-earth-arrival",
     "chapter": "earthArrival",
-    "alt": "Earth filling the window as the shuttle falls toward its perigee, with the curve of the atmosphere lit along the limb.",
+    "alt": "A white spaceplane high over cloud, with the atmosphere lit as a thin blue line along the curve of Earth.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -323,7 +323,7 @@
   {
     "id": "sci-safe-cassettes",
     "viewpoint": "exterior-200m-engineering",
-    "alt": "The hull close up: a patchwork of shielding cassettes of several sizes between raised ribs, each one a replaceable tile.",
+    "alt": "A wide area of hull from above: rows of pale shield tiles divided by straight service channels.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,

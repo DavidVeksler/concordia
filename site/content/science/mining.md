@@ -94,7 +94,7 @@ Fusing the loose grains reduces the dust hazard. A {% term "solar furnace" %} is
 
 The cargo is treated the same way. Loose dust never rides the mass driver. Regolith leaves the Moon fused into {% term "sintered regolith" %} billets, cast basalt and glass, so nothing sheds in flight or at the catcher. The pale billets in Ehricke's stores retain this fused form during storage and handling. {% basis "design" %}
 
-{% shot "sci-hull-cartridges" "Shielding cartridges of compacted regolith on the hull: Moon rock that left the surface as packaged, fused stock, not loose dust." %}
+{% shot "sci-hull-cartridges" "Slag tiles on the hull, with the regolith shielding behind them: Moon rock that left the surface as packaged, fused stock." %}
 
 {% deeper "The hauler and the haul, worked through" basis="design" %}
 These are the design figures for the bag hauler (facts section 11).
