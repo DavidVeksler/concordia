@@ -123,7 +123,7 @@ The final burn in the story trims an entry path that already meets the air. The 
 
 {% shot "sci-skyhook-release-cine" "The release at the lower tip: the spaceplane lets go and the strands fall away behind it. From here it is on a suborbital path." %}
 
-{% shots "sci-skyhook-release" "Twelve seconds after release, the dashed amber arc is the family's path, falling away from the tether's lower end toward the atmosphere." "sci-skyhook-ignition" "The entry trim burn 40 seconds after release: two plumes on a small white spaceplane over a dusk Earth. This is where the story ends." %}
+{% shots "sci-skyhook-release" "Three seconds after release: the spaceplane drifts clear of the terminal at the tether's lower end and falls away toward the atmosphere." "sci-skyhook-ignition" "The entry trim burn 40 seconds after release: two plumes on a small white spaceplane over a dusk Earth. This is where the story ends." %}
 
 ## What is not settled {#open}
 

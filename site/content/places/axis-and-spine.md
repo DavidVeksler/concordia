@@ -76,7 +76,7 @@ The bridge tube is 300 m between end walls, centred 45 m above the ground at 0.9
 
 ## Visit
 
-{% explore viewpoint="stationary-axis" %} {% explore viewpoint="spine-interior" %} {% explore viewpoint="spine-observation" %} {% explore viewpoint="express-interior" %} {% explore viewpoint="bridge-exterior" %} {% explore viewpoint="inter-rotor-gap" %}
+{% explore viewpoint="stationary-axis" %} {% explore viewpoint="spine-interior" %} {% explore viewpoint="spine-observation" %} {% explore viewpoint="express-interior" %} {% explore viewpoint="bridge-exterior" %} {% explore viewpoint="inter-rotor-gap" %} {% explore viewpoint="inter-rotor-bearing" %} {% explore viewpoint="inter-rotor-surface" %} {% explore viewpoint="inter-rotor-rim" %}
 
 ## Nearby
 

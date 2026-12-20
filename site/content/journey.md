@@ -70,7 +70,7 @@ The cabin rises and the neighborhood shrinks below the glass. A hundred metres u
 {% endchapter %}
 
 {% chapter "agriculture" %}
-Above the sky, a grow gallery fills the glass wall. Racks of lettuce, basil and kale stand in stacks twelve decks high, lit white and magenta, and a harvest gantry rolls along its rail. The air is the same air as the street, and the floor holds feet that now weigh 0.60 of their ground weight. Dinner for the neighborhood starts here, and it reaches the table the same day.
+Above the sky, a grow gallery fills the glass wall. Racks of lettuce, basil and kale stand in stacks twelve decks high, lit white with violet over the red leaf, and a harvest gantry rolls along its rail. The air is the same air as the street, and the floor holds feet that now weigh 0.60 of their ground weight. Dinner for the neighborhood starts here, and it reaches the table the same day.
 
 **The idea:** farms sit at partial gravity (0.60 g at 1,000 m), in the same pressurized air as the city.
 

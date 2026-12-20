@@ -616,17 +616,47 @@
       "id": "inter-rotor-gap",
       "name": "Inter-Rotor Service Gap",
       "group": "Ground to Axis",
-      "purpose": "Expose the vacuum gap, rotor ends, bearings, and service connections.",
+      "purpose": "Standing still in the vacuum between two turning pressure bulkheads, 1,432 m above the axial spine: stepped rings, numbered sectors and an inspection spot they pass through.",
       "location": "inside",
       "chapter": "axisTransfer",
       "learnMore": "/places/axis-and-spine/#bridges-and-the-gap",
       "map": "/map/#vp-inter-rotor-gap"
     },
     {
+      "id": "inter-rotor-bearing",
+      "name": "Inter-Rotor Gap: Seal and Sensors",
+      "group": "Ground to Axis",
+      "purpose": "Where Noordung turns round the fixed spine: ivory stationary carrier, sensor arms and lamps, 3 m of vacuum, then the dark collar and encoder track that turn with the bulkhead.",
+      "location": "inside",
+      "chapter": "axisTransfer",
+      "learnMore": "/places/axis-and-spine/#bridges-and-the-gap",
+      "map": "/map/#vp-inter-rotor-bearing"
+    },
+    {
+      "id": "inter-rotor-surface",
+      "name": "Inter-Rotor Gap: Bulkhead Passing",
+      "group": "Ground to Axis",
+      "purpose": "A stationary eye 30 m from Noordung's aft bulkhead at 1,880 m radius: panels, sector numbers and bands pass at 118 m/s and cross a 50 m spot of light.",
+      "location": "inside",
+      "chapter": "axisTransfer",
+      "learnMore": "/places/axis-and-spine/#bridges-and-the-gap",
+      "map": "/map/#vp-inter-rotor-surface"
+    },
+    {
+      "id": "inter-rotor-rim",
+      "name": "Inter-Rotor Gap: The Rim",
+      "group": "Ground to Axis",
+      "purpose": "Looking out at the stationary shell from 2,230 m: both rims pass its work lights at 157 m/s, with 20 m of vacuum between the rotor and the shell.",
+      "location": "inside",
+      "chapter": "axisTransfer",
+      "learnMore": "/places/axis-and-spine/#bridges-and-the-gap",
+      "map": "/map/#vp-inter-rotor-rim"
+    },
+    {
       "id": "bridge-exterior",
       "name": "Inter-Rotor Bridge 01, Outside",
       "group": "Ground to Axis",
-      "purpose": "The transit bridge between rotors 01 and 02 from its sunlit flank, 2,300 m from the axis: window bands and X bracing, the lenticular lower truss on the hull side, the mid-span telescope and the gimbal ends at the port collars.",
+      "purpose": "The transit bridge between rotors 01 and 02 from beside it in the vacuum, turning with it: window bands and X bracing, the lenticular lower truss on the hull side, the mid-span telescope and the gimbal ends, with the still shell sweeping past behind.",
       "location": "inside",
       "chapter": "axisTransfer",
       "learnMore": "/places/axis-and-spine/#bridges-and-the-gap",
@@ -787,6 +817,36 @@
       "chapter": "counterRotation",
       "learnMore": "/places/industrial-rotor/#how-it-works-in-brief",
       "map": "/map/#vp-momentum-ring-close"
+    },
+    {
+      "id": "momentum-ring-tangent",
+      "name": "Momentum Ring 4 · Running Past",
+      "group": "Infrastructure",
+      "purpose": "Standing still between two motor-generators, 20 m inside ring 4: the rim runs overhead at 5.3 m/s, its splices, magnet bands, balance weights and registration mark passing through the fixed housing.",
+      "location": "inside",
+      "chapter": "counterRotation",
+      "learnMore": "/places/industrial-rotor/#how-it-works-in-brief",
+      "map": "/map/#vp-momentum-ring-tangent"
+    },
+    {
+      "id": "ehricke-bearing-close",
+      "name": "Ehricke Hub Bearing · Close",
+      "group": "Infrastructure",
+      "purpose": "Where Ehricke turns on the fixed axis: sixteen magnet modules with their cores, terminals and coolant, the vacuum gap, and the dark reaction ring and spoke roots that move past them at 9 m/s.",
+      "location": "inside",
+      "chapter": "counterRotation",
+      "learnMore": "/places/industrial-rotor/#how-it-works-in-brief",
+      "map": "/map/#vp-ehricke-bearing-close"
+    },
+    {
+      "id": "bearing-spine-interface",
+      "name": "Bearing Saddle on the Spine",
+      "group": "Infrastructure",
+      "purpose": "The stationary side of the hub bearing: braced struts carry its load to two saddles round the axial spine, with power, coolant and data leaving along the spine gallery.",
+      "location": "inside",
+      "chapter": "counterRotation",
+      "learnMore": "/places/industrial-rotor/#how-it-works-in-brief",
+      "map": "/map/#vp-bearing-spine-interface"
     },
     {
       "id": "industrial-rotor-wide",
@@ -1404,7 +1464,7 @@
       "id": "exterior-port-frame",
       "name": "Open Port Frame",
       "group": "Exterior",
-      "purpose": "Look at the open port from 6 km off the axis: the port frame (spokes, mid and inner pier rings), the coaxial port, the piers and the cage running back toward the yard (docs/specs/forward-port-spec.md).",
+      "purpose": "Look into the open port from 1.8 km ahead of it, at a date when the Sun stands ahead of the station: the spokes and inner ring, the coaxial port and piers, and the sunlit end of the rotors behind the cage (docs/specs/forward-port-spec.md).",
       "location": "space",
       "chapter": "exterior",
       "learnMore": "/places/spaceport/#what-you-see",
@@ -1476,7 +1536,7 @@
       "id": "radiator-field",
       "name": "Radiator Field",
       "group": "Exterior",
-      "purpose": "Show a radiator bank from the hull side: pylons, spine, ribs, panel backs, headers, and habitat scale.",
+      "purpose": "Show a radiator bank from above its sunlit face: panels, ribs, both pylons, the hull and rotor belt below, and the industrial bay beyond.",
       "location": "space",
       "chapter": "exterior",
       "learnMore": "/places/exterior/#radiators-dishes-and-arrays",
@@ -1495,6 +1555,14 @@
       "name": "Radiator Spine and Hinge",
       "group": "Exterior",
       "purpose": "Close view under a radiator bank: spine truss, hinge housing, supply and return headers, ribs and panel backs with edge headers and valves.",
+      "location": "space",
+      "chapter": "exterior"
+    },
+    {
+      "id": "radiator-panels-close",
+      "name": "Radiator Panels",
+      "group": "Exterior",
+      "purpose": "Close over the sunlit face of a radiator bank: corrugated panels, ribs and edge headers. The undersides never see the Sun (radiator-spine-detail).",
       "location": "space",
       "chapter": "exterior"
     },
@@ -1658,7 +1726,7 @@
       "id": "sat-depot-dock",
       "name": "Volatiles Depot — Tug Port",
       "group": "Exterior",
-      "purpose": "V1 from 180 m off the +Z keel end: a tug-port collar on the keel side, a white water tank under the shade with the work-light pools on it, the gold mesh dish and a PV wing.",
+      "purpose": "V1 from 240 m off its flank: the gold mesh dish and the yellow tug-port collar in full sunlight, the spherical tanks in the dark behind them, the edge of the sunshade and a PV wing.",
       "location": "space",
       "chapter": "exterior"
     },

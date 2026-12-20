@@ -279,8 +279,26 @@
   {
     "viewpoint": "inter-rotor-gap",
     "title": "The gap between rotors",
-    "blurb": "A 300 m vacuum gap separates the rotors. Rotor ends, bearings and service connections are all exposed here.",
+    "blurb": "Two pressure bulkheads turn past you across 300 m of vacuum, with the still spine between them.",
     "shot": "sc-inter-rotor-gap"
+  },
+  {
+    "viewpoint": "inter-rotor-bearing",
+    "title": "Where a rotor meets the spine",
+    "blurb": "The still spine and the turning bulkhead never touch. Sensor arms read an encoder track across 3 m of vacuum.",
+    "shot": "sc-inter-rotor-bearing"
+  },
+  {
+    "viewpoint": "inter-rotor-surface",
+    "title": "A bulkhead passing at 118 m/s",
+    "blurb": "Hold still 30 m from a pressure bulkhead while its panels and sector numbers cross a 50 m spot of light.",
+    "shot": "sc-inter-rotor-surface"
+  },
+  {
+    "viewpoint": "inter-rotor-rim",
+    "title": "The rim of two rotors",
+    "blurb": "Both rims pass the work lights of the stationary shell at 157 m/s, with 20 m of vacuum between them.",
+    "shot": "sc-inter-rotor-rim"
   },
   {
     "viewpoint": "bridge-exterior",
@@ -349,6 +367,24 @@
     "title": "Momentum ring close up",
     "blurb": "Under ring 2: containment housing, motor-generator stators, bearing stacks and coolant loops, with the rim turning in the open side.",
     "shot": "sc-momentum-ring-close"
+  },
+  {
+    "viewpoint": "momentum-ring-tangent",
+    "title": "Momentum ring running past",
+    "blurb": "Standing still inside ring 4: the rim runs overhead at 5.3 m/s, its splices, magnet bands and balance weights passing through the fixed housing.",
+    "shot": "sc-momentum-ring-tangent"
+  },
+  {
+    "viewpoint": "ehricke-bearing-close",
+    "title": "The industrial hub bearing",
+    "blurb": "Sixteen magnet modules hold the industrial rotor on the fixed axis. The dark ring and the spoke roots move past them across a gap of vacuum.",
+    "shot": "sc-ehricke-bearing-close"
+  },
+  {
+    "viewpoint": "bearing-spine-interface",
+    "title": "The bearing saddle on the spine",
+    "blurb": "Braced struts carry the bearing load to two saddles round the axial spine. Power, coolant and data leave along the spine gallery.",
+    "shot": "sc-bearing-spine-interface"
   },
   {
     "viewpoint": "industrial-rotor-wide",
@@ -537,7 +573,7 @@
   {
     "viewpoint": "exterior-port-frame",
     "title": "The open port",
-    "blurb": "The port frame from 6 km off axis: spokes, pier rings, the lounge wheels on the axis and the cage running back toward the yard.",
+    "blurb": "The port frame from just ahead of the station: spokes, pier rings, the lounge wheels on the axis and the cage running back toward the sunlit rotors.",
     "shot": "sc-exterior-port-frame"
   },
   {

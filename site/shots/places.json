@@ -164,7 +164,7 @@
   {
     "id": "pl-bridge-exterior",
     "viewpoint": "bridge-exterior",
-    "alt": "A transit bridge between two rotors, with window bands, X bracing and a lenticular lower truss, seen from its sunlit flank.",
+    "alt": "A transit bridge between two rotors, with window bands, X bracing and a lenticular lower truss, seen from beside it in the gap.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -326,7 +326,7 @@
   {
     "id": "pl-exterior-radiators",
     "viewpoint": "radiator-field",
-    "alt": "A bank of radiator panels on pylons and a spine, seen from the hull side against the scale of the habitat.",
+    "alt": "A bank of dark radiator panels on two lattice pylons above the sunlit hull, with the open industrial bay beyond.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,

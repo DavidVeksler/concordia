@@ -54,7 +54,7 @@ The {% term "Stefan-Boltzmann law" %} determines the required area. Emitted powe
 
 Radiators run at 380 to 500 K. Heat from homes and farms is low-grade, so heat pumps lift it to a higher temperature before it is rejected, which shrinks the field. The panels turn slowly to keep their edges toward the Sun.
 
-{% shot "sci-radiator-spine" "Under a radiator bank: headers on the panel backs carry hot fluid out from the hubs, and the panels give the heat away as infrared. At 450 K one face sheds about 2.1 kW per square metre." %}
+{% shot "sci-radiator-spine" "Over a radiator bank: headers under the panels carry hot fluid out from the hubs, and the panels give the heat away as infrared. At 450 K one face sheds about 2.1 kW per square metre." %}
 
 {% explore viewpoint="radiator-field" overlay="thermal" label="Radiator bank, thermal overlay" %} {% explore viewpoint="sat-power-flagship" %} {% explore viewpoint="aft-power-landing" overlay="electrical" label="Power landing, electrical overlay" %}
 

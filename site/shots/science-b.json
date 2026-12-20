@@ -103,7 +103,7 @@
   {
     "id": "sci-bridge",
     "viewpoint": "bridge-exterior",
-    "alt": "The transit bridge between two same-spin rotors seen from its sunlit flank, with window bands and X bracing across the gap.",
+    "alt": "The transit bridge between two same-spin rotors seen from beside it, with window bands and X bracing across the gap.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -229,7 +229,7 @@
   {
     "id": "sci-depot-dock",
     "viewpoint": "sat-depot-dock",
-    "alt": "A volatiles depot in free flight: spherical tanks, a tug-port collar and a gold dish antenna against black space.",
+    "alt": "A volatiles depot in space: a gold dish and tug-port collar in sunlight, with large spherical tanks in shadow behind.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -255,8 +255,8 @@
   },
   {
     "id": "sci-radiator-spine",
-    "viewpoint": "radiator-spine-detail",
-    "alt": "Close under a radiator bank: a truss spine and hinge with parallel headers running across the dark panel backs.",
+    "viewpoint": "radiator-panels-close",
+    "alt": "Close over a radiator bank: rows of dark corrugated panels divided by pale ribs, running away against black space.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -341,7 +341,7 @@
   {
     "id": "sci-safe-interface",
     "viewpoint": "inter-rotor-gap",
-    "alt": "Looking along the gap between two rotors: ringed end wall on the left, dark wall on the right and the spine tube crossing between.",
+    "alt": "Looking along the gap between two rotors: a ringed, panelled bulkhead on each side and the spine tube crossing between.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,

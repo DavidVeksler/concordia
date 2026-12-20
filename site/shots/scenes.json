@@ -290,7 +290,34 @@
   {
     "id": "sc-inter-rotor-gap",
     "viewpoint": "inter-rotor-gap",
-    "alt": "A vacuum gap between two huge rotor ends with bearings, service frames and connections visible.",
+    "alt": "Two immense panelled bulkheads with stepped rings facing each other across a gap, the spine crossing between them.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-inter-rotor-bearing",
+    "viewpoint": "inter-rotor-bearing",
+    "alt": "Ivory ring of instruments on the fixed spine, a sensor arm reaching toward a dark barcode-like track on the turning bulkhead collar.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-inter-rotor-surface",
+    "viewpoint": "inter-rotor-surface",
+    "alt": "Grey panelled bulkhead filling the view with a bright round spot of light on it, the shell lamps receding behind.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-inter-rotor-rim",
+    "viewpoint": "inter-rotor-rim",
+    "alt": "Two curved rotor rims with amber hazard edges below a dark stationary shell carrying frames, rails and lamps.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -390,6 +417,33 @@
     "id": "sc-momentum-ring-close",
     "viewpoint": "momentum-ring-close",
     "alt": "The underside of a massive spinning ring in its housing, with stators, bearings and coolant pipes.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-momentum-ring-tangent",
+    "viewpoint": "momentum-ring-tangent",
+    "alt": "Inside a huge curved housing, a dark segmented rim with coloured marks runs overhead between magnet coils and pipes.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-ehricke-bearing-close",
+    "viewpoint": "ehricke-bearing-close",
+    "alt": "A ring of bearing modules with covers, coils and coolant pipes faces a dark machined ring that carries huge truss spokes.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-bearing-spine-interface",
+    "viewpoint": "bearing-spine-interface",
+    "alt": "Grey trusses meet a bolted collar round a white cylindrical spine, with orange, blue and red lines running along it.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -641,7 +695,7 @@
   {
     "id": "sc-exterior-port-frame",
     "viewpoint": "exterior-port-frame",
-    "alt": "A huge circular port frame with spokes, pier rings and a terminal structure at its centre.",
+    "alt": "Looking into the open port: long lattice spokes and rings, the white port on its axis and the sunlit hull end behind.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -677,7 +731,7 @@
   {
     "id": "sc-radiator-field",
     "viewpoint": "radiator-field",
-    "alt": "A field of huge flat radiator panels on pylons above the hull, with the habitat scale visible below.",
+    "alt": "A bank of dark radiator panels on two lattice pylons above the sunlit hull, with the open industrial bay beyond.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -776,7 +830,7 @@
   {
     "id": "sc-aft-thruster-ring",
     "viewpoint": "aft-thruster-ring",
-    "alt": "The dark rim of the aft face close up, with a gold band, heavy ribs and a thruster pod in shadow.",
+    "alt": "A thruster pod on the sunlit rim of the aft face, with heavy ribs and bands of pale and brown tiles.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -794,7 +848,7 @@
   {
     "id": "sc-aft-observatory-interior",
     "viewpoint": "aft-observatory-interior",
-    "alt": "Inside the aft observatory, looking aft through the pole window past the grab pole and the cocoons.",
+    "alt": "Inside the aft observatory: the round spoked pole window with sunlight on its teal glass, and sleeping cocoons around it.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
