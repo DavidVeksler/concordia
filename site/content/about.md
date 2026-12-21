@@ -5,7 +5,7 @@ description: Concordia is a speculative design built as an interactive simulatio
 lead: Concordia is a speculative design, built as an interactive simulation. The physics is real, the numbers come from the station's engineering specification, and the 2045 history is fiction.
 nav: station
 order: 98
-updated: 2026-11-15
+updated: 2026-12-21
 related:
   - /guide/
   - /glossary/
@@ -115,6 +115,8 @@ On a touch-only device a lean mode starts on its own. It caps textures at 1024 p
 ### How it is measured, and what did not work
 
 Every check runs on a real graphics card; the test harness refuses software rendering. A sweep times all 107 viewpoints, and each optimization ships behind a URL switch so its before and after can be compared on the same machine. Plenty of ideas failed that test and were dropped: redrawing shadows every other frame (geometry slid out of its shadow), splitting the sky hardware into spatial tiles (draws rose from 422 to 658), simplifying sky frame meshes (0.9 percent fewer triangles, a bigger file), and holding the frame while a jump compiles (the jump got slower).
+
+The rendering lessons, including the lighting, glass, Blender export and shader fixes behind these scenes, are collected in the [field guide to photorealism in Blender and Three.js](https://cheatsheets.davidveksler.com/photorealism-blender-threejs.html). It also has a brief you can hand to a coding agent.
 
 ## What is simplified for display and interaction {#styled}
 
