@@ -420,7 +420,7 @@
     "overlay": null,
     "ui": "clean",
     "settleMs": 8000,
-    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page; settle covers the eva-hero.glb load"
+    "note": "atlas thumbnail only (site/data/atlas-thumbs.json), not placed on a page; settle covers the cutter-suit.glb load"
   },
   {
     "id": "th-spaceport-freighter-access",

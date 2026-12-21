@@ -26,7 +26,7 @@ const walk = (dir, pred, out = []) => {
 const readJson = (f) => JSON.parse(readFileSync(f, 'utf8'));
 const config = readJson(join(root, 'site', 'site.config.json'));
 const sim = readJson(join(root, 'site', 'data', 'sim-index.json'));
-const viewpoints = new Set(sim.viewpoints.map((v) => v.id));
+const viewpoints = new Set([...sim.viewpoints, ...(sim.anchoredViewpoints ?? [])].map((v) => v.id));
 const chapters = new Set(sim.chapters.map((c) => c.key));
 const overlays = new Set(sim.overlays.map((o) => o.slug));
 
