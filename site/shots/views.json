@@ -528,7 +528,7 @@
     "overlay": null,
     "ui": "clean",
     "settleMs": 12000,
-    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+    "note": "placed on /games/#tug; also a loading-screen picture (site/data/atlas-thumbs.json stills)"
   },
   {
     "id": "th-building-compact-house",
@@ -726,7 +726,7 @@
     "overlay": null,
     "ui": "clean",
     "settleMs": 12000,
-    "note": "loading-screen picture only (site/data/atlas-thumbs.json stills), not placed on a page"
+    "note": "placed on /games/#tug; also a loading-screen picture (site/data/atlas-thumbs.json stills)"
   },
   {
     "id": "th-shuttle-boarding",

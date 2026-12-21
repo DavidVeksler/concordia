@@ -28,7 +28,6 @@
   },
   "places/megaframe-city.md": {
    "241": "docs/27_end_walls.md, upper wall viaduct",
-   "246": "docs/specs/terrace-runway-spec.md",
    "316": "FIELD in src/icarus/layout.ts, x -128 to 188 m"
   },
   "places/shipyard.md": {

@@ -109,7 +109,7 @@ The sense of speed comes from what is close. At 73 m/s the hull 500 m below swee
 
 ## Fly it
 
-In the simulation the racer sits on its dock. Open {% explore viewpoint="racer-pit" label="the racer dock" %}, or from anywhere in Space mode press B and then 1: the camera is carried to the dock and the launch begins. The default race is the sprint.
+In the simulation the racer sits on its dock. Open {% explore viewpoint="racer-pit" label="the racer dock" %}, or from anywhere in Space mode press B and then 3: the camera is carried to the dock and the launch begins. The default race is the sprint.
 
 - **Mouse** points the nose. **W** burns along it, **S** brakes. **A**, **D**, **Space** and **C** slide on the thrusters, **Q** and **E** roll.
 - **X** is the space brake: the craft turns round and burns until it is at rest.
