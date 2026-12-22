@@ -88,5 +88,47 @@
     "static": true,
     "alt": "The view from the utility tug's open seat: two ducted fans either side of a small lit instrument panel, with the curving city ahead.",
     "note": "for /games/: gameplay capture by scripts/site/capture-games.mjs (vehicle HUD on, no panels or notices), converted with scripts/site/convert-shots.py"
+  },
+  {
+    "id": "vh-pedalGlider",
+    "static": true,
+    "alt": "The pedal glider on the hangar turntable, a very long thin wing over a small clear pod, with an orange fin.",
+    "note": "for /games/#more-vehicles and the Places menu: scripts/site/vehicle-cards.mjs, converted with scripts/site/convert-shots.py --prefix vh-"
+  },
+  {
+    "id": "vh-balloon",
+    "static": true,
+    "alt": "A cream hot-air balloon with a wide orange band and a small basket on the hangar turntable.",
+    "note": "for /games/#more-vehicles and the Places menu: scripts/site/vehicle-cards.mjs, converted with scripts/site/convert-shots.py --prefix vh-"
+  },
+  {
+    "id": "vh-quadcopter",
+    "static": true,
+    "alt": "The cream quadcopter air taxi on the hangar turntable, four rotors on long dark arms around a rounded cabin.",
+    "note": "for /games/#more-vehicles and the Places menu: scripts/site/vehicle-cards.mjs, converted with scripts/site/convert-shots.py --prefix vh-"
+  },
+  {
+    "id": "vh-sailboat",
+    "static": true,
+    "alt": "The Kestrel dinghy on the hangar turntable, one sailor under a cream sail with orange and teal stripes.",
+    "note": "for /games/#more-vehicles and the Places menu: scripts/site/vehicle-cards.mjs, converted with scripts/site/convert-shots.py --prefix vh-"
+  },
+  {
+    "id": "vh-cutter",
+    "static": true,
+    "alt": "The response cutter Lantern on the hangar turntable, a long white ship with orange bands and gold tanks.",
+    "note": "for /games/#more-vehicles and the Places menu: scripts/site/vehicle-cards.mjs, converted with scripts/site/convert-shots.py --prefix vh-"
+  },
+  {
+    "id": "vh-freighter",
+    "static": true,
+    "alt": "The lunar freighter on the hangar turntable, a long open truss stacked with containers, four engines and solar panels.",
+    "note": "for /games/#more-vehicles and the Places menu: scripts/site/vehicle-cards.mjs, converted with scripts/site/convert-shots.py --prefix vh-"
+  },
+  {
+    "id": "vh-courier",
+    "static": true,
+    "alt": "The courier Dunlin on the hangar turntable, a stubby cream capsule with a docking collar at its nose.",
+    "note": "for /games/#more-vehicles and the Places menu: scripts/site/vehicle-cards.mjs, converted with scripts/site/convert-shots.py --prefix vh-"
   }
 ]

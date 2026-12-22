@@ -18,9 +18,9 @@ related:
   - /places/spaceport/
 ---
 
-## Five ways to move through Concordia {#vehicles}
+## Ways to move through Concordia {#vehicles}
 
-<nav class="games-index" aria-label="Vehicles"><a href="#tug">Utility tug</a><a href="#glider">Glider</a><a href="#racer">Rocket racer</a><a href="#shuttle">Concordia shuttle</a><a href="#roadster">Roadster</a><a href="#controls">Controls</a></nav>
+<nav class="games-index" aria-label="Vehicles"><a href="#tug">Utility tug</a><a href="#glider">Glider</a><a href="#racer">Rocket racer</a><a href="#shuttle">Concordia shuttle</a><a href="#roadster">Roadster</a><a href="#more-vehicles">More vehicles</a><a href="#controls">Controls</a></nav>
 
 <p class="game-actions"><a class="btn btn--primary btn--lg" href="/explore/?mode=explore&viewpoint=residential-street&garage=open">Open the vehicle hangar · 3D</a></p>
 
@@ -123,6 +123,21 @@ What to try:
 <p class="game-actions"><a class="btn btn--primary" href="/explore/?mode=explore&roadster=drive">Take the Roadster out · 3D</a><a class="btn" href="/science/driving/">Why speed changes your weight</a></p>
 
 Four bays hold two cars each, on the hero street, at Brook Park and on two points of the ring arterials, and more are parked along the streets. Walk up to one and press G to get in; G again when nearly stopped gets you out. From anywhere, B opens the vehicle hangar and 1 puts you in the nearest car.
+
+## More vehicles {#more-vehicles}
+
+Eight more to fly and sail. The quadcopter, Lantern, freighter and courier open in the vehicle hangar, ready to launch; the other four links go straight to the vehicle.
+
+{% cards %}
+/explore/?viewpoint=pedal-glider-lake | Pedal glider | A 34 m wing driven by the pilot's legs, low over the lake off South Shore Beach. | vh-pedalGlider
+/explore/?viewpoint=icarus-glider | Swift | A personal wing for Icarus Hall, where you weigh 0.16 g and land on the green. | sc-icarus-glider
+/explore/?mode=explore&balloon=fly | Hot-air balloon | Burn to climb, then pick the height where the wind goes your way. | vh-balloon
+/explore/?mode=explore&viewpoint=residential-street&garage=quadcopter | Quadcopter | A four-rotor air taxi that takes off straight up from the terrace helipad. | vh-quadcopter
+/explore/?viewpoint=sailboat-lake | Kestrel sailboat | A 4.2 m single-handed dinghy on the lake, in a ten-knot breeze. | vh-sailboat
+/explore/?mode=explore&viewpoint=residential-street&garage=cutter | CC-01 Lantern | The Guard's 94 m response cutter, on six main engines from berth G1. | vh-cutter
+/explore/?mode=explore&viewpoint=residential-street&garage=freighter | Lunar freighter | A 260 m cargo ship. Release the clamps at Pier P1 and drop clear. | vh-freighter
+/explore/?mode=explore&viewpoint=residential-street&garage=courier | Courier Dunlin | A 12.6 m station courier. Back out of port S1 on thrusters, then light the engine. | vh-courier
+{% endcards %}
 
 ## Six toys {#toys}
 
