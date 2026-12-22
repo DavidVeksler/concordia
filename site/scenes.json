@@ -36,13 +36,6 @@
     "shot": "sc-brook-falls"
   },
   {
-    "viewpoint": "district-skyline",
-    "duplicateOf": "groundside-park",
-    "title": "District skyline",
-    "blurb": "Crowned towers, spires and one signature landmark seen from a park lawn 1.1 km away. Every skyline here is a cluster of landmarks set against the curve of the world.",
-    "shot": "sc-district-skyline"
-  },
-  {
     "viewpoint": "rotor2-civic-street",
     "title": "A civic street in Noordung",
     "blurb": "A paved street in Noordung (Rotor 2) with a stately civic frontage on one side and a green square ahead. Beyond the square a tower district climbs the curve of the rotor. The generator that drew Tsiolkovsky drew a different city here, from its own seed.",
@@ -145,13 +138,6 @@
     "shot": "sc-icarus-hall"
   },
   {
-    "viewpoint": "icarus-launch-deck",
-    "duplicateOf": "icarus-hall",
-    "title": "Icarus Hall launch deck",
-    "blurb": "Terrace 25, where the Swift pilots start. Eleven metres of run, then the lip. Step onto the strip and press G to take a wing yourself.",
-    "shot": "sc-icarus-launch-deck"
-  },
-  {
     "viewpoint": "icarus-flight-school",
     "title": "Icarus Hall flight school",
     "blurb": "First lessons hang from a frame over a mat. Students learn to steer by moving their weight, and the board shows how the hall turns and what they weigh in it.",
@@ -198,13 +184,6 @@
     "title": "Above and below the sky",
     "blurb": "The edge of the artificial sky, 398 m up beside the end wall of Noordung (Rotor 2). The city's parks and towers lie below it. Above it are the machinery on its back, the megaframe piers and the upper city.",
     "shot": "sc-end-wall-sky-edge"
-  },
-  {
-    "viewpoint": "end-wall-axis",
-    "duplicateOf": "low-g-atrium",
-    "title": "Upper end wall from the axis side",
-    "blurb": "The upper end wall seen from about 2,150 m, at 0.14 g. Concentric ledge rings carry low-gravity halls, vaults and gardens, and the ribs thin toward the bore.",
-    "shot": "sc-end-wall-axis"
   },
   {
     "viewpoint": "axis-station-plaza",
@@ -445,13 +424,6 @@
     "shot": "sc-metro-viaduct-street"
   },
   {
-    "viewpoint": "metro-lift-arbor",
-    "duplicateOf": "residential-street",
-    "title": "Metro lift tower",
-    "blurb": "A glass lift tower at the Arbor crossing, with a street door and canopy at the foot and a shaft rising 46 m to the platform deck.",
-    "shot": "sc-metro-lift-arbor"
-  },
-  {
     "viewpoint": "spaceport-arrival",
     "title": "Train arrival",
     "blurb": "The axial express at its port berth: lit cars beside the platform, and a hatch at the middle car that leads down to the spaceport shuttle.",
@@ -549,20 +521,6 @@
     "title": "Inside the shuttle",
     "blurb": "The lounge and cabin of the shuttle in bay 1, with berths for the five-day trip over the couches.",
     "shot": "sc-shuttle-bay-interior"
-  },
-  {
-    "viewpoint": "shuttle-bay-2-interior",
-    "duplicateOf": "shuttle-bay-interior",
-    "title": "Inside the shuttle, bay 2",
-    "blurb": "The cabin of the shuttle in bay 2, the same layout as bay 1, empty between flights.",
-    "shot": "sc-shuttle-bay-2-interior"
-  },
-  {
-    "viewpoint": "shuttle-bay-3-interior",
-    "duplicateOf": "shuttle-bay-interior",
-    "title": "Inside the shuttle, bay 3",
-    "blurb": "The cabin of the shuttle in bay 3, the same layout as bay 1, empty between flights.",
-    "shot": "sc-shuttle-bay-3-interior"
   },
   {
     "viewpoint": "complete-habitat",
@@ -681,13 +639,6 @@
     "vehicle": true
   },
   {
-    "viewpoint": "compute-depot",
-    "duplicateOf": "compute-cargo-tug",
-    "title": "The service depot",
-    "blurb": "Raft R01's crew-tended depot: a small pressurised shop with the cartridge store and a tug berth, on its own solar wings.",
-    "shot": "dc-depot"
-  },
-  {
     "viewpoint": "compute-pod-cutaway",
     "title": "Inside a pod",
     "blurb": "Pod 2-04 drawn cut open: the regolith shield, the enclosure, power and optical units, coolant manifolds and 208 cartridges, two of them drawn out.",
@@ -722,13 +673,6 @@
     "title": "Reactor mast",
     "blurb": "A black-start fission reactor on its 800 m mast behind a shadow shield, with radiator petals edge-on to the Sun.",
     "shot": "sc-aft-reactor-mast"
-  },
-  {
-    "viewpoint": "aft-thruster-ring",
-    "duplicateOf": "aft-power-landing",
-    "title": "Thruster ring",
-    "blurb": "Twelve Whipple-shielded thruster pods, canted outward, ring the aft face. They help keep the station on its orbit.",
-    "shot": "sc-aft-thruster-ring"
   },
   {
     "viewpoint": "aft-observatory-exterior",
@@ -771,13 +715,6 @@
     "title": "A tram stop at first light",
     "blurb": "Beacon Way in Tsiolkovsky at 06:54. The streets are washed overnight, so the paving is still wet and carries the low sun back up the tracks.",
     "shot": "sc-tram-stop-first-light"
-  },
-  {
-    "viewpoint": "street-first-light",
-    "duplicateOf": "residential-street",
-    "title": "A residential street at first light",
-    "blurb": "The street by the family home at 06:54. Front gardens and cherry trees stand mirrored in the paving, which is washed each night and dries within about an hour of sunrise.",
-    "shot": "sc-street-first-light"
   },
   {
     "viewpoint": "lake-path-first-light",

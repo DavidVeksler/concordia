@@ -99,7 +99,7 @@ Gravity at height h above the ground is g = 1 − h / 2,500 m.
 
 ## Visit
 
-{% explore viewpoint="megaframe-base" %} {% explore viewpoint="mid-gravity-megaframe" %} {% explore viewpoint="end-wall-upper-terrace" %} {% explore viewpoint="end-wall-foot" %} {% explore viewpoint="end-wall-terrace" %} {% explore viewpoint="end-wall-axis" %}
+{% explore viewpoint="megaframe-base" %} {% explore viewpoint="mid-gravity-megaframe" %} {% explore viewpoint="end-wall-upper-terrace" %} {% explore viewpoint="end-wall-foot" %} {% explore viewpoint="end-wall-terrace" %} {% explore viewpoint="low-g-atrium" %}
 
 ## Nearby
 

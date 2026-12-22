@@ -855,15 +855,6 @@
     "note": "scene atlas, station map pin; interior restage"
   },
   {
-    "id": "sc-street-first-light",
-    "viewpoint": "street-first-light",
-    "alt": "A residential street at sunrise, with cherry trees and front gardens mirrored in wet paving.",
-    "overlay": null,
-    "ui": "clean",
-    "settleMs": 4000,
-    "note": "scene atlas, station map pin; interior restage"
-  },
-  {
     "id": "sc-lake-path-first-light",
     "viewpoint": "lake-path-first-light",
     "alt": "Blossom trees over a wet lakeside path at sunrise, with gold mist behind them.",

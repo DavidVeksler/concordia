@@ -224,8 +224,7 @@ Yes. The simulation draws the whole field: 140 platforms in 14 rafts, 60 to 115 
 | 20 m | {% explore viewpoint="compute-optical-terminal" label="A laser terminal" %} | platform-to-platform optical link |
 | 400 m | {% explore viewpoint="compute-downlink" label="The downlink" %} | the downlink between its solar wings |
 | 80 m | {% explore viewpoint="compute-downlink-front" label="Its telescopes" %} | sixteen telescopes aimed at Earth |
-| 30 m | {% explore viewpoint="compute-cargo-tug" label="The cartridge tug" %} | chip cartridges on their way to a cluster |
-| 80 m | {% explore viewpoint="compute-depot" label="The service depot" %} | the crew-tended shop that stores the cartridges |
+| 30 m | {% explore viewpoint="compute-cargo-tug" label="The cartridge tug" %} | chip cartridges on their way to a cluster from the crew-tended depot that stores them |
 
 In the simulation, `T` steps through the labelled pieces nearest you and the card's **Go there** flies to the one you pick.
 

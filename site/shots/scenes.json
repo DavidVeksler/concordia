@@ -55,15 +55,6 @@
     "note": "scene atlas, station map pin"
   },
   {
-    "id": "sc-district-skyline",
-    "viewpoint": "district-skyline",
-    "alt": "A park lawn at first light with mist under blossom trees, a pale arcaded hall and towers climbing the curve behind.",
-    "overlay": null,
-    "ui": "clean",
-    "settleMs": 4000,
-    "note": "scene atlas"
-  },
-  {
     "id": "sc-megaframe-base",
     "viewpoint": "megaframe-base",
     "alt": "Megaframe piers rising past clouds toward the sky, seen from beside the foot of one of them.",
@@ -85,15 +76,6 @@
     "id": "sc-icarus-hall",
     "viewpoint": "icarus-hall",
     "alt": "A wide glass hall with white arches seen from a launch deck, a pilot under a hang glider on the left and a long green landing field below.",
-    "overlay": null,
-    "ui": "clean",
-    "settleMs": 6000,
-    "note": "scene atlas"
-  },
-  {
-    "id": "sc-icarus-launch-deck",
-    "viewpoint": "icarus-launch-deck",
-    "alt": "A pilot with a white and red hang glider running toward the edge of a bamboo deck in a glass hall.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 6000,
@@ -513,15 +495,6 @@
     "note": "scene atlas"
   },
   {
-    "id": "sc-metro-lift-arbor",
-    "viewpoint": "metro-lift-arbor",
-    "alt": "A glass lift tower with a canopy at the street door and a long shaft rising to a viaduct above.",
-    "overlay": null,
-    "ui": "clean",
-    "settleMs": 4000,
-    "note": "scene atlas"
-  },
-  {
     "id": "sc-passenger-terminal",
     "viewpoint": "passenger-terminal",
     "alt": "The gate hall in zero g: pick-up kiosks, service masts, strapped luggage and travellers on handlines under the shuttle tubes.",
@@ -651,24 +624,6 @@
     "id": "sc-shuttle-bay-interior",
     "viewpoint": "shuttle-bay-interior",
     "alt": "The lounge of the shuttle in its bay: cream panelling, small round tables, a route display and a doorway to the galley.",
-    "overlay": null,
-    "ui": "clean",
-    "settleMs": 4000,
-    "note": "scene atlas"
-  },
-  {
-    "id": "sc-shuttle-bay-2-interior",
-    "viewpoint": "shuttle-bay-2-interior",
-    "alt": "The lounge of the shuttle parked in bay 2: cream panelling, small round tables, a route display and a doorway to the galley.",
-    "overlay": null,
-    "ui": "clean",
-    "settleMs": 4000,
-    "note": "scene atlas"
-  },
-  {
-    "id": "sc-shuttle-bay-3-interior",
-    "viewpoint": "shuttle-bay-3-interior",
-    "alt": "The lounge of the shuttle parked in bay 3: cream panelling, small round tables, a route display and a doorway to the galley.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
@@ -822,15 +777,6 @@
     "id": "sc-aft-reactor-mast",
     "viewpoint": "aft-reactor-mast",
     "alt": "A tall mast carrying a reactor behind a shield, with thin radiator petals edge-on to the light.",
-    "overlay": null,
-    "ui": "clean",
-    "settleMs": 4000,
-    "note": "scene atlas"
-  },
-  {
-    "id": "sc-aft-thruster-ring",
-    "viewpoint": "aft-thruster-ring",
-    "alt": "A thruster pod on the sunlit rim of the aft face, with heavy ribs and bands of pale and brown tiles.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,

@@ -306,9 +306,7 @@
       "group": "Residential",
       "purpose": "The landmark skyline at eye height: a cluster of crowned towers, spires and a signature landmark seen from a park lawn 1.1 km away (docs/32 city landmarks; QA `city-landmarks:qa --mode capture`).",
       "location": "inside",
-      "chapter": "neighborhood",
-      "learnMore": "/places/arbor-quarter/#what-you-see",
-      "map": "/map/#vp-district-skyline"
+      "chapter": "neighborhood"
     },
     {
       "id": "civic-landmark",
@@ -352,9 +350,7 @@
       "group": "Upper Habitat",
       "purpose": "Behind the runway strip of Terrace 25. Pilots clip in, run 11 m and step off the lip. Press G on the strip to fly a Swift.",
       "location": "inside",
-      "chapter": "ascender",
-      "learnMore": "/places/megaframe-city/#icarus-hall",
-      "map": "/map/#vp-icarus-launch-deck"
+      "chapter": "ascender"
     },
     {
       "id": "icarus-flight-school",
@@ -485,9 +481,7 @@
       "group": "Upper Habitat",
       "purpose": "Look at the upper end wall of rotor 1 from about 2,150 m (0.14 g): concentric ledge rings with low-gravity halls, vaults and gardens, the ribs thinning toward the bore, the ground city and megaframe below.",
       "location": "inside",
-      "chapter": "ascender",
-      "learnMore": "/places/megaframe-city/#the-end-walls",
-      "map": "/map/#vp-end-wall-axis"
+      "chapter": "ascender"
     },
     {
       "id": "upper-city-fringe",
@@ -1345,26 +1339,6 @@
       "map": "/map/#vp-shuttle-bay-interior"
     },
     {
-      "id": "shuttle-bay-2-interior",
-      "name": "Shuttle Bay 2 — Inside the Cabin",
-      "group": "Spaceport",
-      "purpose": "The cabin of the shuttle parked in bay 2, identical to bay 1 and empty between flights.",
-      "location": "space",
-      "chapter": "launch",
-      "learnMore": "/science/getting-there/#the-launcher-first-leg-only",
-      "map": "/map/#vp-shuttle-bay-2-interior"
-    },
-    {
-      "id": "shuttle-bay-3-interior",
-      "name": "Shuttle Bay 3 — Inside the Cabin",
-      "group": "Spaceport",
-      "purpose": "The cabin of the shuttle parked in bay 3, identical to bay 1 and empty between flights.",
-      "location": "space",
-      "chapter": "launch",
-      "learnMore": "/science/getting-there/#the-launcher-first-leg-only",
-      "map": "/map/#vp-shuttle-bay-3-interior"
-    },
-    {
       "id": "exterior-hull-close",
       "name": "Exterior Hull — Close Inspection",
       "group": "Exterior",
@@ -1660,9 +1634,7 @@
       "group": "Infrastructure",
       "purpose": "The glass lift tower of the hero story at the Arbor crossing (docs/30 section 14): the street door and canopy, the shaft rising 46 m to the platform deck, the viaduct above.",
       "location": "inside",
-      "chapter": "neighborhood",
-      "learnMore": "/places/arbor-quarter/#how-it-works-in-brief",
-      "map": "/map/#vp-metro-lift-arbor"
+      "chapter": "neighborhood"
     },
     {
       "id": "underframe-entrance",
@@ -1858,9 +1830,7 @@
       "group": "Exterior",
       "purpose": "Raft R01's crew-tended service depot from 80 m: a small pressurised shop with the cartridge store and a tug berth, on its own solar wings.",
       "location": "space",
-      "chapter": "exterior",
-      "learnMore": "/research/data-centers-in-space/#counter-case",
-      "map": "/map/#vp-compute-depot"
+      "chapter": "exterior"
     },
     {
       "id": "compute-pod-cutaway",
@@ -1953,16 +1923,6 @@
       "chapter": "exterior",
       "learnMore": "/places/aft-works/#what-you-see",
       "map": "/map/#vp-aft-reactor-mast"
-    },
-    {
-      "id": "aft-thruster-ring",
-      "name": "Aft Works — Thruster Ring",
-      "group": "Exterior",
-      "purpose": "The twelve Whipple-shielded thruster pods canted outward on the face ring (docs/38).",
-      "location": "space",
-      "chapter": "exterior",
-      "learnMore": "/places/aft-works/#what-you-see",
-      "map": "/map/#vp-aft-thruster-ring"
     },
     {
       "id": "post-launch-home",
@@ -2336,9 +2296,7 @@
       "group": "Residential",
       "purpose": "The residential street near the family home at 06:54, front gardens and cherry trees mirrored in paving washed overnight.",
       "location": "inside",
-      "chapter": "neighborhood",
-      "learnMore": "/places/arbor-quarter/#what-you-see",
-      "map": "/map/#vp-street-first-light"
+      "chapter": "neighborhood"
     },
     {
       "id": "lake-path-first-light",

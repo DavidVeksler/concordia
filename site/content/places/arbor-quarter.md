@@ -48,7 +48,7 @@ The ring metro makes the effect of spin on apparent weight noticeable. It runs o
 
 {% shot "pl-arbor-metro" "The metro viaduct crossing an arterial street on its portals." %}
 
-{% explore viewpoint="metro-platform-arbor" %} {% explore viewpoint="metro-lift-arbor" %}
+{% explore viewpoint="metro-platform-arbor" %}
 
 ## Arbor Brook
 
@@ -106,7 +106,7 @@ The metro has two line types per rotor. The gold circumferential loop runs 5-car
 
 ## Visit
 
-{% explore viewpoint="residential-street" %} {% explore viewpoint="groundside-park" %} {% explore viewpoint="district-skyline" %} {% explore viewpoint="civic-landmark" %} {% explore viewpoint="metro-viaduct-street" %} {% explore viewpoint="axis-station-plaza" %}
+{% explore viewpoint="residential-street" %} {% explore viewpoint="groundside-park" %} {% explore viewpoint="civic-landmark" %} {% explore viewpoint="metro-viaduct-street" %} {% explore viewpoint="axis-station-plaza" %}
 
 ## Nearby
 

@@ -99,7 +99,7 @@ They are owners, the people who direct fleets of AI systems for them, their fami
 
 {% shot "st-district-skyline" "A district of Tsiolkovsky (Rotor 1). Open ground is the scarce thing here; the megaframe carries the city's density overhead." %}
 
-{% explore viewpoint="district-skyline" %}
+{% explore viewpoint="groundside-park" %}
 
 ## Charter and law
 

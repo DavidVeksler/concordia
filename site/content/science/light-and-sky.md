@@ -11,6 +11,7 @@ related:
   - /science/power-and-heat/
   - /places/ascenders-and-sky/
 banner: sc-residential-street
+stepIn: residential-street
 ---
 
 ## Why there are no windows

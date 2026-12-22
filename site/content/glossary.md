@@ -10,6 +10,7 @@ related:
   - /science/
   - /station/by-the-numbers/
 banner: sc-end-wall-axis
+stepIn: low-g-atrium
 ---
 
 ## Terms from A to Z

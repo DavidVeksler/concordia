@@ -76,7 +76,7 @@ Converter losses are about 1 percent of 40 GW, or 400 MW, rejected by two banks 
 
 ## Visit
 
-{% explore viewpoint="aft-end-far" %} {% explore viewpoint="aft-power-landing" %} {% explore viewpoint="aft-reactor-mast" %} {% explore viewpoint="aft-thruster-ring" %} {% explore viewpoint="aft-converter-hall" %} {% explore viewpoint="aft-bearing-gallery" %}
+{% explore viewpoint="aft-end-far" %} {% explore viewpoint="aft-power-landing" %} {% explore viewpoint="aft-reactor-mast" %} {% explore viewpoint="aft-converter-hall" %} {% explore viewpoint="aft-bearing-gallery" %}
 
 ## Nearby
 

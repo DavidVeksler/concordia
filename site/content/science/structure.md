@@ -79,7 +79,7 @@ The air pushes on one end of one rotor with about 2 trillion newtons, the weight
 
 {% shots "sci-st-end-wall" "The end wall of Tsiolkovsky (Rotor 1) from its foot, a cliff of terraces and lit viaducts curving up into the sky." "sc-end-wall-axis" "The same wall from 2,150 m on the axis side, where weight is 0.14 g: the terraces have become concentric ledge rings, with halls and gardens set into them." %}
 {% explore viewpoint="end-wall-foot" %}
-{% explore viewpoint="end-wall-axis" %}
+{% explore viewpoint="low-g-atrium" %}
 
 ## The end cap {#the-end-cap}
 

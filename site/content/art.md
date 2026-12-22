@@ -6,7 +6,7 @@ nav: art
 schema: CollectionPage
 updated: 2026-10-28
 related: [/places/, /scenes/, /about/]
-stepIn: district-skyline
+stepIn: groundside-park
 ---
 
 
