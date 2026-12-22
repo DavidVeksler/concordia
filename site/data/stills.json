@@ -38,6 +38,8 @@
  "gm-shuttle-arrays": "63a5eccfe8ca",
  "gm-shuttle-flight": "73b5a27a8700",
  "gm-shuttle-rail": "afc0a2477db3",
+ "gm-tug-city": "d9a5da55a558",
+ "gm-tug-cockpit": "70915105a0c0",
  "home-beach": "e153f7fbe771",
  "jr-agriculture": "0595bf1be2f5",
  "jr-ascender": "2829b24e755d",
@@ -390,10 +392,10 @@
  "th-underframe-root-vessel": "c901a47b3216",
  "th-underframe-transit": "af2f60bc8ebf",
  "th-underframe-utility": "2fee983a52c3",
- "th-utility-tug-dock": "ab3369894ccb",
- "th-utility-tug-skin-rail": "cb839a3915c7",
- "th-utility-tug-spine": "6ee0c04f6583",
- "th-utility-tug-upper": "ddb57648dd95",
+ "th-utility-tug-dock": "1f1ce946d8a5",
+ "th-utility-tug-skin-rail": "f56008364964",
+ "th-utility-tug-spine": "387e62c9f2e5",
+ "th-utility-tug-upper": "06fc9e1bf519",
  "vh-balloon": "fc079dfd8d04",
  "vh-courier": "2d58f5398810",
  "vh-cutter": "e5730f784651",
@@ -405,5 +407,5 @@
  "vh-roadster": "4a6fee188556",
  "vh-sailboat": "341c50a11559",
  "vh-shuttle": "25b36bdc0dae",
- "vh-utilityTug": "a716b69d4648"
+ "vh-utilityTug": "3570fdb83448"
 }

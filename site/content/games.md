@@ -20,7 +20,7 @@ related:
 
 ## Five ways to move through Concordia {#vehicles}
 
-<nav class="games-index" aria-label="Vehicles"><a href="#glider">Glider</a><a href="#racer">Rocket racer</a><a href="#shuttle">Concordia shuttle</a><a href="#roadster">Roadster</a><a href="#tug">Utility tug</a><a href="#controls">Controls</a></nav>
+<nav class="games-index" aria-label="Vehicles"><a href="#tug">Utility tug</a><a href="#glider">Glider</a><a href="#racer">Rocket racer</a><a href="#shuttle">Concordia shuttle</a><a href="#roadster">Roadster</a><a href="#controls">Controls</a></nav>
 
 <p class="game-actions"><a class="btn btn--primary btn--lg" href="/explore/?mode=explore&viewpoint=residential-street&garage=open">Open the vehicle hangar · 3D</a></p>
 
@@ -32,6 +32,26 @@ related:
 {% endfacts %}
 
 Each vehicle is a different lesson in the same physics. The glider flies in air that turns with the floor, so which way you point changes how much you weigh. The racer has no air at all, so every corner is paid for in propellant. The shuttle has the racer's physics at 56 times the mass, so it handles like a ship and plans its stops kilometres ahead. The utility tug goes where the weight runs out. The Roadster is the one that stays on the ground, and the spin still decides how much it weighs.
+
+## Fly the Utility Tug {#tug}
+
+{% shot "gm-tug-city" "The utility tug out over Tsiolkovsky, the first rotor: one open seat, four swivelling fans, and a city whose floor curves up ahead." %}
+
+Take the controls of a one-person aircraft inside a rotating space habitat. Fly through city streets, climb through the artificial sky, and watch gravity disappear as you approach the axis. Switch off flight assistance to experience the Coriolis effect firsthand, or venture into vacuum on nitrogen thrusters.
+
+<p class="game-actions"><a class="btn btn--primary btn--lg" href="/explore/?mode=explore&utilityTug=fly">Launch flight →</a></p>
+
+The link puts you in the seat on a pad 246 m up the end wall, ready to lift off: hold Space to rise and W to go. The tug weighs 250 kg with its pilot. Low down it tilts into its flight like a quadcopter; as weight falls away the cockpit stays level and the fans swing to push. {% basis "design" %} Hovering takes 75 kW at 1 g and drains the battery in about 12 minutes; at 0.1 g it takes 2.6 kW and lasts nearly four hours. {% basis "physics" %}
+
+{% shots "gm-tug-cockpit" "Y moves you into the seat, between the front fans." "th-utility-tug-upper" "The upper frame dock, 900 m above the city floor and above the artificial sky." %}
+
+What to try:
+
+- **Climb through the sky.** Press T and it flies itself up through one of the openings round the ascenders, on to inspection points on the structure and the hub dock, then home. Move to take control.
+- **Feel the spin.** Hold Shift to fly manually. Nothing cancels Coriolis then, so the tug drifts sideways as you climb or cross the rotor.
+- **Pull the parachute.** F opens it below the sky, with 60 m or more of clear fall.
+- **Leave the air.** At the hub dock, K locks you out into the gap between rotors, where the fans stop and nitrogen thrusters take over.
+- **Call it.** Anywhere there is air, B opens the vehicle hangar and 4 summons a tug: it flies in and lands beside you.
 
 ## Glider: flying inside a spinning city {#glider}
 
@@ -103,27 +123,6 @@ What to try:
 <p class="game-actions"><a class="btn btn--primary" href="/explore/?mode=explore&roadster=drive">Take the Roadster out · 3D</a><a class="btn" href="/science/driving/">Why speed changes your weight</a></p>
 
 Four bays hold two cars each, on the hero street, at Brook Park and on two points of the ring arterials, and more are parked along the streets. Walk up to one and press G to get in; G again when nearly stopped gets you out. From anywhere, B opens the vehicle hangar and 1 puts you in the nearest car.
-
-## Utility tug: from the ground to the axis {#tug}
-
-{% shot "th-utility-tug-dock" "The utility tug on its pad on rotor 1's terrace deck, 246 m up the end wall: one open seat between four ducted fans." %}
-
-The utility tug is a one-seat work flyer for the places trains and lifts do not reach: the structure above the sky and the air round the axis. It weighs 250 kg with its pilot and flies on four 0.9 m electric ducted fans that swivel. Low down it tilts into its flight like a quadcopter; as weight falls away the cockpit stays level and the fans swing to push. {% basis "design" %}
-
-Height is cheap for it. Hovering takes 75 kW at 1 g and drains the battery in about 12 minutes; at 0.1 g it takes 2.6 kW and lasts nearly four hours. {% basis "physics" %}
-
-{% shot "th-utility-tug-upper" "The upper frame dock, 900 m above the city floor and above the artificial sky." %}
-
-What to try:
-
-- **Climb through the sky.** Press T and it flies itself up through one of the openings round the ascenders, on to inspection points on the structure and the hub dock, then home. Touch a stick to take over.
-- **Feel the spin.** Hold Shift to fly manually. Nothing cancels Coriolis then, so the tug drifts sideways as you climb or cross the rotor.
-- **Pull the parachute.** F opens it below the sky, with 60 m or more of clear fall.
-- **Leave the air.** At the hub dock, K locks you out into the gap between rotors, where the fans are useless and nitrogen thrusters take over.
-
-<p class="game-actions"><a class="btn btn--primary" href="/explore/?mode=explore&viewpoint=utility-tug-dock&garage=utilityTug">Fly the utility tug · 3D</a></p>
-
-From anywhere on foot or flying free, B opens the vehicle hangar and 4 picks the tug. Space lifts off, W and S fly forward and back, A and D sideways, Space and C up and down, Q and E turn, G docks or undocks, R flies home and H shows the help card.
 
 ## Six toys {#toys}
 

@@ -76,5 +76,17 @@
     "static": true,
     "alt": "The Roadster cockpit at night, the dashboard dials lit and the street lamps ahead.",
     "note": "for /games/: in-game capture from docs/img/roadster/, converted with scripts/site/convert-shots.py"
+  },
+  {
+    "id": "gm-tug-city",
+    "static": true,
+    "alt": "The white and orange utility tug seen from just behind, its pilot between four ducted fans, flying over parks, a lake and the city as the floor curves up ahead.",
+    "note": "for /games/: gameplay capture by scripts/site/capture-games.mjs (vehicle HUD on, no panels or notices), converted with scripts/site/convert-shots.py"
+  },
+  {
+    "id": "gm-tug-cockpit",
+    "static": true,
+    "alt": "The view from the utility tug's open seat: two ducted fans either side of a small lit instrument panel, with the curving city ahead.",
+    "note": "for /games/: gameplay capture by scripts/site/capture-games.mjs (vehicle HUD on, no panels or notices), converted with scripts/site/convert-shots.py"
   }
 ]
