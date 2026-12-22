@@ -37,6 +37,7 @@
   },
   {
     "viewpoint": "district-skyline",
+    "duplicateOf": "groundside-park",
     "title": "District skyline",
     "blurb": "Crowned towers, spires and one signature landmark seen from a park lawn 1.1 km away. Every skyline here is a cluster of landmarks set against the curve of the world.",
     "shot": "sc-district-skyline"
@@ -145,6 +146,7 @@
   },
   {
     "viewpoint": "icarus-launch-deck",
+    "duplicateOf": "icarus-hall",
     "title": "Icarus Hall launch deck",
     "blurb": "Terrace 25, where the Swift pilots start. Eleven metres of run, then the lip. Step onto the strip and press G to take a wing yourself.",
     "shot": "sc-icarus-launch-deck"
@@ -199,6 +201,7 @@
   },
   {
     "viewpoint": "end-wall-axis",
+    "duplicateOf": "low-g-atrium",
     "title": "Upper end wall from the axis side",
     "blurb": "The upper end wall seen from about 2,150 m, at 0.14 g. Concentric ledge rings carry low-gravity halls, vaults and gardens, and the ribs thin toward the bore.",
     "shot": "sc-end-wall-axis"
@@ -443,6 +446,7 @@
   },
   {
     "viewpoint": "metro-lift-arbor",
+    "duplicateOf": "residential-street",
     "title": "Metro lift tower",
     "blurb": "A glass lift tower at the Arbor crossing, with a street door and canopy at the foot and a shaft rising 46 m to the platform deck.",
     "shot": "sc-metro-lift-arbor"
@@ -548,12 +552,14 @@
   },
   {
     "viewpoint": "shuttle-bay-2-interior",
+    "duplicateOf": "shuttle-bay-interior",
     "title": "Inside the shuttle, bay 2",
     "blurb": "The cabin of the shuttle in bay 2, the same layout as bay 1, empty between flights.",
     "shot": "sc-shuttle-bay-2-interior"
   },
   {
     "viewpoint": "shuttle-bay-3-interior",
+    "duplicateOf": "shuttle-bay-interior",
     "title": "Inside the shuttle, bay 3",
     "blurb": "The cabin of the shuttle in bay 3, the same layout as bay 1, empty between flights.",
     "shot": "sc-shuttle-bay-3-interior"
@@ -676,6 +682,7 @@
   },
   {
     "viewpoint": "compute-depot",
+    "duplicateOf": "compute-cargo-tug",
     "title": "The service depot",
     "blurb": "Raft R01's crew-tended depot: a small pressurised shop with the cartridge store and a tug berth, on its own solar wings.",
     "shot": "dc-depot"
@@ -718,6 +725,7 @@
   },
   {
     "viewpoint": "aft-thruster-ring",
+    "duplicateOf": "aft-power-landing",
     "title": "Thruster ring",
     "blurb": "Twelve Whipple-shielded thruster pods, canted outward, ring the aft face. They help keep the station on its orbit.",
     "shot": "sc-aft-thruster-ring"
@@ -766,6 +774,7 @@
   },
   {
     "viewpoint": "street-first-light",
+    "duplicateOf": "residential-street",
     "title": "A residential street at first light",
     "blurb": "The street by the family home at 06:54. Front gardens and cherry trees stand mirrored in the paving, which is washed each night and dries within about an hour of sunrise.",
     "shot": "sc-street-first-light"
