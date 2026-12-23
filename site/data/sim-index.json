@@ -714,7 +714,7 @@
       "id": "express-at-speed",
       "name": "Axial Express · At Speed",
       "group": "Ground to Axis",
-      "purpose": "Car 02 at 140 m/s inside a panoramic spine segment, looking at the bay 5 window: what the glass shows of the spine frames (every 25 m, 5.6 a second) and their ring lamps (docs/specs/express-cabin-spec.md XC0, XC5).",
+      "purpose": "Car 02 at 137 m/s inside a panoramic spine segment, looking at the bay 5 window: what the glass shows of the spine frames (every 25 m, 5.5 a second) and their ring lamps (docs/specs/express-cabin-spec.md XC0, XC5).",
       "location": "inside",
       "chapter": "axisTransfer"
     },

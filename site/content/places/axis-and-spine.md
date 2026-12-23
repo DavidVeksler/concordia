@@ -28,9 +28,9 @@ The ascender ends at a hub: a drum 66 to 140 m in radius and 150 m long, turning
 
 The spine is a pressurized tube 120 m across at about 1 atm, built in 199 segments of 100 m. Inside it run frames and ring lamps every 25 m, the express guideway on its stays, crew galleries, four power and utility trunks and boards reading AXIS 01. It runs from the aft terminus at the back of the station to the spaceport at the front. Pressure refuge capsules sit along the tube, each with a hatch, a handwheel and an amber beacon.
 
-The {% term "express" %} is a five-car train on a magnetic guideway. Its cars are 25 m long. Three carry 24 passengers each in formed restraints, the head car has a 12-place lounge behind the cab, and the tail car takes luggage and crew. It runs at 140 m/s.
+The {% term "express" %} is a five-car train on a magnetic guideway. Its cars are 25 m long. Three carry 24 passengers each in formed restraints, the head car has a 12-place lounge behind the cab, and the tail car takes luggage and crew. It runs at up to 140 m/s and stops at every rotor hub between the aft terminus and the spaceport.
 
-Inside a car, the restraints line the four wall quarters around an open aisle, with continuous grab rails, a closed locker for every passenger and live displays at each end. The train pulls 0.79 g along the body as it speeds up and again as it brakes, so each restraint holds its passenger in both directions; in between everyone is weightless. A panoramic bay has a full-height side window and a roof light onto the spine.
+Inside a car, the restraints line the four wall quarters around an open aisle, with continuous grab rails, a closed locker for every passenger and live displays at each end. The train pulls 0.3 g along the body as it speeds up and again as it brakes, so each restraint holds its passenger in both directions; in between everyone is weightless. A panoramic bay has a full-height side window and a roof light onto the spine.
 
 {% shot "pl-express-exterior" "The five-car express on its guideway inside the spine." %}
 

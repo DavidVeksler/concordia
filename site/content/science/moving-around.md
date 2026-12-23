@@ -66,7 +66,7 @@ Eight chambers, each 90 m long, sit on a magnetic-bearing carousel in the hub. A
 
 ## The spine and the express
 
-The {% term "spine" %} is a stationary pressure tube about 120 m across, at 1 atmosphere, with no spin and no gravity. It carries power, data, heat transfer and the transport line between all rotors, Ehricke (the industrial rotor) and the spaceport. Its express runs five 25 m cars at 140 m/s, with restraint couches, handholds and panoramic windows. At cruise the spine's full length, almost 20 km, takes about two and a half minutes. {% basis "design" %}
+The {% term "spine" %} is a stationary pressure tube about 120 m across, at 1 atmosphere, with no spin and no gravity. It carries power, data, heat transfer and the transport line between all rotors, Ehricke (the industrial rotor) and the spaceport. Its express runs five 25 m cars at up to 140 m/s, with restraint couches, handholds and panoramic windows. It stops at every rotor hub, so the spine's full length, almost 20 km, takes about nine minutes. {% basis "design" %}
 
 {% shot "sci-express" "The five-car express on its guideway in the spine." %}
 
