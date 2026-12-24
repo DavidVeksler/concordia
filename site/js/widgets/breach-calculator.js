@@ -61,7 +61,7 @@ export function mount(el) {
         h('p', { class: 'w-ref-line' }, 'Concordia: 45 Mt of air per rotor at 101 kPa and 293 K, the whole rotor draining. ', concordia)),
       h('div', { class: 'w-results' }, out.el)),
     svg,
-    h('p', { class: 'w-hint' }, `Choked flow into vacuum: ${fixed(chokedFlux(), 0)} kg/s per m² at Cd 1, so the air mass falls as exp(−t / τ) with τ = ${fixed(ROTOR_AIR_KG / 1e9, 0)} Mt divided by the flow. District barriers close first, so a real loss stops at one district. The calculator leaves out local wind and cold at the hole, a hole that grows, and which compartment it opens into.`));
+    h('p', { class: 'w-hint' }, `Choked flow into vacuum: ${fixed(chokedFlux(), 0)} kg/s per m² at Cd 1, so the air mass falls as exp(−t / τ) with τ = ${fixed(ROTOR_AIR_KG / 1e9, 0)} Mt divided by the flow. A rotor is one volume of air, and the other three rotors keep theirs. The calculator leaves out local wind and cold at the hole, and a hole that grows.`));
 
   function update() {
     const r = breachRate({ holeM2: area.value, cd: cd.value });

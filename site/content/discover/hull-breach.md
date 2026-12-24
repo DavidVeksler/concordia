@@ -5,7 +5,7 @@ h1: "Hole the hull and time the leak"
 question: What happens when the hull is holed?
 discover: true
 description: "A 1 cm hole would drain half the air from a station the size of the ISS in 15.5 hours. In a habitat the size of a city, a hole a metre square takes weeks. Work out any hole yourself."
-lead: "A hole in the hull of a rotor that holds 45 million tonnes of air sounds like a disaster. For a hole a metre square it is a slow leak measured in weeks, and the pressure districts shut behind it."
+lead: "A hole in the hull of a rotor that holds 45 million tonnes of air sounds like a disaster. For a hole a metre square it is a slow leak measured in weeks, and the other three rotors keep their air."
 hero: sci-rad-hull
 order: 6
 updated: 2026-12-15
@@ -49,11 +49,11 @@ They assume a ragged hole (discharge coefficient 0.8), air at 20 °C, and nobody
 
 Air that escapes into vacuum leaves at the speed of sound, and the speed does not change as the pressure falls. Engineers call this choked flow. At one atmosphere it is 239 kg of air per second through every square metre of hole. {% basis "physics" %} A rotor holds 45 Mt of air. {% basis "design" %} A 1 m² hole removes a small fraction of it each second, so the pressure falls on a time constant of about six years: 1 percent gone in 22 days, 10 percent in 230. A hole that cost 1 percent in a day would have to be 22 m².
 
-Each rotor is split into pressure districts, with barriers that close when the pressure falls. This limits air loss to the affected district. The calculator treats the whole rotor as one room. The 1975 NASA study, whose torus for 10,000 people held far less air, put a 1 m hole at once in 10 million years and reckoned at least a day to lose 60 percent of its atmosphere through it. [Safety](/science/safety/) covers how Concordia contains a failure.
+Each rotor is a separate pressure vessel, so a breach in one leaves the air in the other three alone. Inside a rotor the air is one open volume, and the calculator treats it that way. The 1975 NASA study, whose torus for 10,000 people held far less air, put a 1 m hole at once in 10 million years and reckoned at least a day to lose 60 percent of its atmosphere through it. [Safety](/science/safety/) covers how Concordia contains a failure.
 
 A meteoroid hits the shield before it reaches the air. Up close the shield is cassettes of packed regolith set between ribs, with repair seams and a service rail where a robot swaps a cassette for a fresh one. [Fly down to the hull and watch it work](/explore/?viewpoint=exterior-hull-close).
 
-The calculator leaves out local wind and cold at the hole, a hole that grows, and which compartment it opens into. These affect conditions near the opening and require hardware testing. {% basis "challenge" %}
+The calculator leaves out local wind and cold at the hole, and a hole that grows. These affect conditions near the opening and require hardware testing. {% basis "challenge" %}
 
 {% deeper "The flow law" %}
 Choked mass flow per square metre, for air at pressure P and temperature T into vacuum, then an exponential decay of the air mass.

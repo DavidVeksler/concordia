@@ -83,7 +83,7 @@ O'Neill thought the largest size might be finished by 2008. It has not been star
 
 ## How Concordia changes the design {#concordia}
 
-Concordia is a speculative station set in 2045 that you can walk through in a browser. It keeps the big slow cylinder and changes four things: four shorter rotors in place of two long ones, a lit sky in place of windows and mirrors, a shield that stands still around the spinning cities, and sea-level air divided into districts that can be sealed. {% basis "design" %} [Safety](/science/safety/) goes through why each one changed.
+Concordia is a speculative station set in 2045 that you can walk through in a browser. It keeps the big slow cylinder and changes four things: four shorter rotors in place of two long ones, a lit sky in place of windows and mirrors, a shield that stands still around the spinning cities, and sea-level air held in four separate rotors, so a failure in one leaves the other three untouched. {% basis "design" %} [Safety](/science/safety/) goes through why each one changed.
 
 {% explore viewpoint="complete-habitat" label="See the whole station" %} {% explore viewpoint="artificial-sky-breakthrough" label="Ride up through the sky" %}
 

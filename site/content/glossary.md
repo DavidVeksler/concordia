@@ -168,9 +168,6 @@ A crater floor on the Moon that never sees sunlight and stays cold enough to hol
 ### Physical constitution
 In the Concordia story, the seven clauses that keep air, pressure, heat, weight and exit out of private bargaining. They are terms of the Covenant. See [governance](/station/governance/#what-nobody-can-sign-away).
 
-### Pressure district
-One of the sealed sections a rotor is divided into, with pressure-rated barriers at its edges. A breach or fire is shut inside one district, and large buildings add refuge halls of their own. See [safety](/science/safety/).
-
 ### Pressure vessel
 A container built to hold air under pressure. Concordia's rotors are pressure vessels inside a larger unpressurized shell. See [structure](/science/structure/).
 

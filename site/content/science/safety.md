@@ -19,22 +19,22 @@ related:
 
 The 1970s asked whether a city in space could be built and pay its way. Gerard O'Neill and the 1975 NASA summer study answered yes, and Concordia keeps most of their answer.
 
-Concordia adds a second question: what happens when part of it breaks? A million people cannot be evacuated, so the station shuts trouble in one place. Bulk shielding is inexpensive, and the design prioritises containment to prevent one failure from affecting everyone.
+Concordia adds a second question: what happens when part of it breaks? A million people cannot be evacuated, so the station keeps trouble inside one rotor. Bulk shielding is inexpensive, and the design prioritises containment to prevent one failure from affecting everyone.
 
 | Topic | 1970s | Concordia |
 | --- | --- | --- |
 | Daylight | Windows and hinged mirrors (Island Three) | An opaque shell and a display sky |
 | Shield | A separate ring 1 to 2 m out (torus) | A stationary truss 20 m out, 64 m deep |
-| Air | One room per cylinder (Island Three) | Four rotors, each split into districts |
+| Air | One room per cylinder (Island Three) | Four separate rotors, each with its own air |
 | Atmosphere | About half sea-level pressure (torus) | Earth sea-level air |
 | Spin machinery | Counter-rotating pairs | Independent rotors with backup catchers |
 | Incoming mass | Payload stream named a hazard | Cargo caught far away, never aimed at the city |
 
 {% facts %}
 1 | room of air in Island Three's cylinder | physics
-4 | sealed rotors at Concordia, each split into districts | design
+4 | sealed rotors at Concordia, each with its own air | design
 1 to 2 m | gap between the 1975 torus and its shield | physics
-hundreds of m | gap between Concordia's air and its shield | design
+20 m | gap between Concordia's rotors and their shield | design
 {% endfacts %}
 
 {% diagram "habitat-sections" "Island Three, the 1975 Stanford torus and Concordia in cross-section. Each is drawn to its own scale, and the first two are schematic." %}
@@ -51,17 +51,17 @@ The risk was always small and slow: the 1975 study put a 1 m meteoroid hole at o
 {% explore viewpoint="exterior-hull-close" %}
 {% explore viewpoint="exterior-5km-systems" overlay="shielding" label="Shielding overlay on the hull" %}
 
-## Four cities, many rooms
+## Four cities, four volumes of air {#four-cities-many-rooms}
 
-Containment is nested. The station holds four rotors, each split into several pressure and fire districts. Large buildings add refuge halls, and refuge capsules run along the stationary spine. {% basis "design" %}
+The station holds four rotors, and each is its own pressure vessel. A breach in one leaves the air in the other three alone. Inside a rotor the air is one open volume, with no walls that seal off part of the city. Large buildings have refuge halls, and refuge capsules run along the stationary spine. {% basis "design" %}
 
-The 1975 study rated splitting a cylinder into separate pressure volumes "Difficult". {% basis "physics" %} Concordia answers it two ways. It is four vessels instead of one. And district walls are built into the megaframe before anyone moves in, disguised as ridges, transit complexes and civic buildings, with large passages that close behind pressure-rated barriers. A district barrier holds a pressure difference only after an emergency has closed it, so it never carries the city the way a rotor's skin does. {% basis "challenge" %}
+The 1975 study rated splitting a cylinder into separate pressure volumes "Difficult". {% basis "physics" %} Concordia does not split its cylinders. It builds four of them and divides the people among them. {% basis "design" %} The cost is that a breach draws on all the air in its rotor. The size of that volume also buys time: a clean hole a metre square takes about three weeks to drain 1 percent of it. {% basis "physics" %} [Try other holes](/discover/hull-breach/).
 
 Fire is the frequent threat. Materials are chosen not to burn, cooking is mostly electric, and suppression drones and water mist answer the first smoke. {% basis "design" %}
 
 The air is different too. The 1975 torus breathed about half sea-level pressure with roughly 45 percent oxygen. Fire risk climbs with oxygen, and NASA certifies spacecraft materials only up to 30 percent. {% basis "physics" %} Concordia breathes Earth sea-level air.
 
-{% diagram "containment" "How far does one failure reach? A single long room against nested rooms. The district count is illustrative." %}
+{% diagram "containment" "How far does one failure reach? A single long room against four separate rotors. Schematic." %}
 
 {% explore viewpoint="spine-shelter" label="A refuge capsule in the spine" %}
 {% explore viewpoint="complete-habitat" overlay="pressure" label="Pressure overlay" %}
@@ -89,7 +89,7 @@ Each rotor is brought to speed once, empty, in small steps. The rotors then fill
 
 {% deeper "What fifty years of flight taught" basis="physics" %}
 - **Apollo 1, 27 January 1967.** A fire in a pure-oxygen cabin on the pad killed three astronauts. Oxygen fraction is a fire decision, so Concordia breathes ordinary air.
-- **Mir, 25 June 1997.** A cargo ship hit the Spektr module. The crew sealed it off and Mir kept its air. A breach can be shut inside one compartment, the idea behind pressure districts.
+- **Mir, 25 June 1997.** A cargo ship hit the Spektr module. The crew sealed it off and Mir kept its air. Separate pressure volumes kept one breach from taking the whole station, the idea behind Concordia's four separate rotors.
 - **Aloha Airlines Flight 243, 28 April 1988.** Part of the cabin roof tore away in flight and the aircraft landed. One failed panel must not unzip a shell, so Concordia's airtight liner is separate from its tension bands.
 {% enddeeper %}
 
