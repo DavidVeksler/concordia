@@ -6,12 +6,12 @@ lead: "Concordia, 2045. A million people, 384,400 km from Earth. Walk it, drive 
 hero: home-beach
 nav: home
 video:
-  id: 3KhoQ9hV94o
-  name: "Concordia trailer: a rotating space city you can visit in your browser"
-  description: "Follow one family from their kitchen through the metro, above the artificial sky and out to Earth. Rendered from the browser simulation."
-  uploaded: 2026-12-03
-  seconds: 181
-updated: 2026-12-15
+  id: R_3xFBbAMP0
+  name: "Concordia: A Family's Journey from a Space City to Earth"
+  description: "A family of four leaves home in a rotating space city and travels to Earth, and a dropped coin shows what the spin is doing at every stop. Rendered from the browser simulation."
+  uploaded: 2026-12-25
+  seconds: 812
+updated: 2026-12-25
 stepIn: residential-street
 ---
 
@@ -32,7 +32,7 @@ whole | See it whole | 21 km, from outside. | Look | /explore/?viewpoint=complet
 
 ## The film {#the-film}
 
-{% video "3KhoQ9hV94o" "Concordia" "A three-minute visit, rendered from the simulation." id="film" %}
+{% video "R_3xFBbAMP0" "Concordia" "One family's trip from breakfast to Earth, in 13 minutes. Rendered from the simulation." id="film" %}
 
 ## Is this real?
 

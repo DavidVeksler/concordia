@@ -129,7 +129,7 @@ Four bays hold two cars each, on the hero street, at Brook Park and on two point
 Eight more to fly and sail. The quadcopter, Lantern, freighter and courier open in the vehicle hangar, ready to launch; the other four links go straight to the vehicle.
 
 {% cards %}
-/explore/?viewpoint=pedal-glider-lake | Pedal glider | A 34 m wing driven by the pilot's legs, low over the lake off South Shore Beach. | vh-pedalGlider
+/explore/?viewpoint=pedal-glider-lake | Pedal glider | A 34 m wing driven by the pilot's legs, low over the lake off South Shore Beach. | vh-pedal-glider
 /explore/?viewpoint=icarus-glider | Swift | A personal wing for Icarus Hall, where you weigh 0.16 g and land on the green. | sc-icarus-glider
 /explore/?mode=explore&balloon=fly | Hot-air balloon | Burn to climb, then pick the height where the wind goes your way. | vh-balloon
 /explore/?mode=explore&viewpoint=residential-street&garage=quadcopter | Quadcopter | A four-rotor air taxi that takes off straight up from the terrace helipad. | vh-quadcopter
