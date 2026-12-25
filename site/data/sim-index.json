@@ -2522,7 +2522,7 @@
       "id": "industrial-cargo-tug",
       "name": "Ehricke: Cargo Tug on the Rail",
       "group": "Infrastructure",
-      "purpose": "A cargo tug carrying a pod along an axial rail on the industrial rotor's outer band (docs/07 section 43), close enough to read the load and the lattice rails. The tug shuttles along the rail, so the framing is set for reference time 0.",
+      "purpose": "Riding along with a cargo tug as it carries its pod along an axial rail on the industrial rotor's outer band (docs/07 section 43). The view travels with the tug, out and back; look around freely, or move to let it go on without you.",
       "location": "inside",
       "chapter": "counterRotation",
       "learnMore": "/places/industrial-rotor/#how-it-works-in-brief",

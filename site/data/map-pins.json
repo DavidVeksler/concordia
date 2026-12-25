@@ -97,7 +97,7 @@
   {"id":"bearing-spine-interface","href":"/explore/?viewpoint=bearing-spine-interface","section":"side","x":459.8,"y":165.6,"xM":2635,"yM":130,"heightM":0,"g":0},
   {"id":"industrial-rotor-wide","href":"/explore/?viewpoint=industrial-rotor-wide","section":"industrial","band":"inner","x":4306,"y":12250,"sx":3445,"sy":3565,"s":2306,"a":1550,"radiusM":85,"heightM":2215,"g":0.017},
   {"id":"industrial-tank-farm","href":"/explore/?viewpoint=industrial-tank-farm","section":"industrial","band":"middle","x":5687,"y":8000,"sx":1978,"sy":3205,"s":3687,"a":1400,"radiusM":1550,"heightM":750,"g":0.306},
-  {"id":"industrial-cargo-tug","href":"/explore/?viewpoint=industrial-cargo-tug","section":"industrial","band":"outer","x":11895,"y":3060,"sx":4172,"sy":4974,"s":9895,"a":1940,"radiusM":1620,"heightM":680,"g":0.32},
+  {"id":"industrial-cargo-tug","href":"/explore/?viewpoint=industrial-cargo-tug","section":"industrial","band":"outer","x":11897,"y":2983,"sx":4191,"sy":5011,"s":9897,"a":2017,"radiusM":1661,"heightM":639,"g":0.328},
   {"id":"facility-1000m-exterior","href":"/explore/?viewpoint=facility-1000m-exterior","section":"rotor-1","x":16554,"y":2100,"s":15054,"u":-50,"heightM":1270,"g":0.491},
   {"id":"zero-g-shipyard","href":"/explore/?viewpoint=zero-g-shipyard","section":"side","x":630.4,"y":152.1,"xM":7733,"yM":536,"heightM":0,"g":0},
   {"id":"shipyard-open-section","href":"/explore/?viewpoint=shipyard-open-section","section":"side","x":639,"y":150.3,"xM":7990,"yM":589,"heightM":0,"g":0},
