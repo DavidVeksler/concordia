@@ -1,8 +1,8 @@
 ---
 title: "A day in a rotating space city"
 h1: "A day aboard"
-description: Follow a family of five from breakfast in Rotor 1 to a shuttle bound for Earth. Seventeen stops show gravity, the artificial sky, the spine and the launcher, each with a link into the live simulation.
-lead: A family of five lives in the Arbor Quarter of Tsiolkovsky (Rotor 1). Today they leave Concordia for Earth. The route takes them through a neighborhood, a metro, a sky, a farm, a spine, a shipyard and a launcher, and each stop teaches one idea.
+description: Follow a family of four from breakfast in Rotor 1 to a shuttle bound for Earth. Seventeen stops show gravity, the artificial sky, the spine and the launcher, each with a link into the live simulation.
+lead: A family of four lives in the Arbor Quarter of Tsiolkovsky (Rotor 1). Today they leave Concordia for Earth. The route takes them through a neighborhood, a metro, a sky, a farm, a spine, a shipyard and a launcher, and each stop teaches one idea.
 nav: journey
 hero: jr-ascender
 banner: sc-ascender-250m
@@ -13,7 +13,7 @@ related:
 stepIn: chapter:home
 ---
 
-The family is a father, a mother, a teenager, a daughter and a son. They live in the end house of a two-storey row in the Arbor Quarter. A house on 1 g ground marks a well-off family: most people on Concordia live in apartments, and the city's 1 g ground goes to parks, civic buildings and premium housing. The room where they eat is seven metres by six, with a glass wall across the front and five chairs around the table. Today a neighbor walks them to the Arbor metro station, and from there the route is the one every passenger takes: the metro, the ascender, the spine, the spaceport and the launcher.
+The family is a father, a mother, a grown daughter and a son of ten. They live in the end house of a two-storey row in the Arbor Quarter. A house on 1 g ground marks a well-off family: most people on Concordia live in apartments, and the city's 1 g ground goes to parks, civic buildings and premium housing. The room where they eat is seven metres by six, with a glass wall across the front and five chairs around the table. Today a neighbor walks them to the Arbor metro station, and from there the route is the one every passenger takes: the metro, the ascender, the spine, the spaceport and the launcher.
 
 At a reading pace, the seventeen stops take about {{tourMinutes}} minutes. Linger at any of them as long as you like. Every stop has a button that starts the live simulation at that moment, so you can begin anywhere. {% explore chapter="home" label="Start at breakfast" %} {% explore chapter="ascender" label="Start at the sky" %} {% explore chapter="launch" label="Start at the launcher" %}
 
@@ -22,7 +22,7 @@ At a reading pace, the seventeen stops take about {{tourMinutes}} minutes. Linge
 {% diagram "passenger-routes" "Use the route map to connect the city, the lifts and the shared spine. Distances are simplified." %}
 
 {% chapter "home" %}
-Morning light comes through the glass wall onto an ordinary street. The family sits at breakfast: bowls, a pot of tea, a teenager who would rather sleep. The floor is firm, the cups sit flat and a dropped spoon falls straight down. Outside, the street runs away in both directions and the city rises gently as it goes. The rotor turns once every hundred seconds.
+Morning light comes through the glass wall onto an ordinary street. The family sits at breakfast: bowls, a pot of tea, a mother and daughter deep in talk. The floor is firm, the cups sit flat and a dropped spoon falls straight down. Outside, the street runs away in both directions and the city rises gently as it goes. The rotor turns once every hundred seconds.
 
 **The idea:** the floor is the rotor wall, 2,500 m from the axis, and its turning supplies exactly 1 g.
 
