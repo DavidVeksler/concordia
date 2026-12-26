@@ -130,7 +130,7 @@ Eight more to fly and sail. The quadcopter, Lantern, freighter and courier open 
 
 {% cards %}
 /explore/?viewpoint=pedal-glider-lake | Pedal glider | A 34 m wing driven by the pilot's legs, low over the lake off South Shore Beach. | vh-pedal-glider
-/explore/?viewpoint=icarus-glider | Swift | A personal wing for Icarus Hall, where you weigh 0.16 g and land on the green. | sc-icarus-glider
+/explore/?viewpoint=icarus-glider | Swift | A personal wing for Icarus Hall, where you weigh 0.16 g and land on the green. | vh-swift
 /explore/?mode=explore&balloon=fly | Hot-air balloon | Burn to climb, then pick the height where the wind goes your way. | vh-balloon
 /explore/?mode=explore&viewpoint=residential-street&garage=quadcopter | Quadcopter | A four-rotor air taxi that takes off straight up from the terrace helipad. | vh-quadcopter
 /explore/?viewpoint=sailboat-lake | Kestrel sailboat | A 4.2 m single-handed dinghy on the lake, in a ten-knot breeze. | vh-sailboat
