@@ -2087,6 +2087,14 @@
       "chapter": "neighborhood"
     },
     {
+      "id": "south-shore-beach-terrace",
+      "name": "South Shore Beach terrace table",
+      "group": "Residential",
+      "purpose": "The terrace table under its parasol and the guest beside it, from the way in.",
+      "location": "inside",
+      "chapter": "neighborhood"
+    },
+    {
       "id": "south-shore-beach-wash",
       "name": "South Shore Beach waterline",
       "group": "Residential",
