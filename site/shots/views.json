@@ -351,6 +351,15 @@
     "note": "scene atlas, station map pin, share row (look pass 2 LK14)"
   },
   {
+    "id": "th-lifeguard-station",
+    "viewpoint": "lifeguard-station",
+    "alt": "The lifeguard station overlooking South Shore Beach on Noordung.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 12000,
+    "note": "Loading picture for the lifeguard station"
+  },
+  {
     "id": "sc-south-shore-beach",
     "viewpoint": "south-shore-beach",
     "alt": "Striped parasols and loungers on a curved sandy beach with sailboats on Noordung’s park-belt lake.",
