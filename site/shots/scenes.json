@@ -853,5 +853,203 @@
     "ui": "clean",
     "settleMs": 6000,
     "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-park-cycle-lane",
+    "viewpoint": "street-park-cycle-lane",
+    "alt": "A green cycle lane running straight between planted verges and trees, with the far side of the rotor overhead.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 10000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-cafe-corner",
+    "viewpoint": "street-cafe-corner",
+    "alt": "People at café tables beside a lit corner shop, under street lamps, blossom and tall plane trees at night.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-night-market",
+    "viewpoint": "street-night-market",
+    "alt": "Lit market stalls with crates of fruit on a paved square at night, with towers and blossom behind.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-lake-walk",
+    "viewpoint": "street-lake-walk",
+    "alt": "A lamp-lit lakeside path at night with people walking, white blossom and lit terraces beyond.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-dusk-drive",
+    "viewpoint": "street-dusk-drive",
+    "alt": "A driver's view down a quiet street at dusk, with street lamps, cycle lanes, trees and lit homes curving overhead.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 10000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-bakery-morning",
+    "viewpoint": "street-bakery-morning",
+    "alt": "A bakery with an orange awning and a bread rack at its door, with a cargo bicycle on the footway.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-poster-column",
+    "viewpoint": "street-poster-column",
+    "alt": "A poster column on a street corner by pedestrian crossings, with stone buildings on one side and trees on the other.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-blossom-path",
+    "viewpoint": "street-blossom-path",
+    "alt": "A wide pale footpath between flowering cherry trees and open lawns under a soft morning sky.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-night-ride",
+    "viewpoint": "street-night-ride",
+    "alt": "A green cycle lane at night beside lit shop fronts and plane trees, with a van ahead on the road.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 10000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-afternoon-lane",
+    "viewpoint": "street-afternoon-lane",
+    "alt": "A paved residential lane with front doors on the left, a parked car and pink blossom trees ahead.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-before-dawn",
+    "viewpoint": "street-before-dawn",
+    "alt": "A lit bakery window under a red awning before dawn, with bread racks and crates at the door.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-tram-platform",
+    "viewpoint": "street-tram-platform",
+    "alt": "A lit tram platform with a bench and shelter beside straight tracks and leafy trees at night.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-morning-drive",
+    "viewpoint": "street-morning-drive",
+    "alt": "A driver's view down a wide empty street between tall trees, with shop awnings along the right side.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 10000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-square-chess",
+    "viewpoint": "street-square-chess",
+    "alt": "Two people playing chess at a small table on a paved square, with trees and towers behind.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-florist-evening",
+    "viewpoint": "street-florist-evening",
+    "alt": "A lit florist shop front on the left of a footway at dusk, with two people walking ahead.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-civic-fronts",
+    "viewpoint": "street-civic-fronts",
+    "alt": "Arched stone civic buildings behind a lawn and hedge, with a large plane tree beside a paved footway.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-two-oclock",
+    "viewpoint": "street-two-oclock",
+    "alt": "An empty paved footway at night under pale blossom, with a lit shop window on the left.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-brick-lane",
+    "viewpoint": "street-brick-lane",
+    "alt": "A red brick lane with brick houses, front gardens, parked bicycles and pink blossom trees.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-orchard-walk",
+    "viewpoint": "street-orchard-walk",
+    "alt": "A paved walk with dark patterned edges running between rows of young fruit trees toward a round pad.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-plane-avenue",
+    "viewpoint": "street-plane-avenue",
+    "alt": "A driver's view down a long straight road under an avenue of plane trees, with tram tracks alongside.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 10000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-core-noon",
+    "viewpoint": "street-core-noon",
+    "alt": "A sunlit footway with shop fronts and people, under tall glass and stone towers on both sides.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-street-core-night",
+    "viewpoint": "street-core-night",
+    "alt": "Two people walking toward a crossing at night, with lit towers and windows rising ahead under a starry sky.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 4000,
+    "note": "scene atlas"
   }
 ]

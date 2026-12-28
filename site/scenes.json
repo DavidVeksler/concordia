@@ -794,5 +794,137 @@
     "title": "The formed towers of Tsiolkovsky",
     "blurb": "The core of Tsiolkovsky from 160 m up: glass slabs, twin towers with a skybridge, tapered stone towers and lantern blocks, with the park belt and two lakes opening behind them.",
     "shot": "sc-look-tower-core"
+  },
+  {
+    "viewpoint": "street-park-cycle-lane",
+    "title": "Cycle lane through the lake park",
+    "blurb": "The cycle lane of a boulevard through Tsiolkovsky's lake park, at half past eight. The view opens on the e-bike: press W and ride.",
+    "shot": "sc-street-park-cycle-lane"
+  },
+  {
+    "viewpoint": "street-cafe-corner",
+    "title": "Café corner after dark",
+    "blurb": "A corner café in a Tsiolkovsky neighbourhood at eight in the evening, with its tables still out. It is a short walk past them to the next crossing.",
+    "shot": "sc-street-cafe-corner"
+  },
+  {
+    "viewpoint": "street-night-market",
+    "title": "Market stalls at night",
+    "blurb": "Stalls of fruit and flowers on a paved square in the Tsiolkovsky core after dark, under the lit towers.",
+    "shot": "sc-street-night-market"
+  },
+  {
+    "viewpoint": "street-lake-walk",
+    "title": "Lake walk after dark",
+    "blurb": "A lakeside walk in Noordung after dark, with lamps along the path, people out and lit terraces beyond.",
+    "shot": "sc-street-lake-walk"
+  },
+  {
+    "viewpoint": "street-dusk-drive",
+    "title": "Dusk drive through a home street",
+    "blurb": "A collector street of homes in Tsiolkovsky at dusk. The view opens in the Roadster, facing down an open road.",
+    "shot": "sc-street-dusk-drive"
+  },
+  {
+    "viewpoint": "street-bakery-morning",
+    "title": "Morning at the bakery door",
+    "blurb": "Seven in the morning on a Noordung shop street: the bread rack is out at the bakery door and a delivery bicycle waits at the kerb.",
+    "shot": "sc-street-bakery-morning"
+  },
+  {
+    "viewpoint": "street-poster-column",
+    "title": "Poster column corner",
+    "blurb": "A crossing near an ascender in Noordung, with a poster column on the corner and a square of trees beside it.",
+    "shot": "sc-street-poster-column"
+  },
+  {
+    "viewpoint": "street-blossom-path",
+    "title": "Blossom path in the park belt",
+    "blurb": "A footpath through Noordung's park belt, lined with cherry trees and lawn.",
+    "shot": "sc-street-blossom-path"
+  },
+  {
+    "viewpoint": "street-night-ride",
+    "title": "Night ride past the shop fronts",
+    "blurb": "A cycle lane past lit shop fronts in Noordung at nine in the evening. The view opens on the e-bike.",
+    "shot": "sc-street-night-ride"
+  },
+  {
+    "viewpoint": "street-afternoon-lane",
+    "title": "Afternoon on a shared lane",
+    "blurb": "A shared lane of front doors in Noordung on an ordinary afternoon.",
+    "shot": "sc-street-afternoon-lane"
+  },
+  {
+    "viewpoint": "street-before-dawn",
+    "title": "Bread delivery before dawn",
+    "blurb": "Half past five on a Bernal shop street: the bread racks are out and crates stand at the bakery door.",
+    "shot": "sc-street-before-dawn"
+  },
+  {
+    "viewpoint": "street-tram-platform",
+    "title": "Tram platform after dark",
+    "blurb": "A tram stop in Bernal's civic quarter at nine in the evening, between the rails and the trees.",
+    "shot": "sc-street-tram-platform"
+  },
+  {
+    "viewpoint": "street-morning-drive",
+    "title": "Morning drive under the trees",
+    "blurb": "A tree-lined street of shops in Bernal at ten in the morning. The view opens in the Roadster.",
+    "shot": "sc-street-morning-drive"
+  },
+  {
+    "viewpoint": "street-square-chess",
+    "title": "Chess players on the square",
+    "blurb": "A paved square in the Bernal core in the afternoon, with a game of chess going and the crowd passing.",
+    "shot": "sc-street-square-chess"
+  },
+  {
+    "viewpoint": "street-florist-evening",
+    "title": "Florist on the evening street",
+    "blurb": "A shopping street in Bernal at dusk, with the florist and its neighbours lit.",
+    "shot": "sc-street-florist-evening"
+  },
+  {
+    "viewpoint": "street-civic-fronts",
+    "title": "Civic street with arched fronts",
+    "blurb": "A street in O'Neill's civic quarter, with arched stone fronts behind lawns and old plane trees.",
+    "shot": "sc-street-civic-fronts"
+  },
+  {
+    "viewpoint": "street-two-oclock",
+    "title": "Two in the morning",
+    "blurb": "Two in the morning on an O'Neill shop street: blossom over the footway and shop windows still lit.",
+    "shot": "sc-street-two-oclock"
+  },
+  {
+    "viewpoint": "street-brick-lane",
+    "title": "Brick houses under blossom",
+    "blurb": "A lane of brick houses and front gardens in O'Neill, paved in red brick under cherry blossom.",
+    "shot": "sc-street-brick-lane"
+  },
+  {
+    "viewpoint": "street-orchard-walk",
+    "title": "Orchard walk",
+    "blurb": "A walk between rows of fruit trees in Tsiolkovsky's gardens, leading to a round pad with a specimen tree.",
+    "shot": "sc-street-orchard-walk"
+  },
+  {
+    "viewpoint": "street-plane-avenue",
+    "title": "Plane tree avenue drive",
+    "blurb": "A long straight avenue of plane trees in O'Neill. The view opens in the Roadster beside the tram tracks.",
+    "shot": "sc-street-plane-avenue"
+  },
+  {
+    "viewpoint": "street-core-noon",
+    "title": "Tower core at noon",
+    "blurb": "On foot in the Tsiolkovsky core at noon: shops at street level, towers above them on both sides and a long walk ahead.",
+    "shot": "sc-street-core-noon"
+  },
+  {
+    "viewpoint": "street-core-night",
+    "title": "Tower core at night",
+    "blurb": "The Tsiolkovsky core at nine in the evening, with windows lit up the towers and people still out.",
+    "shot": "sc-street-core-night"
   }
 ]

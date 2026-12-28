@@ -1,6 +1,7 @@
 {
   "generated": "by scripts/site/export-sim-index.ts; do not edit",
   "groups": [
+    "Streets",
     "Residential",
     "Upper Habitat",
     "Glider",
@@ -14,6 +15,226 @@
     "Shuttle"
   ],
   "viewpoints": [
+    {
+      "id": "street-park-cycle-lane",
+      "name": "Cycle lane through the lake park",
+      "group": "Streets",
+      "purpose": "The cycle lane of a park boulevard in the morning, with the ring climbing straight ahead.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-park-cycle-lane"
+    },
+    {
+      "id": "street-cafe-corner",
+      "name": "Café corner after dark",
+      "group": "Streets",
+      "purpose": "People at the tables outside a corner café, under the street lamps at eight in the evening.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-cafe-corner"
+    },
+    {
+      "id": "street-night-market",
+      "name": "Market stalls at night",
+      "group": "Streets",
+      "purpose": "Fruit and flower stalls on a paved square, open into the evening.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-night-market"
+    },
+    {
+      "id": "street-dusk-drive",
+      "name": "Dusk drive through a home street",
+      "group": "Streets",
+      "purpose": "The Roadster on a quiet collector street as the lamps come on.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-dusk-drive"
+    },
+    {
+      "id": "street-core-noon",
+      "name": "Tower core at noon",
+      "group": "Streets",
+      "purpose": "A footway in the Tsiolkovsky core, with lit shop fronts below and towers ahead on both sides.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-core-noon"
+    },
+    {
+      "id": "street-core-night",
+      "name": "Tower core at night",
+      "group": "Streets",
+      "purpose": "The same core street at nine in the evening, with people crossing under lit towers.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-core-night"
+    },
+    {
+      "id": "street-orchard-walk",
+      "name": "Orchard walk",
+      "group": "Streets",
+      "purpose": "A paved walk between rows of fruit trees to the round pad and its tree.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/upper-city-farms/#what-you-see",
+      "map": "/map/#vp-street-orchard-walk"
+    },
+    {
+      "id": "street-bakery-morning",
+      "name": "Morning at the bakery door",
+      "group": "Streets",
+      "purpose": "A bread rack at the bakery door and a delivery bicycle on the kerb at seven.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-bakery-morning"
+    },
+    {
+      "id": "street-poster-column",
+      "name": "Poster column corner",
+      "group": "Streets",
+      "purpose": "A crossing corner with a poster column, a square of trees on one side and stone fronts on the other.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-poster-column"
+    },
+    {
+      "id": "street-blossom-path",
+      "name": "Blossom path in the park belt",
+      "group": "Streets",
+      "purpose": "A wide footpath between cherry trees, with open lawn on both sides.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-blossom-path"
+    },
+    {
+      "id": "street-lake-walk",
+      "name": "Lake walk after dark",
+      "group": "Streets",
+      "purpose": "A lakeside walk with its lamps on, people strolling and lit windows beyond the water.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-lake-walk"
+    },
+    {
+      "id": "street-night-ride",
+      "name": "Night ride past the shop fronts",
+      "group": "Streets",
+      "purpose": "The e-bike on a cycle lane at nine, with lit shops under the plane trees.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-night-ride"
+    },
+    {
+      "id": "street-afternoon-lane",
+      "name": "Afternoon on a shared lane",
+      "group": "Streets",
+      "purpose": "A residential lane with front doors, a parked car and blossom at the far end.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-afternoon-lane"
+    },
+    {
+      "id": "street-before-dawn",
+      "name": "Bread delivery before dawn",
+      "group": "Streets",
+      "purpose": "Bread racks and crates at the bakery door at half past five, before the street wakes.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-before-dawn"
+    },
+    {
+      "id": "street-tram-platform",
+      "name": "Tram platform after dark",
+      "group": "Streets",
+      "purpose": "A tram stop between the tracks and the trees at nine in the evening.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-tram-platform"
+    },
+    {
+      "id": "street-morning-drive",
+      "name": "Morning drive under the trees",
+      "group": "Streets",
+      "purpose": "The Roadster on a tree-lined street with shop awnings along one side.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-morning-drive"
+    },
+    {
+      "id": "street-square-chess",
+      "name": "Chess players on the square",
+      "group": "Streets",
+      "purpose": "Two people at a chess table on a paved square, with the crowd passing behind them.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-square-chess"
+    },
+    {
+      "id": "street-florist-evening",
+      "name": "Florist on the evening street",
+      "group": "Streets",
+      "purpose": "A florist and its neighbours lit up along a shopping street at dusk.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-florist-evening"
+    },
+    {
+      "id": "street-civic-fronts",
+      "name": "Civic street with arched fronts",
+      "group": "Streets",
+      "purpose": "Tall arched civic buildings behind lawns and a row of old plane trees.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-civic-fronts"
+    },
+    {
+      "id": "street-two-oclock",
+      "name": "Two in the morning",
+      "group": "Streets",
+      "purpose": "An empty footway under blossom at two, with the shop windows still lit.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-two-oclock"
+    },
+    {
+      "id": "street-brick-lane",
+      "name": "Brick houses under blossom",
+      "group": "Streets",
+      "purpose": "A lane of brick houses and front gardens, paved in red brick.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-brick-lane"
+    },
+    {
+      "id": "street-plane-avenue",
+      "name": "Plane tree avenue drive",
+      "group": "Streets",
+      "purpose": "The Roadster on a long straight avenue of plane trees beside the tram tracks.",
+      "location": "inside",
+      "chapter": "home",
+      "learnMore": "/places/arbor-quarter/#life-at-street-level",
+      "map": "/map/#vp-street-plane-avenue"
+    },
     {
       "id": "residential-street",
       "name": "Residential Street",
