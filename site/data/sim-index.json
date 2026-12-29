@@ -766,7 +766,7 @@
       "id": "ascender-hub",
       "name": "Ascender — Rotating Transfer Hub",
       "group": "Ground to Axis",
-      "purpose": "From the stationary spine: the rotor 1 transfer hub drum turning behind its bearing collar, the four tower portals with their bronze sunbursts, and the spin-decoupling chambers (docs/21 section 7).",
+      "purpose": "From the stationary spine: the rotor 1 transfer hub drum turning behind its bearing collar, the four tower portals with their bronze spoke fans, and the spin-decoupling chambers (docs/21 section 7).",
       "location": "inside",
       "chapter": "axisTransfer",
       "learnMore": "/places/ascenders-and-sky/#how-it-works-in-brief",
@@ -891,7 +891,7 @@
       "id": "bridge-port",
       "name": "Bridge Port, Tsiolkovsky",
       "group": "Ground to Axis",
-      "purpose": "The street side of rotor 01's bridge port: the lit ring, bronze bezel and sunburst architrave, the parked shielding leaves on their rails and, through the port, the bridge deck.",
+      "purpose": "The street side of rotor 01's bridge port: the lit ring, bronze bezel and spoke-fan architrave, the parked shielding leaves on their rails and, through the port, the bridge deck.",
       "location": "inside",
       "chapter": "axisTransfer"
     },

@@ -51,6 +51,8 @@ The risk was always small and slow: the 1975 study put a 1 m meteoroid hole at o
 {% explore viewpoint="exterior-hull-close" %}
 {% explore viewpoint="exterior-5km-systems" overlay="shielding" label="Shielding overlay on the hull" %}
 
+{% pictograms %}
+
 ## Four cities, four volumes of air {#four-cities-many-rooms}
 
 The station holds four rotors, and each is its own pressure vessel. A breach in one leaves the air in the other three alone. Inside a rotor the air is one open volume, with no walls that seal off part of the city. Large buildings have refuge halls, and refuge capsules run along the stationary spine. {% basis "design" %}

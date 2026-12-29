@@ -51,6 +51,15 @@
 .plate { position: relative; background: var(--notch-edge) right top / var(--notch) var(--notch) no-repeat border-box, var(--twin), var(--surface); clip-path: var(--notch-clip); }
 .plate > :last-child { margin-bottom: 0; }
 
+/* ---------------------------------------------------------------- CSD-01 safety pictograms */
+.pictogram-legend { margin: 2rem 0 2.5rem; }
+.pictogram-legend__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem 0.75rem; list-style: none; padding: 0; margin: 1.25rem 0 0; }
+.pictogram-legend__item { min-width: 0; margin: 0; display: grid; justify-items: center; gap: 0.5rem; text-align: center; font-size: var(--fs-1); }
+.pictogram-legend__icon { display: block; width: 64px; max-width: 100%; height: auto; }
+@media (min-width: 760px) {
+  .pictogram-legend__grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+
 /* ---------------------------------------------------------------- plate: the page opening. The picture is clear; the title stands beside it. */
 .hero__media { position: relative; overflow: hidden; background: var(--surface-2); aspect-ratio: 3 / 2; }
 .hero__img, .hero__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
