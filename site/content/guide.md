@@ -33,7 +33,7 @@ Movement changes with where you are. On the rotor floor you **walk**. Anywhere e
 | `Space` or `PageUp` | Jump on foot, climb when flying. Double-tap `Space`, or press `V`, to take off |
 | `C` or `PageDown` | Descend, and land on the floor |
 | `V` | Take off, or drop to the floor when flying inside |
-| `Shift` (hold) | Run, or boost |
+| `Shift` (hold) | Run on foot, or boost in open space. Flying inside the station speeds up by itself |
 | `Z` `X` | Roll, where gravity does not set your up |
 | `H` | Level the view |
 | `[` `]` | Halve or double the base speed of the current mode |

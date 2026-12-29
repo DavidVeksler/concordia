@@ -6,7 +6,7 @@ The simulation at [/explore/]({{origin}}/explore/) runs in the browser (three.js
 - Explore: free movement anywhere in the station and outside it.
 - Engineer: system overlays (gravity, rotational frame, pressure, shielding, thermal, electrical, transportation, material flow, structural, momentum, defence, satellites), rendering quality and live renderer metrics.
 
-Controls: Walk, Fly and Space modes are chosen by where you are (Walk on a rotor floor, Fly elsewhere inside the station, Space outside the hull). WASD moves, Space jumps or climbs, C descends, Shift boosts, V takes off, Z and X roll, H levels the view. Drag to look; the wheel dollies toward the cursor; L toggles pointer-locked mouselook. M opens the atlas with chapter fast travel, viewpoints and the Orbit tab for Earth, the Moon and the Sun. The music note button turns sound on or off.
+Controls: Walk, Fly and Space modes are chosen by where you are (Walk on a rotor floor, Fly elsewhere inside the station, Space outside the hull). WASD moves, Space jumps or climbs, C descends, Shift runs on foot and boosts in Space (Fly speeds up by itself), V takes off, Z and X roll, H levels the view. Drag to look; the wheel dollies toward the cursor; L toggles pointer-locked mouselook. M opens the atlas with chapter fast travel, viewpoints and the Orbit tab for Earth, the Moon and the Sun. The music note button turns sound on or off.
 
 ## Source and licences
 
