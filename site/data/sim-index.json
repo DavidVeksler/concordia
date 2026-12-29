@@ -254,6 +254,198 @@
       "chapter": "home"
     },
     {
+      "id": "lookout-r1-1",
+      "name": "Lookout: Tsiolkovsky 1",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r1-2",
+      "name": "Lookout: Tsiolkovsky 2",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r1-3",
+      "name": "Lookout: Tsiolkovsky 3",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r1-4",
+      "name": "Lookout: Tsiolkovsky 4",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r1-5",
+      "name": "Lookout: Tsiolkovsky 5",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r1-6",
+      "name": "Lookout: Tsiolkovsky 6",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r2-1",
+      "name": "Lookout: Noordung 1",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r2-2",
+      "name": "Lookout: Noordung 2",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r2-3",
+      "name": "Lookout: Noordung 3",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r2-4",
+      "name": "Lookout: Noordung 4",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r2-5",
+      "name": "Lookout: Noordung 5",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r2-6",
+      "name": "Lookout: Noordung 6",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r3-1",
+      "name": "Lookout: Bernal 1",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r3-2",
+      "name": "Lookout: Bernal 2",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r3-3",
+      "name": "Lookout: Bernal 3",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r3-4",
+      "name": "Lookout: Bernal 4",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r3-5",
+      "name": "Lookout: Bernal 5",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r3-6",
+      "name": "Lookout: Bernal 6",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r4-1",
+      "name": "Lookout: O'Neill 1",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r4-2",
+      "name": "Lookout: O'Neill 2",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r4-3",
+      "name": "Lookout: O'Neill 3",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r4-4",
+      "name": "Lookout: O'Neill 4",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r4-5",
+      "name": "Lookout: O'Neill 5",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
+      "id": "lookout-r4-6",
+      "name": "Lookout: O'Neill 6",
+      "group": "Residential",
+      "purpose": "A lookout in the park belt: a low stone deck with a rail and a bench, facing the lake or down the ring.",
+      "location": "inside",
+      "chapter": "home"
+    },
+    {
       "id": "building-compact-house",
       "name": "Compact House",
       "group": "Residential",
