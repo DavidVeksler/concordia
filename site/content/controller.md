@@ -30,7 +30,7 @@ Plug in or pair any pad that the browser reports as a **standard** controller. T
 | `View` | Habitat map |
 | `Y` | Vehicles on foot; get out or stow when in one |
 | `X` | On foot, do what the on-screen prompt says |
-| `R3` | Change the camera in a vehicle, level the view on foot |
+| `R3` | Change the camera in a vehicle, level the view in the air, put the camera back behind you on foot |
 | D-pad down | Assisted or manual, where the vehicle has both |
 
 ## Menus, map and vehicle hangar
