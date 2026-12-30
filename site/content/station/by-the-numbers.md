@@ -141,7 +141,7 @@ The finished station is about 1.77 x 10^12 kg, about 1.8 billion tonnes. The tab
 | Axial metro | 0.98 g | {% basis "physics" %} | No Coriolis along the axis |  |
 | Ascender | 2,380 m in about 595 s; 150 passengers | {% basis "design" %} | Ground to hub | avg 4.0 m/s |
 | Hub spin transfer | about 602 s per cycle | {% basis "challenge" %} | De-spin, couple, spin up |  |
-| Spine express | 140 m/s | {% basis "design" %} | Hub to spaceport in minutes |  |
+| Spine express | 60 m/s | {% basis "design" %} | Hub to spaceport in minutes |  |
 | Launch track | about 14.7 km at 1 g for about 55 s | {% basis "challenge" %} | Cuts the propellant for departure | v = a t = 9.94 x 54.5 = 542 m/s (derived) |
 | Exit speed | about 540 m/s | {% basis "design" %} | First leg of the trip |  |
 | Launch energy | about 146 MJ per tonne | {% basis "physics" %} | Kinetic energy at exit | 0.5 m v^2 (derived) |

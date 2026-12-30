@@ -82,7 +82,7 @@ The pressure closure behind each end wall: five lobes of carbon membrane bulging
 The flat disc that closes each end of a rotor. Its inner face is an inhabited cliff 2,436 m tall, and the {% term "end cap" %} behind it holds the air. See [structure](/science/structure/).
 
 ### Express
-The train in the spine that runs the length of the station at 140 m/s in zero g. See [axis and spine](/places/axis-and-spine/).
+The train in the spine that runs the length of the station at 60 m/s in zero g. See [axis and spine](/places/axis-and-spine/).
 
 ### Flag state
 The country whose registry a ship is on, and whose law applies aboard wherever it sails. Concordia's registry state works the same way. See [governance](/station/governance/).

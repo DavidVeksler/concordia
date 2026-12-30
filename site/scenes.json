@@ -303,13 +303,13 @@
   {
     "viewpoint": "express-interior",
     "title": "Inside the express",
-    "blurb": "A car on the spine express, with restraint couches along the wall, grab rails, lockers and a destination display above the open end door.",
+    "blurb": "A car on the spine express, with low padded walls to lean on, bronze poles, bag lockers and a destination display above the open end door.",
     "shot": "sc-express-interior"
   },
   {
     "viewpoint": "express-exterior",
     "title": "The express on its guideway",
-    "blurb": "Five cars in a row run the spine at 140 m/s on levitation bogies. The cab nose carries a destination board and running lights.",
+    "blurb": "Five cars in a row run the spine at 60 m/s on levitation bogies. The cab nose carries a destination board and running lights.",
     "shot": "sc-express-exterior",
     "vehicle": true
   },

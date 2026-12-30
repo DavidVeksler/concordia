@@ -88,7 +88,7 @@ Each rotor is 2,500 m long and spins at about 0.6 rpm, which gives 1 g at the gr
 {% explore chapter="exterior" label="Fly out to the whole station" %} {% explore viewpoint="spaceport-pier" %}
 
 {% deeper "How the pieces connect" %}
-People move between systems by three routes. In a rotor, the metro rides a viaduct 45 m above the street. Between the rotor floor and the axis, an {% term "ascender" %} lift climbs about 2,380 m in roughly 10 minutes. Along the axis, the {% term "express" %} runs at 140 m/s through the stationary {% term "spine" %}, a 120 m tube that never spins.
+People move between systems by three routes. In a rotor, the metro rides a viaduct 45 m above the street. Between the rotor floor and the axis, an {% term "ascender" %} lift climbs about 2,380 m in roughly 10 minutes. Along the axis, the {% term "express" %} runs at 60 m/s through the stationary {% term "spine" %}, a 120 m tube that never spins.
 
 Rotors 1 and 2 are phase-locked and linked by rotating bridges, as are rotors 3 and 4. Everything else, including every trip across the gap between rotors 2 and 3, goes through the spine.
 {% enddeeper %}

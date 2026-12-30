@@ -164,7 +164,7 @@ The guided tour takes about {{tourMinutes}} minutes at a reading pace, with a sh
 | --- | --- | --- |
 | Metro, Arbor to Axis West | about 70 s | 20 s on the axial line, plus waits and lifts |
 | Ascender | 16 s | 595 s, average 4.0 m/s, cruise 5.5 m/s |
-| Spine express | 9 s | 140 m/s along the tube |
+| Spine express | 9 s | 60 m/s along the tube |
 | Launch | 61 s | 55 s at 1 g to 540 m/s |
 | Earth transfer | under a minute | 5 days, one trim burn at day 2 |
 | Dock at the transfer station | 14 s | the last 30 minutes of the approach |

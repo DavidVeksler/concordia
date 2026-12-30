@@ -335,7 +335,7 @@
   {
     "id": "sc-express-interior",
     "viewpoint": "express-interior",
-    "alt": "A car interior with restraint couches, grab rails, net lockers and a destination display above the door.",
+    "alt": "A car interior with low padded walls on the floor and the roof, headrests, bronze poles and a destination display above the door.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
