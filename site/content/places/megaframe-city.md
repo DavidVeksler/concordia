@@ -57,11 +57,13 @@ A flight conservatory hangs between four spokes of Tsiolkovsky, 2,100 m above th
 
 That is enough to fly. A wing has to lift the weight under it, so with a sixth of the weight the same wing flies 2.3 times slower. The IC-1 Swift has 6 m² of sail and holds level at 6.3 m/s, about the speed of a hard run. It glides nine metres forward for each metre down, so a pilot off the 40 m terrace crosses most of the hall. Holding height takes about 91 W at the wing, which a person can make: the pedal-driven IC-2 Kestrel stays up for lap after lap.
 
+It is also enough to fly like a bird. The IC-4 Heron has 7 m of flapping wing, beaten by the pilot's legs. In the model it takes about 130 W to hold level here and about 2,000 W at street gravity, several times what a fit person can keep up. Hold the stroke and it climbs a metre a second; rest and it glides.
+
 The hall also turns. A wing that sinks is pushed antispinward, and a wing that crosses the hall gets a little heavier or lighter, so the lanes run along the axis. Beginners start in harnesses over a mat and go on to the 12 m terrace. Cable lines carry pilots and wings from the field back up.
 
 Visitors come by ascender: the cabin stops at the hall's own landing. Three galleries and a round restaurant look down the length of the field.
 
-{% explore viewpoint="icarus-hall" %} {% explore viewpoint="icarus-glider" %} {% explore viewpoint="icarus-flight-school" %}
+{% explore viewpoint="icarus-hall" %} {% explore viewpoint="icarus-glider" %} {% explore viewpoint="icarus-heron" %} {% explore viewpoint="icarus-flight-school" %}
 
 ## How it works in brief
 

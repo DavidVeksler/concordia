@@ -107,9 +107,9 @@ At the dock or the rail, press B to launch. From anywhere in Space mode, B opens
 
 {% shot "gm-roadster-cockpit" "The Roadster's cockpit on an Arbor street. The right-hand dial reads effective tyre load, which is the number a driver here watches." %}
 
-The Roadster is an electric two-seat sports car that you board on any street. The floor of a rotor moves at 157 m/s, so a car driving spinward weighs more and a car driving the other way weighs less: 2.74 g at 370 km/h spinward, 0.12 g at the same speed antispinward. Tyre grip follows the weight, so it launches to 100 km/h in 2.47 s spinward and 3.27 s against the spin. {% basis "design" %}
+The Roadster is an electric two-seat sports car that you board on any street. The floor of a rotor moves at 157 m/s, so a car driving spinward weighs more and a car driving the other way weighs less: 2.48 g at 325 km/h spinward, 0.18 g at the same speed antispinward. Tyre grip follows the weight, so it launches to 100 km/h in 1.6 s spinward and 2.2 s against the spin. {% basis "design" %}
 
-Cold-gas thrusters push the tyres down when the felt weight drops, for 2.1 s from the 40 kg store. Assisted mode keeps the felt weight between 0.5 g and 2.0 g by capping speed; manual mode removes the cap and lets the road run out under you.
+A suction fan holds the car on the road, upside down included, until it runs hot, and cold-gas jets steer it while it is in the air. Assisted mode keeps the felt weight between 0.5 g and 2.0 g by capping speed; manual mode removes the cap and lets the road run out under you.
 
 {% shot "gm-roadster-night" "At night the dials light up and street lamps pool along the road. Press O for headlights." %}
 
@@ -117,7 +117,7 @@ What to try:
 
 - **Take it round the ring.** The five arterials run the full 15.7 km ring at the top-speed route. Drive both ways and watch the tyre-load dial.
 - **Go off road.** The Brook Park lawns and gravel paths are drivable at a fraction of the grip, and the brook has a shallow ford.
-- **Use the launch mode.** Hold Shift to pre-load the motors, then release for a standing start.
+- **Use the fan.** Hold E and the car is pulled onto the road, which helps most where you weigh little. It cuts out when hot.
 - **Crash it.** Hit something hard and the body dents, then breaks into tiers of damage. Hold R to recover.
 
 <p class="game-actions"><a class="btn btn--primary" href="/explore/?mode=explore&roadster=drive">Take the Roadster out · 3D</a><a class="btn" href="/science/driving/">Why speed changes your weight</a></p>
@@ -126,11 +126,12 @@ Four bays hold two cars each, on the hero street, at Brook Park and on two point
 
 ## More vehicles {#more-vehicles}
 
-Eight more to fly and sail. The quadcopter, Lantern, freighter and courier open in the vehicle hangar, ready to launch; the other four links go straight to the vehicle.
+Nine more to fly and sail. The quadcopter, Lantern, freighter and courier open in the vehicle hangar, ready to launch; the other five links go straight to the vehicle.
 
 {% cards %}
 /explore/?viewpoint=pedal-glider-lake | Pedal glider | A 34 m wing driven by the pilot's legs, low over the lake off South Shore Beach. | vh-pedal-glider
 /explore/?viewpoint=icarus-glider | Swift | A personal wing for Icarus Hall, where you weigh 0.16 g and land on the green. | vh-swift
+/explore/?viewpoint=icarus-heron | Heron | Flapping wings beaten by your own legs. At 0.16 g that is enough to climb. | vh-heron
 /explore/?mode=explore&balloon=fly | Hot-air balloon | Burn to climb, then pick the height where the wind goes your way. | vh-balloon
 /explore/?mode=explore&viewpoint=residential-street&garage=quadcopter | Quadcopter | A four-rotor air taxi that takes off straight up from the terrace helipad. | vh-quadcopter
 /explore/?viewpoint=sailboat-lake | Kestrel sailboat | A 4.2 m single-handed dinghy on the lake, in a ten-knot breeze. | vh-sailboat
@@ -172,7 +173,7 @@ The racer and the shuttle share one layout. The glider flies like a small aircra
 | Y | cockpit / chase view | cockpit / chase view |
 | B | board or stow | launch, or open the hangar |
 
-The Roadster uses W and S to accelerate and brake, A and D to steer, Space for the handbrake, Shift for launch mode, E for traction thrust, T for assisted or manual, Y to change view, O for headlights and G to get in or out.
+The Roadster uses W and S to accelerate and brake, A and D to steer, Space for the handbrake, E for the suction fan, Shift for the air jets, T for assisted or manual, Y to change view, O for headlights and G to get in or out.
 
 On a phone or tablet the simulation shows a thumb stick and buttons for each vehicle instead.
 
@@ -181,6 +182,6 @@ On a phone or tablet the simulation shows a thumb stick and buttons for each veh
 {% cards discover %}
 /science/gliding/ | Flying in a spinning world | Why flying backward fast enough makes your weight disappear, and where a dropped ball really goes. | sci-glider-over-city
 /science/racing/ | Racing where there is no air | What a corner costs, why the tanks set the top speed and how the racer is built. | sci-racer-closeup
-/science/driving/ | Driving on a spinning floor | Why a car weighs 2.74 g one way and 0.12 g the other, and how the thrusters hold the tyres down. | sci-grav-park
+/science/driving/ | Driving on a spinning floor | Why a car weighs 2.48 g one way and 0.18 g the other, and how the suction fan holds it down. | sci-grav-park
 /science/getting-there/ | Getting there from L5 | The launcher, the five-day fall to Earth orbit and the skyhook that the shuttle hands its passengers to. | sc-shuttle-bay-external
 {% endcards %}

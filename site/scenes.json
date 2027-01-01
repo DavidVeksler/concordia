@@ -150,6 +150,12 @@
     "shot": "sc-icarus-glider"
   },
   {
+    "viewpoint": "icarus-heron",
+    "title": "Fly with flapping wings in Icarus Hall",
+    "blurb": "You are off the terrace under 7 m of flapping wing, at 0.15 g. Hold Space and your legs beat it into a climb; let go to glide, then land on the green and take off again.",
+    "shot": "sc-icarus-heron"
+  },
+  {
     "viewpoint": "low-g-atrium",
     "title": "Low-gravity atrium",
     "blurb": "High in the frame, near 0.32 g, long-span structure opens into sparse atmospheric process halls. Everything is lighter here, including the way people move through it.",

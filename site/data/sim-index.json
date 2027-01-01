@@ -615,18 +615,18 @@
     },
     {
       "id": "glider-take-off",
-      "name": "Glider: Take-off Run",
+      "name": "Peregrine: Take-off Run",
       "group": "Glider",
-      "purpose": "The glider waits on the residential street 16 m short of the lift plaza, facing back along the hero street with 470 m of clear road ahead. Hold Space for power: it rolls, lifts off by itself and climbs out until you let go.",
+      "purpose": "The Peregrine aerobatic racer waits on the residential street 16 m short of the lift plaza, facing back along the hero street with 470 m of clear road ahead. Hold Space for power: it rolls, lifts off by itself and climbs while you hold it.",
       "location": "inside",
       "chapter": "home",
       "science": "/science/gliding/#fly-it"
     },
     {
       "id": "glider-over-city",
-      "name": "Glider: Over the City",
+      "name": "Peregrine: Over the City",
       "group": "Glider",
-      "purpose": "In flight 300 m above the floor of the first rotor, flying with the spin at 14 m/s: the pilot feels about 1.1 g at this height.",
+      "purpose": "The Peregrine aerobatic racer in flight 300 m above the floor of the first rotor at 70 m/s with the spin: level flight this way weighs about 2 g.",
       "location": "inside",
       "chapter": "home",
       "science": "/science/gliding/#fly-it"
@@ -748,6 +748,14 @@
       "chapter": "ascender"
     },
     {
+      "id": "phaethon-start",
+      "name": "Phaethon Circuit: The Grid",
+      "group": "Upper Habitat",
+      "purpose": "A Roadster on the start straight of the ring circuit, 1,940 m over the streets of rotor 1: the road runs the whole way round the ring against the spin, with a loop, a stretch hung upside down and two jumps.",
+      "location": "inside",
+      "chapter": "ascender"
+    },
+    {
       "id": "icarus-hall",
       "name": "Icarus Hall",
       "group": "Upper Habitat",
@@ -784,6 +792,16 @@
       "chapter": "ascender",
       "learnMore": "/places/megaframe-city/#icarus-hall",
       "map": "/map/#vp-icarus-glider"
+    },
+    {
+      "id": "icarus-heron",
+      "name": "Icarus Hall: Fly the Heron",
+      "group": "Glider",
+      "purpose": "You are off Terrace 25 under 7 m of flapping wing. Hold Space and your legs beat it: you climb a metre a second. Let go and you glide. At a sixth of a g a person is strong enough.",
+      "location": "inside",
+      "chapter": "ascender",
+      "learnMore": "/places/megaframe-city/#icarus-hall",
+      "map": "/map/#vp-icarus-heron"
     },
     {
       "id": "low-g-atrium",
@@ -856,9 +874,9 @@
     },
     {
       "id": "end-wall-airstrip",
-      "name": "End Wall: Terrace Airstrip (glider)",
+      "name": "End Wall: Terrace Airstrip (Peregrine)",
       "group": "Upper Habitat",
-      "purpose": "Take off from the terrace airstrip, a 188 m painted runway on a deck 246 m up the end wall of rotor 1. The glider waits on its wheels at the take-off end. Hold Space to roll and lift off; land back on it from the far end with S and brake with Shift.",
+      "purpose": "Take off from the terrace airstrip, a 188 m painted runway on a deck 246 m up the end wall of rotor 1. The Peregrine waits on its wheels at the take-off end. Hold Space to roll and lift off; come back slow with the power off and brake with Shift.",
       "location": "inside",
       "chapter": "ascender"
     },
@@ -866,7 +884,7 @@
       "id": "end-wall-glider-apron",
       "name": "Terrace Airstrip",
       "group": "Upper Habitat",
-      "purpose": "Three electric gliders park on the open apron beside the terrace runway. Walk up to a glider and press G to board. Taxi onto the runway and depart away from the parked aircraft.",
+      "purpose": "Three Peregrine aerobatic racers park on the open apron beside the terrace runway. Walk up to one and press G to board. Taxi onto the runway and depart away from the parked aircraft.",
       "location": "inside",
       "chapter": "ascender",
       "learnMore": "/places/megaframe-city/#the-terrace-airstrip",
@@ -876,7 +894,7 @@
       "id": "end-wall-helipad",
       "name": "End Wall: Terrace Helipad",
       "group": "Upper Habitat",
-      "purpose": "The quadcopter departs from the helipad beside the glider runway, 246 m up the end wall of rotor 1.",
+      "purpose": "The quadcopter departs from the helipad beside the terrace runway, 246 m up the end wall of rotor 1.",
       "location": "inside",
       "chapter": "ascender"
     },

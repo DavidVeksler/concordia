@@ -2,7 +2,7 @@
 title: "Driving on a spinning floor in a space habitat"
 h1: "Driving on a spinning floor"
 crumb: Driving
-description: "On Concordia's rotating floor a car weighs more driving spinward and less driving the other way. Grip, braking and top speed all follow, and cold-gas thrusters push the tyres down. Drive it."
+description: "On Concordia's rotating floor a car weighs more driving spinward and less driving the other way. Grip, braking and top speed all follow, and a suction fan holds the car on its road. Drive it."
 lead: "The floor of a Concordia rotor moves at 560 km/h. A car that drives with the spin weighs more, and a car that drives against it weighs less. Everything a driver feels follows from that one fact."
 nav: science
 order: 9.7
@@ -19,9 +19,9 @@ related:
 
 {% facts %}
 157 m/s | speed of the floor, 560 km/h, the spin's rim speed | physics
-2.74 g | what a car feels at 370 km/h spinward | design
-0.12 g | what it feels at 370 km/h antispinward | design
-2.1 s | full down thrust from the cold-gas store | design
+2.48 g | what a car feels at 325 km/h spinward | design
+0.18 g | what it feels at 325 km/h antispinward | design
+0.82 g | added to the tyres by the suction fan at any speed | design
 {% endfacts %}
 
 ## Weight depends on your ground speed
@@ -34,17 +34,17 @@ Standing still on the floor you weigh 1 g. Drive spinward at speed v and your sp
 | 100 km/h | 1.39 g | 0.68 g |
 | 200 km/h | 1.83 g | 0.42 g |
 | 300 km/h | 2.35 g | 0.22 g |
-| 370 km/h | 2.74 g | 0.12 g |
+| 325 km/h | 2.48 g | 0.18 g |
 
 At 563 km/h antispinward the car matches the floor's speed and floats. Spinward it would weigh 4 g there.
 
 ## What it does to the car
 
-Tyre grip scales with the load. The same car launches to 100 km/h in 2.47 s spinward, 2.79 s along the axis and 3.27 s antispinward, and stops from 100 km/h in 30 m, 36 m and 45 m. {% basis "design" %} Driving against the spin is the dangerous direction: a 200 km/h car leaves the road at any crest tighter than 757 m radius, while spinward the figure is 172 m.
+Tyre grip scales with the load. The same car launches to 100 km/h in 1.6 s spinward, 1.9 s along the axis and 2.2 s antispinward, and stops from 100 km/h in 20 m, 23 m and 29 m. {% basis "design" %} Driving against the spin is the dangerous direction: a 200 km/h car leaves the road at any crest tighter than 757 m radius, while spinward the figure is 172 m.
 
-The Roadster has four defences. Suspension and an adaptive ride height follow the felt weight. Assisted mode caps speed so the felt weight stays between 0.5 g and 2.0 g, which is 234 km/h spinward and 165 km/h antispinward. Eight cold-gas thrusters push the car down onto the road: full down thrust adds 0.52 g of tyre load, and it lasts 2.1 s from the 40 kg store. And the stability system steers the wheels on its own when the car yaws.
+The Roadster has four defences. Suspension and an adaptive ride height follow the felt weight. Assisted mode caps speed so the felt weight stays between 0.5 g and 2.0 g, which is 234 km/h spinward and 165 km/h antispinward. A suction fan under the floor holds the car to the road with 10 kN, 0.82 g, for 12 s before it has to cool. Cold-gas jets steady the car while it is in the air. And the stability system steers the wheels on its own when the car yaws.
 
-At 370 km/h antispinward the tyres carry 0.15 g without thrust and 0.67 g with it. {% basis "design" %}
+At 325 km/h antispinward the spin gives only 0.18 g, and the wing adds about 1.6 g more. {% basis "design" %}
 
 ## The sideways kick
 
@@ -59,6 +59,6 @@ The five ring arterials, 36 m wide, run the full 15.7 km ring through a 30 m pie
 Four bays, two cars each, wait on the hero street, at Brook Park and on two points of the ring arterials. Walk up to a car and press G, or press B anywhere and then 5 for the nearest one.
 
 {% sources %}
-- The felt-weight table, launch and braking figures, thruster endurance and crest radii are printed by `scripts/analysis/roadster_table.py` in the Concordia repository (`docs/specs/roadster-output.txt`); design note `docs/specs/roadster-spec.md`.
+- The felt-weight table, launch and braking figures, fan and jet figures and crest radii are printed by `scripts/analysis/roadster_table.py` in the Concordia repository (`docs/specs/roadster-output.txt`); design note `docs/specs/roadster-spec.md`.
 - The rotating-frame effective weight, g = (ωρ + v)² / ρ, is textbook mechanics: Wikipedia, "Coriolis force" and "Rotating reference frame".
 {% endsources %}

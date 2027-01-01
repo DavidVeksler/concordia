@@ -6,7 +6,7 @@ description: "Every game controller button in the Concordia simulation: walking,
 lead: The whole simulation plays on a standard game controller. This page lists what every stick, trigger and button does in each mode, and how to get a pad recognised.
 nav: journey
 order: 21
-updated: 2026-12-17
+updated: 2027-01-01
 related:
   - /guide/
   - /games/
@@ -20,7 +20,7 @@ Plug in or pair any pad that the browser reports as a **standard** controller. T
 
 - **PlayStation names:** A is Cross, B is Circle, X is Square, Y is Triangle, LB and RB are L1 and R1, LT and RT are L2 and R2, L3 and R3 are the stick clicks, View is Share or Create, and Start is Options.
 - **Not recognised:** if the message says the pad is not mapped, switch the pad to its Xbox (X-input) mode and reconnect it.
-- **Dead zone:** stick movements under 12 percent are ignored, so a worn stick does not drift.
+- **Dead zone:** stick movements under 12 percent are ignored, so a worn stick does not drift. Steering the Roadster uses 5 percent.
 
 ## The same everywhere
 
@@ -73,14 +73,21 @@ In the vehicle hangar, the D-pad, left stick, `LB` or `RB` browse, `A` launches 
 
 | Control | What it does |
 | --- | --- |
-| Left stick, or D-pad left and right | Steer |
-| `RT` `LT` | Accelerate, and brake or reverse |
+| Left stick | Steer. The centre is soft, and full stick turns the wheels less as speed rises. On the air jets it pitches and rolls |
+| `RT` `LT` | Accelerate, and brake. `LT` reverses after a stop. Both can be held together |
 | `A` | Handbrake |
+| `LB` (hold) | Suction fan. It holds the car to the road until it runs hot; assisted driving also runs it by itself |
+| `RB` (hold) | Air jets, while the car is in the air |
+| `X` (hold) | Look back |
 | `B` | Roof by a tap, reset to the road by a hold |
-| `RB` | Launch boost |
-| `LB` | Traction thrust |
-| `X` or D-pad up | Headlights |
+| `Y` | Get out, when slow |
+| D-pad left and right | Brake bias, rearward and forward: 50 to 70 percent on the front wheels |
+| D-pad up | Headlights |
+| D-pad down | Assisted or manual |
+| `R3` | Change the camera |
 | `L3` | Save a picture |
+
+The controller shakes where the browser and pad allow it: kerbs, bumps, landings and hits on the heavy motor, and tyres nearing their grip limit on the light one. Pads with trigger motors also shake `LT` when a wheel locks and `RT` when one spins. Set the strength in Settings, Controls; 0 turns it off.
 
 ## Racer and shuttles
 

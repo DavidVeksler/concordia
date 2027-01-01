@@ -100,6 +100,12 @@
     "note": "scene atlas"
   },
   {
+    "id": "sc-icarus-heron",
+    "static": true,
+    "alt": "A pilot under bird-like ivory wings with fanned vermilion feathers, raised mid-beat over a striped green field inside a long glass hall.",
+    "note": "scene atlas: scripts/heron-qa.mjs --part still (the wings beat only while Space is held), converted with scripts/site/convert-shots.py <png> sc-icarus-heron"
+  },
+  {
     "id": "sc-low-g-atrium",
     "viewpoint": "low-g-atrium",
     "alt": "A tall open atrium of long-span steel framing with sparse process facilities and hazy air above a city below.",

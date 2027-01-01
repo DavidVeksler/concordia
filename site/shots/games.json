@@ -96,6 +96,12 @@
     "note": "for /games/#more-vehicles and the Places menu: scripts/site/vehicle-cards.mjs, converted with scripts/site/convert-shots.py --prefix vh-"
   },
   {
+    "id": "vh-heron",
+    "static": true,
+    "alt": "The IC-4 Heron on the hangar turntable, a pair of ivory bird-like wings with fanned vermilion feathers at the tips, over a light control bar.",
+    "note": "for /games/#more-vehicles and the Places menu: scripts/site/vehicle-cards.mjs, converted with scripts/site/convert-shots.py --prefix vh-"
+  },
+  {
     "id": "vh-pedal-glider",
     "static": true,
     "alt": "The pedal glider on the hangar turntable, a very long thin wing over a small clear pod, with an orange fin.",
