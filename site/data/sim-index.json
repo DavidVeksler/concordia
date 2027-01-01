@@ -756,6 +756,14 @@
       "chapter": "ascender"
     },
     {
+      "id": "phaethon-paddock",
+      "name": "Phaethon Circuit: The Paddock",
+      "group": "Upper Habitat",
+      "purpose": "On foot in the paddock beside the start straight at about 0.2 g: the pit boxes with their Roadsters, the grandstand and race control.",
+      "location": "inside",
+      "chapter": "ascender"
+    },
+    {
       "id": "icarus-hall",
       "name": "Icarus Hall",
       "group": "Upper Habitat",
