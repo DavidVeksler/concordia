@@ -62,14 +62,14 @@ The aerobatic racer.
 
 | Control | What it does |
 | --- | --- |
-| Left stick | Pitch and roll. Pull back to climb. A setting reverses the pitch |
+| Left stick | Climb, dive and turn. Pull back to climb. A setting reverses the pitch. In the aerobatic and manual modes it pitches and rolls |
 | `RT` `LT` | More and less power. The lever stays where you leave it |
 | `LB` `RB`, or D-pad left and right | Rudder |
 | `A` | Air brake, and wheel brake on the ground |
 | `B` or D-pad up (hold) | Snap, the way the stick points |
 | `X` | Smoke on or off |
 | `Y` | Stow it on the ground |
-| D-pad down | Assisted or manual |
+| D-pad down | Assist, aerobatic or manual |
 | `R3` | Cockpit or chase view |
 | `L3` | Save a picture |
 

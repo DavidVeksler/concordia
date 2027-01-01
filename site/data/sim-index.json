@@ -751,17 +751,41 @@
       "id": "phaethon-start",
       "name": "Phaethon Circuit: The Grid",
       "group": "Upper Habitat",
-      "purpose": "A Roadster on the start straight of the ring circuit, 1,940 m over the streets of rotor 1: the road runs the whole way round the ring against the spin, with a loop, a stretch hung upside down and two jumps.",
+      "purpose": "Take a Roadster out on a road that runs the whole way round the rotor, 1,940 m over the streets. A loop, a stretch hung upside down and two long jumps.",
       "location": "inside",
-      "chapter": "ascender"
+      "chapter": "ascender",
+      "learnMore": "/games/#phaethon-circuit",
+      "map": "/map/#vp-phaethon-start"
     },
     {
       "id": "phaethon-paddock",
       "name": "Phaethon Circuit: The Paddock",
       "group": "Upper Habitat",
-      "purpose": "On foot in the paddock beside the start straight at about 0.2 g: the pit boxes with their Roadsters, the grandstand and race control.",
+      "purpose": "Walk the pit boxes and climb the grandstand at about 0.2 g, with the cars going out beside you.",
       "location": "inside",
-      "chapter": "ascender"
+      "chapter": "ascender",
+      "learnMore": "/games/#phaethon-circuit",
+      "map": "/map/#vp-phaethon-paddock"
+    },
+    {
+      "id": "phaethon-loop",
+      "name": "Phaethon Circuit: The Loop",
+      "group": "Upper Habitat",
+      "purpose": "A loop of 45 m radius, which a car rides over the top at a third of the speed it would need on Earth.",
+      "location": "inside",
+      "chapter": "ascender",
+      "learnMore": "/games/#phaethon-circuit",
+      "map": "/map/#vp-phaethon-loop"
+    },
+    {
+      "id": "phaethon-ceiling",
+      "name": "Phaethon Circuit: The Ceiling",
+      "group": "Upper Habitat",
+      "purpose": "The road rolls right over and carries the cars with their roofs toward the city.",
+      "location": "inside",
+      "chapter": "ascender",
+      "learnMore": "/games/#phaethon-circuit",
+      "map": "/map/#vp-phaethon-ceiling"
     },
     {
       "id": "icarus-hall",

@@ -156,6 +156,30 @@
     "shot": "sc-icarus-heron"
   },
   {
+    "viewpoint": "phaethon-start",
+    "title": "Phaethon Circuit: the grid",
+    "blurb": "The start straight of a race circuit 1,940 m over the streets of Tsiolkovsky (Rotor 1). From here the road runs round the whole ring, against the spin.",
+    "shot": "sc-phaethon-start"
+  },
+  {
+    "viewpoint": "phaethon-paddock",
+    "title": "Phaethon Circuit: the paddock",
+    "blurb": "The deck beside the start straight, where you weigh 0.22 g. Pit garages open to the apron, trees stand in planters and a board gives your weight.",
+    "shot": "sc-phaethon-paddock"
+  },
+  {
+    "viewpoint": "phaethon-loop",
+    "title": "Phaethon Circuit: the loop",
+    "blurb": "The loop has a radius of 45 m. A car needs 9 m/s to get over the top here, against 21 m/s on Earth.",
+    "shot": "sc-phaethon-loop"
+  },
+  {
+    "viewpoint": "phaethon-ceiling",
+    "title": "Phaethon Circuit: the ceiling",
+    "blurb": "At the top of its climb the road rolls right over, and the cars run with their roofs toward the city.",
+    "shot": "sc-phaethon-ceiling"
+  },
+  {
     "viewpoint": "low-g-atrium",
     "title": "Low-gravity atrium",
     "blurb": "High in the frame, near 0.32 g, long-span structure opens into sparse atmospheric process halls. Everything is lighter here, including the way people move through it.",

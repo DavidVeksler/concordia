@@ -106,6 +106,42 @@
     "note": "scene atlas: scripts/heron-qa.mjs --part still (the wings beat only while Space is held), converted with scripts/site/convert-shots.py <png> sc-icarus-heron"
   },
   {
+    "id": "sc-phaethon-start",
+    "viewpoint": "phaethon-start",
+    "alt": "A race car's cockpit on a grid painted on grey road, a netted tunnel climbing ahead toward the ring's far side.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-phaethon-paddock",
+    "viewpoint": "phaethon-paddock",
+    "alt": "A pale terrace with bronze inlaid lines, a board reading 0.22 g, trees in planters and a netted road rising toward the axis.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-phaethon-loop",
+    "viewpoint": "phaethon-loop",
+    "alt": "A vertical loop of netted road hung among cables, the city ringing the view far below.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "scene atlas"
+  },
+  {
+    "id": "sc-phaethon-ceiling",
+    "viewpoint": "phaethon-ceiling",
+    "alt": "A netted road twisted over on itself above the blocks and gardens of the city.",
+    "overlay": null,
+    "ui": "clean",
+    "settleMs": 6000,
+    "note": "scene atlas"
+  },
+  {
     "id": "sc-low-g-atrium",
     "viewpoint": "low-g-atrium",
     "alt": "A tall open atrium of long-span steel framing with sparse process facilities and hazy air above a city below.",

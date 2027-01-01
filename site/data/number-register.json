@@ -1,5 +1,6 @@
 {
  "sources": {
+    "games.md": ["assets/circuit-pace.json"],
   "research/freight-system.md": [
    "docs/specs/freight-trade-study-output.txt",
    "docs/specs/freight-system-trade-study.md"

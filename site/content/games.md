@@ -20,7 +20,7 @@ related:
 
 ## Ways to move through Concordia {#vehicles}
 
-<nav class="games-index" aria-label="Vehicles"><a href="#tug">Utility tug</a><a href="#glider">Peregrine</a><a href="#racer">Rocket racer</a><a href="#shuttle">Concordia shuttle</a><a href="#roadster">Roadster</a><a href="#more-vehicles">More vehicles</a><a href="#controls">Controls</a></nav>
+<nav class="games-index" aria-label="Vehicles"><a href="#tug">Utility tug</a><a href="#glider">Peregrine</a><a href="#racer">Rocket racer</a><a href="#shuttle">Concordia shuttle</a><a href="#roadster">Roadster</a><a href="#phaethon-circuit">Race circuit</a><a href="#more-vehicles">More vehicles</a><a href="#controls">Controls</a></nav>
 
 <p class="game-actions"><a class="btn btn--primary btn--lg" href="/explore/?mode=explore&viewpoint=residential-street&garage=open">Open the vehicle hangar · 3D</a></p>
 
@@ -63,13 +63,13 @@ The Peregrine is a single-seat electric aerobatic racer: 600 kg with its pilot, 
 
 What to try:
 
-- **Fly a loop.** The same loop stands 224 m tall flown with the spin and 179 m tall flown against it. {% basis "physics" %}
+- **Fly a loop.** Press T for the aerobatic mode first. The same loop stands 224 m tall flown with the spin and 179 m tall flown against it. {% basis "physics" %}
 - **Draw it in smoke.** Press R for the smoke trail. It hangs in the turning air, so the shapes bend with the rotor.
-- **Snap it.** Hold F with the stick over and the aircraft whips through a snap roll. In manual flight (T) it will also spin, hang on its propeller and tumble.
+- **Snap it.** Press F above 100 m for a quick roll. In the manual mode (T twice) it will also spin, hang on its propeller and tumble.
 - **Take off from the end wall.** Three Peregrines park beside a 188 m strip, 246 m above the city. Nets at both ends catch a long landing.
 - **Crash it.** It breaks up along its joints. The pilot's cockpit section stays whole and you step out beside it.
 
-Assisted flight holds the attitude you leave it in, inverted included, and turns away from walls, towers and the sky.
+You start in the assist mode: the keys climb, dive and turn, letting go levels the wings, and it steers away from walls and towers. T changes to the aerobatic mode, which loops, rolls and holds any attitude you leave it in, and then to manual.
 
 <p class="game-actions"><a class="btn btn--primary" href="/explore/?viewpoint=glider-take-off">Fly the Peregrine · 3D</a><a class="btn" href="/explore/?viewpoint=glider-over-city">Start in the air</a><a class="btn" href="/explore/?viewpoint=end-wall-glider-apron">Start at the airstrip</a><a class="btn" href="/science/gliding/">How flying in a rotor works</a></p>
 
@@ -127,6 +127,50 @@ What to try:
 
 Four bays hold two cars each, on the hero street, at Brook Park and on two points of the ring arterials, and more are parked along the streets. Walk up to one and press G to get in; G again when nearly stopped gets you out. From anywhere, B opens the vehicle hangar and 1 puts you in the nearest car.
 
+## Phaethon Circuit: a race track round the sky {#phaethon-circuit}
+
+{% shot "sc-phaethon-start" "The grid, 1,940 m over the streets. The road climbs ahead, round the whole ring of the rotor." %}
+
+Phaethon is the park beside Icarus Hall: a road 4.8 km round that circles the first rotor high above the city, with a loop, a stretch hung upside down and two long jumps. You drive it in the Roadster, against the spin. {% basis "design" %}
+
+### Get there
+
+- **On foot.** Ride the ascender to Icarus Hall. In the glazed passage to the lifts, the cable car waits at a door in the wall: 300 m across to the paddock gate, and the same car brings you back.
+- **From the garage.** Open the vehicle hangar, choose the Roadster, then Circuit. The car stands on the grid and counts you down from three.
+- **By link.** The buttons below go straight to the grid or the paddock.
+
+{% shot "sc-phaethon-paddock" "The paddock at 0.22 g: the weight board, the sign to the cable car, and the road climbing ahead." %}
+
+In the paddock you can walk the pit boxes, climb the grandstand and get into any parked car. Stop on the straight beside the deck to get out again.
+
+### A lap
+
+The road has ten gates and three sectors, and your time and the difference to your best show as you drive. Your best lap stays on your own screen as a ghost to chase. Until you have a quicker one, the house pace car runs ahead of you.
+
+| Medal | Lap |
+| --- | --- |
+| Gold | 87.4 s |
+| Silver | 94.2 s |
+| Bronze | 107.0 s |
+
+The pace car's own lap is 85.6 s. A lap with a reset, a wreck or a missed gate does not count.
+
+**Controller.** Left stick steers, right trigger accelerates, left trigger brakes. Hold LB for the suction fan and RB for the air jets; the left stick pitches and rolls the car in the air. A is the handbrake, B resets the car when held, Y gets you out. In the hangar, X takes the Roadster to the circuit.
+
+**Keyboard.** W and S accelerate and brake, A and D steer, E is the fan, Shift the air jets, Space the handbrake, R held resets, G gets you out. In the hangar, C takes the Roadster to the circuit.
+
+### Why it drives like nowhere else
+
+The rotor's turning is what holds you to the road, and driving against it takes some of that turning away. Parked on the start straight you weigh 0.22 g. At about 35 m/s you weigh nothing, and faster than that the car weighs something again. The slow corners are the light ones, so the fan holds the car there and the wing takes over at speed.
+
+{% shot "sc-phaethon-loop" "The loop has a radius of 45 m. A car needs 9 m/s to get over the top here, against 21 m/s on Earth." %}
+
+The climb toward the axis is cheap: 235 m of height costs the energy of 42 m on Earth. Jumps last for seconds.
+
+{% shot "sc-phaethon-ceiling" "Over the top of the ring the road rolls right over, and the cars run with their roofs toward the city." %}
+
+<p class="game-actions"><a class="btn btn--primary" href="/explore/?viewpoint=phaethon-start">Take the grid · 3D</a><a class="btn" href="/explore/?viewpoint=phaethon-paddock">Walk the paddock · 3D</a></p>
+
 ## More vehicles {#more-vehicles}
 
 Nine more to fly and sail. The quadcopter, Lantern, freighter and courier open in the vehicle hangar, ready to launch; the other five links go straight to the vehicle.
@@ -158,21 +202,21 @@ Each one is a question with a number you can change, and a place in the city whe
 
 ## Controls {#controls}
 
-The racer and the shuttle share one layout. The Peregrine flies like an aerobatic aircraft. Press ? in the simulation for every key in every mode.
+The racer and the shuttle share one layout. The Peregrine's keys climb, dive and turn in assist; in the aerobatic and manual modes they are its stick. Press ? in the simulation for every key in every mode.
 
 | Key | Peregrine | Racer and shuttle |
 | --- | --- | --- |
 | Mouse | look around | point the nose |
-| W / S | pull up / push down | burn / brake |
-| A / D | roll | slide left / right |
+| W / S | climb / dive | burn / brake |
+| A / D | turn | slide left / right |
 | Space / C | power up / down; hold Space on the ground to take off | slide up / down |
 | Q / E | rudder | roll |
-| Arrows | stick: pull, push and roll | pitch and yaw |
+| Arrows | climb, dive and turn | pitch and yaw |
 | Shift | air brake, wheel brake | double the turn rate |
 | X | | space brake: turn round and stop |
-| F | snap, while held | racer: flare; shuttle: arrays |
+| F | quick roll | racer: flare; shuttle: arrays |
 | R | smoke on or off | hold to relaunch |
-| T | assisted / manual | assisted / manual |
+| T | assist / aerobatic / manual | assisted / manual |
 | Y | cockpit / chase view | cockpit / chase view |
 | B | board, or stow when stopped | launch, or open the hangar |
 
