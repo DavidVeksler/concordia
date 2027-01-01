@@ -2,7 +2,7 @@
 title: "Concordia game controller guide"
 h1: "Game controller controls"
 crumb: Controller
-description: "Every game controller button in the Concordia simulation: walking, flying, the glider, Roadster, racer, shuttles and quadcopter, with setup tips for Xbox and PlayStation pads."
+description: "Every game controller button in the Concordia simulation: walking, flying, the Peregrine, Roadster, racer, shuttles and quadcopter, with setup tips for Xbox and PlayStation pads."
 lead: The whole simulation plays on a standard game controller. This page lists what every stick, trigger and button does in each mode, and how to get a pad recognised.
 nav: journey
 order: 21
@@ -56,17 +56,36 @@ In the vehicle hangar, the D-pad, left stick, `LB` or `RB` browse, `A` launches 
 | D-pad left | Time of day | Time of day | Enter orbit |
 | D-pad right | Night | Night | Next target |
 
-## Glider
+## Peregrine
+
+The aerobatic racer.
 
 | Control | What it does |
 | --- | --- |
-| Left stick | Pitch and turn. Pull back to climb. A setting reverses the pitch |
-| `RT` `LT` | More and less power |
+| Left stick | Pitch and roll. Pull back to climb. A setting reverses the pitch |
+| `RT` `LT` | More and less power. The lever stays where you leave it |
 | `LB` `RB`, or D-pad left and right | Rudder |
-| `A` | Air brakes |
+| `A` | Air brake, and wheel brake on the ground |
+| `B` or D-pad up (hold) | Snap, the way the stick points |
+| `X` | Smoke on or off |
+| `Y` | Stow it on the ground |
+| D-pad down | Assisted or manual |
+| `R3` | Cockpit or chase view |
+| `L3` | Save a picture |
+
+## Pedal glider and Icarus wings
+
+| Control | What it does |
+| --- | --- |
+| Left stick | Pitch and turn. Pull back to climb |
+| `RT` `LT` | More and less effort at the pedals |
+| `LB` `RB`, or D-pad left and right | Rudder |
+| `A` | Brake |
 | `B` or D-pad up | Flare |
 | `X` | Drop the ball |
-| `Y` | Stow the glider on the ground |
+| `Y` | Stow on the ground |
+| D-pad down | Assisted or manual |
+| `R3` | Cockpit or chase view |
 | `L3` | Save a picture |
 
 ## Roadster

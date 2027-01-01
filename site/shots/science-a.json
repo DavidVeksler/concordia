@@ -11,12 +11,12 @@
   },
   {
     "id": "sci-glider-over-city",
-    "viewpoint": "glider-over-city",
-    "alt": "The view over a glider cockpit 300 m up, with a bank of cloud ahead and the city curving up beyond it.",
+    "viewpoint": "pedal-glider-lake",
+    "alt": "From the pedal glider's pod above the lake: the instruments, the blossoming shore and the city curving up beyond.",
     "overlay": null,
     "ui": "clean",
     "settleMs": 4000,
-    "note": "for /science/gliding/: the glider in flight 300 m above the floor"
+    "note": "for /science/gliding/: the pedal glider over the lake"
   },
   {
     "id": "sci-grav-park",

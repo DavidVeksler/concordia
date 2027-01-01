@@ -2,14 +2,14 @@
 title: "Things to do in a space city: fly, drive, play"
 h1: "Things to do"
 crumb: Things to do
-description: "Fly a glider inside a spinning city, race a rocket round the hull, take the Concordia shuttle off its berth or drive the Roadster on a floor that weighs you by speed. Free in the browser."
-lead: "Concordia is a place to fly and drive as well as to walk. A glider over the city, a rocket racer outside the hull, a one-seat utility tug, the 64 m Earth shuttle and an electric sports car on the rotor floor all run on the same physics the station is built on, in your browser, with no install."
+description: "Fly aerobatics inside a spinning city, race a rocket round the hull, take the Concordia shuttle off its berth or drive the Roadster on a floor that weighs you by speed. Free in the browser."
+lead: "Concordia is a place to fly and drive as well as to walk. An aerobatic racer over the city, a rocket racer outside the hull, a one-seat utility tug, the 64 m Earth shuttle and an electric sports car on the rotor floor all run on the same physics the station is built on, in your browser, with no install."
 nav: games
 hero: gm-glider-cockpit
 ctaViewpoint: glider-take-off
-ctaLabel: Start with the glider · 3D
+ctaLabel: Start with the Peregrine · 3D
 schema: WebPage
-updated: 2026-12-21
+updated: 2027-01-01
 related:
   - /science/gliding/
   - /science/racing/
@@ -20,18 +20,18 @@ related:
 
 ## Ways to move through Concordia {#vehicles}
 
-<nav class="games-index" aria-label="Vehicles"><a href="#tug">Utility tug</a><a href="#glider">Glider</a><a href="#racer">Rocket racer</a><a href="#shuttle">Concordia shuttle</a><a href="#roadster">Roadster</a><a href="#more-vehicles">More vehicles</a><a href="#controls">Controls</a></nav>
+<nav class="games-index" aria-label="Vehicles"><a href="#tug">Utility tug</a><a href="#glider">Peregrine</a><a href="#racer">Rocket racer</a><a href="#shuttle">Concordia shuttle</a><a href="#roadster">Roadster</a><a href="#more-vehicles">More vehicles</a><a href="#controls">Controls</a></nav>
 
 <p class="game-actions"><a class="btn btn--primary btn--lg" href="/explore/?mode=explore&viewpoint=residential-street&garage=open">Open the vehicle hangar · 3D</a></p>
 
 {% facts %}
-120 kg | the glider with its pilot, on a 16 m² wing | design
+600 kg | the Peregrine with its pilot, on a 9 m² wing | design
 2,300 m/s | the racer's whole fuel budget, start to stop | design
 155 t | the shuttle on a ferry flight, 33 s to turn round | design
-157 m/s | speed of the rotor floor the glider flies over | physics
+157 m/s | speed of the rotor floor the Peregrine flies over | physics
 {% endfacts %}
 
-Each vehicle is a different lesson in the same physics. The glider flies in air that turns with the floor, so which way you point changes how much you weigh. The racer has no air at all, so every corner is paid for in propellant. The shuttle has the racer's physics at 56 times the mass, so it handles like a ship and plans its stops kilometres ahead. The utility tug goes where the weight runs out. The Roadster is the one that stays on the ground, and the spin still decides how much it weighs.
+Each vehicle is a different lesson in the same physics. The Peregrine flies in air that turns with the floor, so which way you point changes how much you weigh. The racer has no air at all, so every corner is paid for in propellant. The shuttle has the racer's physics at 56 times the mass, so it handles like a ship and plans its stops kilometres ahead. The utility tug goes where the weight runs out. The Roadster is the one that stays on the ground, and the spin still decides how much it weighs.
 
 ## Fly the Utility Tug {#tug}
 
@@ -53,22 +53,25 @@ What to try:
 - **Leave the air.** At the hub dock, K locks you out into the gap between rotors, where the fans stop and nitrogen thrusters take over.
 - **Call it.** Anywhere there is air, B opens the vehicle hangar and 4 summons a tug: it flies in and lands beside you.
 
-## Glider: flying inside a spinning city {#glider}
+## Peregrine: flying inside a spinning city {#glider}
 
-{% shot "gm-glider-chase" "Chase view over Tsiolkovsky, the first rotor, 220 m up. The floor curves up ahead and overhead, and the glider follows that curve, held on it by its wing." %}
+{% shot "gm-glider-chase" "Chase view of the Peregrine over Tsiolkovsky, the first rotor, with the city curving up ahead and overhead." %}
 
-Take off from a street in the Arbor quarter, climb over the rooftops and fly the length of a city that curls up into the sky on both sides. The floor turns at 157 m/s, and the air turns with it, so flying with the spin makes you heavier and flying against it makes you lighter. Climb to 2,200 m, fly backward at 18.8 m/s and your wing needs no lift at all. {% basis "physics" %}
+The Peregrine is a single-seat electric aerobatic racer: 600 kg with its pilot, 7.4 m of wing and a 260 kW motor. {% basis "design" %} It reaches 400 km/h, rolls right round in about a second and pulls 10 g. The floor turns at 157 m/s and the air turns with it, so the direction you point changes what you weigh. Level at 110 m/s you weigh 2.9 g flying with the spin and 0.09 g flying against it. {% basis "physics" %}
 
-{% shots "gm-glider-takeoff" "The take-off run down the street: hold Space for power and it lifts off by itself." "gm-glider-high" "300 m up. From here the rotor is a 5 km tube with the city on its inside, and you feel 1.07 g." %}
+{% shots "gm-glider-takeoff" "The take-off run down the street: hold Space for power and it leaves the ground within a few dozen metres." "gm-glider-high" "Climbing over the rotor. From up here it is a 5 km tube with the city on its inside." %}
 
 What to try:
 
-- **Drop the ball.** Press R over a street and watch it curve backward as it falls. From 450 m it takes 11.4 s and lands 221 m antispinward of the spot below.
-- **Land it.** Push the nose down below 60 m and the autopilot flies the approach, holds the airbrakes out and rounds out onto the wheels.
-- **Fly crabbed.** The air drifts up to 3 m/s along the axis, with gusts. Across it the glider flies 12 degrees off its track.
-- **Loop it.** In manual flight (T) the glider loops and flies inverted. It can also crash.
+- **Fly a loop.** The same loop stands 224 m tall flown with the spin and 179 m tall flown against it. {% basis "physics" %}
+- **Draw it in smoke.** Press R for the smoke trail. It hangs in the turning air, so the shapes bend with the rotor.
+- **Snap it.** Hold F with the stick over and the aircraft whips through a snap roll. In manual flight (T) it will also spin, hang on its propeller and tumble.
+- **Take off from the end wall.** Three Peregrines park beside a 188 m strip, 246 m above the city. Nets at both ends catch a long landing.
+- **Crash it.** It breaks up along its joints. The pilot's cockpit section stays whole and you step out beside it.
 
-<p class="game-actions"><a class="btn btn--primary" href="/explore/?viewpoint=glider-take-off">Fly the glider · 3D</a><a class="btn" href="/explore/?viewpoint=glider-over-city">Start in the air</a><a class="btn" href="/science/gliding/">How flying in a rotor works</a></p>
+Assisted flight holds the attitude you leave it in, inverted included, and turns away from walls, towers and the sky.
+
+<p class="game-actions"><a class="btn btn--primary" href="/explore/?viewpoint=glider-take-off">Fly the Peregrine · 3D</a><a class="btn" href="/explore/?viewpoint=glider-over-city">Start in the air</a><a class="btn" href="/explore/?viewpoint=end-wall-glider-apron">Start at the airstrip</a><a class="btn" href="/science/gliding/">How flying in a rotor works</a></p>
 
 ## Rocket racer: a race on a fuel budget {#racer}
 
@@ -155,23 +158,23 @@ Each one is a question with a number you can change, and a place in the city whe
 
 ## Controls {#controls}
 
-The racer and the shuttle share one layout. The glider flies like a small aircraft. Press ? in the simulation for every key in every mode.
+The racer and the shuttle share one layout. The Peregrine flies like an aerobatic aircraft. Press ? in the simulation for every key in every mode.
 
-| Key | Glider | Racer and shuttle |
+| Key | Peregrine | Racer and shuttle |
 | --- | --- | --- |
 | Mouse | look around | point the nose |
-| W / S | nose up / down | burn / brake |
-| A / D | turn | slide left / right |
-| Space / C | power up / down; hold Space on the road to take off | slide up / down |
+| W / S | pull up / push down | burn / brake |
+| A / D | roll | slide left / right |
+| Space / C | power up / down; hold Space on the ground to take off | slide up / down |
 | Q / E | rudder | roll |
-| Arrows | nose (up is up) and turn | pitch and yaw |
-| Shift | airbrakes, wheel brake | double the turn rate |
+| Arrows | stick: pull, push and roll | pitch and yaw |
+| Shift | air brake, wheel brake | double the turn rate |
 | X | | space brake: turn round and stop |
-| F | flare | racer: flare; shuttle: arrays |
-| R | drop the ball | hold to relaunch |
+| F | snap, while held | racer: flare; shuttle: arrays |
+| R | smoke on or off | hold to relaunch |
 | T | assisted / manual | assisted / manual |
 | Y | cockpit / chase view | cockpit / chase view |
-| B | board or stow | launch, or open the hangar |
+| B | board, or stow when stopped | launch, or open the hangar |
 
 The Roadster uses W and S to accelerate and brake, A and D to steer, Space for the handbrake, E for the suction fan, Shift for the air jets, T for assisted or manual, Y to change view, O for headlights and G to get in or out.
 

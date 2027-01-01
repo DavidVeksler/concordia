@@ -7,9 +7,9 @@ lead: "Inside a rotor, the inward force needed for circular motion produces appa
 nav: science
 order: 9
 hero: sci-sky-from-above
-ctaViewpoint: glider-over-city
-ctaLabel: Fly the glider · 3D
-updated: 2026-10-15
+ctaViewpoint: pedal-glider-lake
+ctaLabel: Fly the pedal glider · 3D
+updated: 2027-01-01
 related:
   - /science/artificial-gravity/
   - /science/moving-around/
@@ -54,7 +54,7 @@ The result changes with height and airspeed:
 
 - **The zero moves with height.** The floor turns at 0.0626 rad/s everywhere, so its speed is that rate times your distance from the axis. At the ground that is 156.5 m/s, at the sky 110 m/s, at 2,200 m only 18.8 m/s. The cancellation speed shrinks in the same proportion.
 - **Past the zero, lift comes back.** Fly faster than the floor and you circle the axis backwards. At twice the floor speed you need exactly your standing weight again.
-- **The glider can only reach it near the axis.** Its 4 kW motor tops out around 21 m/s. Cancelling at the ground would mean 563 km/h and about 1.6 MW against 7 kN of drag. Above about 2,150 m the cancellation speed drops inside the glider's reach. {% basis "design" %}
+- **A slow aircraft can only reach it near the axis.** The model glider on this page has a 4 kW motor and tops out around 21 m/s. Cancelling at the ground would mean 563 km/h and about 1.6 MW against 7 kN of drag. Above about 2,150 m the cancellation speed drops inside its reach. {% basis "design" %}
 
 ## Why your required lift reaches zero
 
@@ -80,19 +80,19 @@ Cut the motor and the headwind slows the glider through the air. It drifts spinw
 
 ## Fly it
 
-The glider is a light electric glider: 120 kg with its pilot, a 16 m² wing and a 4 kW motor. {% basis "design" %} Pick a height, a heading and an airspeed, press Fly, and the autopilot holds them. Try **Cancel your weight**, then **What happens if the motor stops?** The inset in the corner draws the three velocities: the air, the glider through the air, and their sum, the glider against the stars.
+The tool below flies a model, a light electric glider: 120 kg with its pilot, a 16 m² wing and a 4 kW motor. {% basis "design" %} Pick a height, a heading and an airspeed, press Fly, and the autopilot holds them. Try **Cancel your weight**, then **What happens if the motor stops?** The inset in the corner draws the three velocities: the air, the glider through the air, and their sum, the glider against the stars.
 
-The full simulation has the same glider in the city. Start with {% explore viewpoint="glider-take-off" label="a take-off run on the road" %} or {% explore viewpoint="glider-over-city" label="a flight 300 m above the city" %}; both are in the atlas under Glider. In Explore mode, inside a habitation rotor, press B to board it, fly it between the towers, and drop the ball over a street.
+In the full simulation the aircraft for gentle flying is the pedal glider: 100 kg with its pilot, 34 m of wing and no motor but the pilot's legs, at 330 W. {% basis "design" %} It cruises at 7.5 m/s, and at that speed near the floor it weighs about 1.10 g flying with the spin and 0.91 g against it. {% basis "physics" %} Start with {% explore viewpoint="pedal-glider-lake" label="a flight over the lake off South Shore Beach" %}, fly it along the shore and drop the ball over the water.
 
-With a standard gamepad, the left stick flies the glider (pull back to climb), the right stick looks around, the triggers raise and lower power, and the bumpers or D-pad left/right work the rudder. A or D-pad down brakes, B stows the glider on the ground, X drops the ball, Y switches the view, Start switches assisted flight, Back shows help, and D-pad up drops a flare. The browser may need a button press to detect the controller.
+With a standard gamepad, the left stick flies it (pull back to climb), the right stick looks around, the triggers set the effort at the pedals and the bumpers or D-pad left and right work the rudder. A brakes, B or D-pad up drops a flare, X drops the ball, Y stows it on the ground, D-pad down switches assisted flight and R3 changes the view. The browser may need a button press to detect the controller.
 
-In the full simulation the glider flies like a small aircraft. The nose sits above the flight path by the angle of attack, so the horizon drops as you slow down, and close to the floor the wing floats on its own ground effect. Shift in the air is the airbrake, Q and E are the rudder, and a red yaw string on the windscreen shows when the air is coming from the side. Push the nose down (S) below 60 m and the autopilot flies the approach, keeps the airbrakes out, rounds out and touches down at under half a metre a second. The air moves too: a drift of up to 3 m/s along the axis, with gusts, and some days none. Across it the glider crabs, 12 degrees at 14 m/s in a 3 m/s drift, and the autopilot straightens the nose just before the wheels touch. {% basis "design" %}
+The pedal glider flies like a small aircraft. The nose sits above the flight path by the angle of attack, so the horizon drops as you slow down, and close to the floor the wing floats on its own ground effect. Q and E are the rudder, and a red yaw string shows when the air is coming from the side. Push the nose down (S) below 60 m and the autopilot flies the approach and rounds out onto the wheel. The air moves too: a drift of up to 3 m/s along the axis, with gusts, and some days none. Across a 3 m/s drift at cruise it has to point 24 degrees off its track. {% basis "design" %}
 
 {% widget "glider" "A glider flown inside the rotor, with a ball you can drop and a motor you can cut. At the ground, at 14 m/s, the glider needs 1.19 g of lift flying with the spin and 0.83 g against it. At 2,200 m, flying antispinward at 18.8 m/s, it needs none and hangs still against the stars." %}
 
 Switch between the two views. In the Outside view the rotor turns once every 100 seconds and the ball flies a straight line. In the Resident view the floor holds still and the same ball curves backward. That curve is the {% term "Coriolis effect" %}, seen when straight motion is described in rotating coordinates.
 
-{% shot "sci-glider-over-city" "The view from the glider, 300 m above the floor. The ground of the rotor curves up ahead and overhead, and the glider flies along the same curve, bent into it by its wing." %}
+{% shot "sci-glider-over-city" "From the pedal glider's pod over the lake. The ground of the rotor curves up ahead and overhead, and the wing bends the flight along the same curve." %}
 
 ## What happens when you let go
 
@@ -161,7 +161,7 @@ Air density follows the barometric rule with the centrifugal potential in place 
 
 with R = 2,500 m, ω = 0.0626 rad/s, R_gas = 287 J/(kg K), T = 293 K and ρ_ground = 1.204 kg/m³.
 
-| Design value | Glider |
+| Design value | Model glider (widgets) |
 | --- | --- |
 | Mass, pilot and craft | 120 kg |
 | Wing area | 16 m² |
@@ -178,7 +178,7 @@ with R = 2,500 m, ω = 0.0626 rad/s, R_gas = 287 J/(kg K), T = 293 K and ρ_grou
 | Cargo parcel, 30 cm cube | 10 kg | 0.095 m² |
 | Person, spread flat | 80 kg | 0.5 m² |
 
-The widgets use assumed design values rather than measurements of real craft. {% basis "design" %} What the widgets leave out: flight along the axis (no Coriolis effect there, the glider behaves as on Earth with less weight), turbulence, wind, buildings, ground effect, a tumbling body's changing drag, and any slowing of the rotor's air by what it pushes. The 3D simulation adds a light wind with gusts, ground effect, airbrakes, sideslip and a rudder; it still leaves out thermals and the wakes of buildings. The air is assumed to turn exactly with the floor; real air near the axis lags the floor slightly.
+The widgets use assumed design values rather than measurements of real craft. {% basis "design" %} What the widgets leave out: flight along the axis (no Coriolis effect there, the glider behaves as on Earth with less weight), turbulence, wind, buildings, ground effect, a tumbling body's changing drag, and any slowing of the rotor's air by what it pushes. The 3D simulation adds a light wind with gusts, ground effect, sideslip and a rudder; it still leaves out thermals and the wakes of buildings. The air is assumed to turn exactly with the floor; real air near the axis lags the floor slightly.
 
 <!-- facts: section 2 (gravity versus height, atmosphere), section 13 (glider model, cancelling weight, release lab) -->
 {% enddeeper %}

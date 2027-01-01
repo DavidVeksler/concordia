@@ -5,7 +5,7 @@ import { G0, clamp } from './core.mjs';
 import { R, OMEGA, GLIDER, requiredAccel, standingAccel, velocityTriangle, cancellation, liftCurve, levelFlight } from './glider-core.mjs';
 import { h, field, button, outputs, frame, fixed, bindState, widgetHeader } from './ui.mjs';
 
-export const EXPLORE = { viewpoint: 'glider-over-city' };
+export const EXPLORE = { viewpoint: 'pedal-glider-lake' };
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const kmh = (v) => `${fixed(v * 3.6, 0)} km/h`;
 const power = (w) => (w >= 1e6 ? `${fixed(w / 1e6, 1)} MW` : w >= 995 ? `${fixed(w / 1000, 1)} kW` : `${fixed(w, 0)} W`);

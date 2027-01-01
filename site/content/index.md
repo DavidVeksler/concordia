@@ -22,7 +22,7 @@ Each one opens the city at that spot.
 {% destinations %}
 lakeside | Walk the lakeside | Look up. The far shore is overhead. | Walk · 1 min | /explore/?mode=explore&viewpoint=look-lake-boats | sc-look-lake-boats
 roadster | Drive the Roadster | Go against the spin and you get lighter. | Drive | /explore/?mode=explore&roadster=drive | gm-roadster-cockpit
-glider | Glide under the sky | A sailplane inside a space station. | Fly | /explore/?viewpoint=glider-take-off | gm-glider-cockpit
+glider | Fly aerobatics | A 400 km/h racer inside a space station. | Fly | /explore/?viewpoint=glider-take-off | gm-glider-cockpit
 sky-ride | Ride through the sky | The elevator goes through the ceiling. | Ride | /explore/?viewpoint=artificial-sky-breakthrough | pl-sky-breakthrough
 racer | Race round the hull | A rocket, a fuel gauge, 12.9 km. | Fly | /explore/?viewpoint=racer-pit | sci-racer-closeup
 home | Come home | A family's house, every door open. | Walk | /explore/?mode=story&chapter=home | jr-home

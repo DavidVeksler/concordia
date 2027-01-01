@@ -45,7 +45,7 @@ Gravity follows the same rule as everywhere: it falls in a straight line with he
 
 ### The terrace airstrip
 
-The end wall of Tsiolkovsky has a 188 m runway on a terrace 246 m above the city. Three electric gliders park on the open apron. Walk up to a glider and press G to board.
+The end wall of Tsiolkovsky has a 188 m runway on a terrace 246 m above the city. Three Peregrines, electric aerobatic racers, park on the open apron. Walk up to one and press G to board.
 
 {% explore viewpoint="end-wall-glider-apron" %}
 

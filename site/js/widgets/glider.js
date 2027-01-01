@@ -6,7 +6,7 @@ import {
 } from './glider-core.mjs';
 import { h, field, segmented, checkbox, button, outputs, frame, fixed, bindState, widgetHeader } from './ui.mjs';
 
-export const EXPLORE = { viewpoint: 'glider-take-off' };
+export const EXPLORE = { viewpoint: 'pedal-glider-lake' };
 const STEP = 0.02; // s of simulated time per integrator step
 const SKY_M = 750;
 const spinName = (side) => (side > 0 ? 'spinward' : 'antispinward');
