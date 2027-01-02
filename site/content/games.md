@@ -149,11 +149,11 @@ The road has ten gates and three sectors, and your time and the difference to yo
 
 | Medal | Lap |
 | --- | --- |
-| Gold | 87.4 s |
-| Silver | 94.2 s |
-| Bronze | 107.0 s |
+| Gold | 87.1 s |
+| Silver | 93.9 s |
+| Bronze | 106.7 s |
 
-The pace car's own lap is 85.6 s. A lap with a reset, a wreck or a missed gate does not count.
+The pace car's own lap is 85.4 s. A lap with a reset, a wreck or a missed gate does not count.
 
 **Controller.** Left stick steers, right trigger accelerates, left trigger brakes. Hold LB for the suction fan and RB for the air jets; the left stick pitches and rolls the car in the air. A is the handbrake, B resets the car when held, Y gets you out. In the hangar, X takes the Roadster to the circuit.
 

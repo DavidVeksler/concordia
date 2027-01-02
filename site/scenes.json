@@ -15,25 +15,29 @@
     "viewpoint": "brook-spring",
     "title": "Arbor Brook: the spring",
     "blurb": "The top of the knoll in Arbor Brook, a park stream built on made ground. The spring pool sits at your feet and the park runs away along its axis toward the end wall.",
-    "shot": "sc-brook-spring"
+    "shot": "sc-brook-spring",
+    "place": "Arbor Brook"
   },
   {
     "viewpoint": "brook-stones",
     "title": "Arbor Brook: stepping stones",
     "blurb": "A shallow stretch of Arbor Brook where a line of stepping stones crosses the stream. Upstream the bank rises to the knoll.",
-    "shot": "sc-brook-stones"
+    "shot": "sc-brook-stones",
+    "partOf": "brook-spring"
   },
   {
     "viewpoint": "brook-glen",
     "title": "Arbor Brook: the glen",
     "blurb": "The glen reach of Arbor Brook, where the stream drops through small steps and pools under the canopy, with the path running alongside.",
-    "shot": "sc-brook-glen"
+    "shot": "sc-brook-glen",
+    "partOf": "brook-spring"
   },
   {
     "viewpoint": "brook-falls",
     "title": "Arbor Brook: the falls",
     "blurb": "The lower end of Arbor Brook. The stream leaves the glen over a drop of 2.4 m into a plunge pool, and the city climbs the curve of the rotor above the berm.",
-    "shot": "sc-brook-falls"
+    "shot": "sc-brook-falls",
+    "partOf": "brook-spring"
   },
   {
     "viewpoint": "rotor2-civic-street",
@@ -141,43 +145,50 @@
     "viewpoint": "icarus-flight-school",
     "title": "Icarus Hall flight school",
     "blurb": "First lessons hang from a frame over a mat. Students learn to steer by moving their weight, and the board shows how the hall turns and what they weigh in it.",
-    "shot": "sc-icarus-flight-school"
+    "shot": "sc-icarus-flight-school",
+    "partOf": "icarus-hall"
   },
   {
     "viewpoint": "icarus-glider",
     "title": "Fly a Swift in Icarus Hall",
     "blurb": "You are 2 m off the terrace in an IC-1 Swift, at 6 m/s and 0.15 g. Trade height for distance, round the hoops if you can, and land on the green.",
-    "shot": "sc-icarus-glider"
+    "shot": "sc-icarus-glider",
+    "partOf": "icarus-hall"
   },
   {
     "viewpoint": "icarus-heron",
     "title": "Fly with flapping wings in Icarus Hall",
     "blurb": "You are off the terrace under 7 m of flapping wing, at 0.15 g. Hold Space and your legs beat it into a climb; let go to glide, then land on the green and take off again.",
-    "shot": "sc-icarus-heron"
+    "shot": "sc-icarus-heron",
+    "partOf": "icarus-hall"
   },
   {
     "viewpoint": "phaethon-start",
     "title": "Phaethon Circuit: the grid",
     "blurb": "The start straight of a race circuit 1,940 m over the streets of Tsiolkovsky (Rotor 1). From here the road runs round the whole ring, against the spin.",
-    "shot": "sc-phaethon-start"
+    "shot": "sc-phaethon-start",
+    "place": "Phaethon Circuit"
   },
   {
     "viewpoint": "phaethon-paddock",
     "title": "Phaethon Circuit: the paddock",
     "blurb": "The deck beside the start straight, where you weigh 0.22 g. Pit garages open to the apron, trees stand in planters and a board gives your weight.",
-    "shot": "sc-phaethon-paddock"
+    "shot": "sc-phaethon-paddock",
+    "partOf": "phaethon-start"
   },
   {
     "viewpoint": "phaethon-loop",
     "title": "Phaethon Circuit: the loop",
     "blurb": "The loop has a radius of 45 m. A car needs 9 m/s to get over the top here, against 21 m/s on Earth.",
-    "shot": "sc-phaethon-loop"
+    "shot": "sc-phaethon-loop",
+    "partOf": "phaethon-start"
   },
   {
     "viewpoint": "phaethon-ceiling",
     "title": "Phaethon Circuit: the ceiling",
     "blurb": "At the top of its climb the road rolls right over, and the cars run with their roofs toward the city.",
-    "shot": "sc-phaethon-ceiling"
+    "shot": "sc-phaethon-ceiling",
+    "partOf": "phaethon-start"
   },
   {
     "viewpoint": "low-g-atrium",
@@ -225,25 +236,29 @@
     "viewpoint": "farm-grow-deck",
     "title": "Grow deck",
     "blurb": "A visitor gallery above a deck of the farm hall. Racks of lettuce, basil and kale stand in four stages of growth beneath LED rigs, with nutrient channels and a harvest gantry.",
-    "shot": "sc-farm-grow-deck"
+    "shot": "sc-farm-grow-deck",
+    "place": "The upper farm"
   },
   {
     "viewpoint": "farm-harvest-line",
     "title": "Harvest line",
     "blurb": "Totes arrive on a belt and pass the wash tunnel, the optical sorter and the weigher in the process wing. Most of what grows upstairs is on a city table soon after.",
-    "shot": "sc-farm-harvest-line"
+    "shot": "sc-farm-harvest-line",
+    "partOf": "farm-grow-deck"
   },
   {
     "viewpoint": "farm-packaging-dispatch",
     "title": "Packaging and dispatch",
     "blurb": "Crates of salad, trays of loaves, bottles and wrapped pallets leave the process wing on freight pods. Ordinary food, moving the way ordinary food does.",
-    "shot": "sc-farm-packaging-dispatch"
+    "shot": "sc-farm-packaging-dispatch",
+    "partOf": "farm-grow-deck"
   },
   {
     "viewpoint": "ascender-250m",
     "title": "Ascender at 250 m",
     "blurb": "Early in the climb the neighborhood is still familiar, and the horizon begins to rise around the cabin. Weight has already dropped to about 0.90 g.",
-    "shot": "sc-ascender-250m"
+    "shot": "sc-ascender-250m",
+    "partOf": "ascender-cabin"
   },
   {
     "viewpoint": "artificial-sky-breakthrough",
@@ -256,13 +271,15 @@
     "title": "Inside the ascender cabin",
     "blurb": "The panoramic cabin at 650 m, where weight is 0.74 g. Seats, rails and a glass floor gallery face the city curving up beyond the glass, with a live altitude and gravity readout.",
     "shot": "sc-ascender-cabin",
-    "vehicle": true
+    "vehicle": true,
+    "place": "The ascender"
   },
   {
     "viewpoint": "ascender-tower",
     "title": "Ascender tower from outside",
     "blurb": "Four blade trusses with bronze lattice rise past 800 m. Three tracks carry cabins up and down, with the axis far above.",
-    "shot": "sc-ascender-tower"
+    "shot": "sc-ascender-tower",
+    "partOf": "ascender-cabin"
   },
   {
     "viewpoint": "ascender-hub",
@@ -280,7 +297,8 @@
     "viewpoint": "stationary-axis",
     "title": "City turning around the viewer",
     "blurb": "Stand on the spine and the city turns around you, once every 100 seconds. The spine is the only thing that holds still.",
-    "shot": "sc-stationary-axis"
+    "shot": "sc-stationary-axis",
+    "partOf": "ascender-hub"
   },
   {
     "viewpoint": "spine-interior",
@@ -298,31 +316,36 @@
     "viewpoint": "inter-rotor-bearing",
     "title": "Where a rotor meets the spine",
     "blurb": "The still spine and the turning bulkhead never touch. Sensor arms read an encoder track across 3 m of vacuum.",
-    "shot": "sc-inter-rotor-bearing"
+    "shot": "sc-inter-rotor-bearing",
+    "partOf": "inter-rotor-gap"
   },
   {
     "viewpoint": "inter-rotor-surface",
     "title": "A bulkhead passing at 118 m/s",
     "blurb": "Hold still 30 m from a pressure bulkhead while its panels and sector numbers cross a 50 m spot of light.",
-    "shot": "sc-inter-rotor-surface"
+    "shot": "sc-inter-rotor-surface",
+    "partOf": "inter-rotor-gap"
   },
   {
     "viewpoint": "inter-rotor-rim",
     "title": "The rim of two rotors",
     "blurb": "Both rims pass the work lights of the stationary shell at 157 m/s, with 20 m of vacuum between them.",
-    "shot": "sc-inter-rotor-rim"
+    "shot": "sc-inter-rotor-rim",
+    "partOf": "inter-rotor-gap"
   },
   {
     "viewpoint": "bridge-exterior",
     "title": "Inter-rotor bridge from outside",
     "blurb": "A transit bridge joins Tsiolkovsky and Noordung (Rotors 1 and 2), 45 m above the ground. X bracing, window bands and a lenticular truss carry people over the vacuum.",
-    "shot": "sc-bridge-exterior"
+    "shot": "sc-bridge-exterior",
+    "partOf": "bridge-interior"
   },
   {
     "viewpoint": "bridge-interior",
     "title": "On the bridge deck",
     "blurb": "A promenade and a transit lane run side by side, with window bands on both sides and a shuttle on its guideway. The far pressure door marks the next rotor.",
-    "shot": "sc-bridge-interior"
+    "shot": "sc-bridge-interior",
+    "place": "Inter-rotor bridge"
   },
   {
     "viewpoint": "counter-rotating-interface",
@@ -334,14 +357,17 @@
     "viewpoint": "express-interior",
     "title": "Inside the express",
     "blurb": "A car on the spine express, with low padded walls to lean on, bronze poles, bag lockers and a destination display above the open end door.",
-    "shot": "sc-express-interior"
+    "shot": "sc-express-interior",
+    "place": "The express",
+    "vehicle": true
   },
   {
     "viewpoint": "express-exterior",
     "title": "The express on its guideway",
     "blurb": "Five cars in a row run the spine at 60 m/s on levitation bogies. The cab nose carries a destination board and running lights.",
     "shot": "sc-express-exterior",
-    "vehicle": true
+    "vehicle": true,
+    "partOf": "express-interior"
   },
   {
     "viewpoint": "aft-bay-gallery",
@@ -378,13 +404,15 @@
     "viewpoint": "momentum-ring-close",
     "title": "Momentum ring close up",
     "blurb": "Under ring 2: containment housing, motor-generator stators, bearing stacks and coolant loops, with the rim turning in the open side.",
-    "shot": "sc-momentum-ring-close"
+    "shot": "sc-momentum-ring-close",
+    "partOf": "counter-rotation-gallery"
   },
   {
     "viewpoint": "momentum-ring-tangent",
     "title": "Momentum ring running past",
     "blurb": "Standing still inside ring 4: the rim runs overhead at 5.3 m/s, its splices, magnet bands and balance weights passing through the fixed housing.",
-    "shot": "sc-momentum-ring-tangent"
+    "shot": "sc-momentum-ring-tangent",
+    "partOf": "counter-rotation-gallery"
   },
   {
     "viewpoint": "ehricke-bearing-close",
@@ -396,7 +424,8 @@
     "viewpoint": "bearing-spine-interface",
     "title": "The bearing saddle on the spine",
     "blurb": "Braced struts carry the bearing load to two saddles round the axial spine. Power, coolant and data leave along the spine gallery.",
-    "shot": "sc-bearing-spine-interface"
+    "shot": "sc-bearing-spine-interface",
+    "partOf": "ehricke-bearing-close"
   },
   {
     "viewpoint": "industrial-rotor-wide",
@@ -433,13 +462,15 @@
     "viewpoint": "shipyard-open-section",
     "title": "Open pressure section",
     "blurb": "The open crew drum of a ship under construction, showing its deck stack, capture arms, a manipulator and an inspection capsule at working range.",
-    "shot": "sc-shipyard-open-section"
+    "shot": "sc-shipyard-open-section",
+    "partOf": "zero-g-shipyard"
   },
   {
     "viewpoint": "shipyard-tank-bay",
     "title": "Tank bay",
     "blurb": "A tank on approach with its mover, held by tension lines, with crawlers and umbilicals around the cradles. The ship's propellant is built and fitted here.",
-    "shot": "sc-shipyard-tank-bay"
+    "shot": "sc-shipyard-tank-bay",
+    "partOf": "zero-g-shipyard"
   },
   {
     "viewpoint": "metro-platform-arbor",
@@ -463,13 +494,15 @@
     "viewpoint": "spaceport-concourse",
     "title": "The shuttle stop",
     "blurb": "The foot of the transfer well, 18 m below the train: a round shuttle door, a pod behind the glass and signs for the wheels, the gates and pier P1.",
-    "shot": "sc-spaceport-concourse"
+    "shot": "sc-spaceport-concourse",
+    "partOf": "spaceport-arrival"
   },
   {
     "viewpoint": "spaceport-axial-bay",
     "title": "The axis corridor",
     "blurb": "A corridor 16 m across on the station axis. Four handlines run past the two shuttle tubes, with glass on both sides between the lounge wheels.",
-    "shot": "sc-spaceport-axial-bay"
+    "shot": "sc-spaceport-axial-bay",
+    "partOf": "spaceport-arrival"
   },
   {
     "viewpoint": "passenger-terminal",
@@ -481,7 +514,8 @@
     "viewpoint": "spaceport-gate",
     "title": "Gate A03",
     "blurb": "Gate A03 in the gate hall: travellers waiting in zero g beside the round neck that runs 31 m out to the docked coach. Coach berths A01 to A04 sit at the points of a cross.",
-    "shot": "sc-spaceport-gate"
+    "shot": "sc-spaceport-gate",
+    "partOf": "passenger-terminal"
   },
   {
     "viewpoint": "spaceport-pier",
@@ -629,7 +663,8 @@
     "viewpoint": "hauler-stern",
     "title": "Bag hauler from astern",
     "blurb": "The seven Hall thrusters and propellant tanks at the back of the hauler, with the station beyond. The hauler burns about 120 t of propellant per 30,000 t haul.",
-    "shot": "sc-hauler-stern"
+    "shot": "sc-hauler-stern",
+    "partOf": "hauler-tow"
   },
   {
     "viewpoint": "compute-cluster",
@@ -647,19 +682,22 @@
     "viewpoint": "compute-pods",
     "title": "Inside a cluster",
     "blurb": "The frame of one cluster from about 115 m: 25 MW pods in regolith shields, red supply and blue return coolant pipes, and the yellow rail the robots ride.",
-    "shot": "dc-pods"
+    "shot": "dc-pods",
+    "partOf": "compute-cluster"
   },
   {
     "viewpoint": "compute-rail-robot",
     "title": "A rail robot",
     "blurb": "A 6 m robot stopped at an inspection point on a cluster truss. Fourteen ride each platform's spine, trusses and radiator wings, isolating and patching punctured panels.",
-    "shot": "dc-rail-robot"
+    "shot": "dc-rail-robot",
+    "partOf": "compute-cluster"
   },
   {
     "viewpoint": "compute-optical-terminal",
     "title": "A platform's laser terminal",
     "blurb": "The gimballed telescope at the aft end of a platform's spine, holding a laser link to the next platform in the raft.",
-    "shot": "dc-terminal"
+    "shot": "dc-terminal",
+    "partOf": "compute-cluster"
   },
   {
     "viewpoint": "compute-cargo-tug",
@@ -672,13 +710,15 @@
     "viewpoint": "compute-pod-cutaway",
     "title": "Inside a pod",
     "blurb": "Pod 2-04 drawn cut open: the regolith shield, the enclosure, power and optical units, coolant manifolds and 208 cartridges, two of them drawn out.",
-    "shot": "dc-cutaway"
+    "shot": "dc-cutaway",
+    "partOf": "compute-cluster"
   },
   {
     "viewpoint": "compute-panel-repair",
     "title": "A panel repair",
     "blurb": "A rail robot patches a punctured radiator panel. The valve above it is closed; the other 39 panels of the cluster carry on.",
-    "shot": "dc-panel-repair"
+    "shot": "dc-panel-repair",
+    "partOf": "compute-cluster"
   },
   {
     "viewpoint": "compute-downlink-front",
@@ -690,13 +730,15 @@
     "viewpoint": "aft-end-far",
     "title": "Aft works from 25 km",
     "blurb": "The aft face from far off: ribbed, red rim lights, a central tower, four landing masts with marker lights and two reactor masts.",
-    "shot": "sc-aft-end-far"
+    "shot": "sc-aft-end-far",
+    "partOf": "aft-power-landing"
   },
   {
     "viewpoint": "aft-power-landing",
     "title": "Power landing",
     "blurb": "Four HVDC landing masts take the power tethers from the solar farm, 7 km aft. The station's electricity arrives here.",
-    "shot": "sc-aft-power-landing"
+    "shot": "sc-aft-power-landing",
+    "place": "The aft end"
   },
   {
     "viewpoint": "aft-reactor-mast",
@@ -708,13 +750,15 @@
     "viewpoint": "aft-observatory-exterior",
     "title": "Aft observatory",
     "blurb": "A pressure sphere on the aft tower's rim, reached by a tube from the service bay. Outside, the iris, the tower and the stars.",
-    "shot": "sc-aft-observatory-exterior"
+    "shot": "sc-aft-observatory-exterior",
+    "partOf": "aft-observatory-interior"
   },
   {
     "viewpoint": "aft-observatory-interior",
     "title": "Inside the observatory",
     "blurb": "Looking aft through the pole window, past the grab pole and the cocoons, into the dark.",
-    "shot": "sc-aft-observatory-interior"
+    "shot": "sc-aft-observatory-interior",
+    "place": "Aft observatory"
   },
   {
     "viewpoint": "post-launch-home",
@@ -732,7 +776,8 @@
     "viewpoint": "tower-core-sunset",
     "title": "The tower core at sunset",
     "blurb": "The core of Tsiolkovsky from 160 m up at 17:18, facing the end wall where its sun goes down. Clouds drift between the megaframe piers, and the low light catches every tower from the side.",
-    "shot": "sc-tower-core-sunset"
+    "shot": "sc-tower-core-sunset",
+    "place": "The tower core"
   },
   {
     "viewpoint": "tower-core-twilight",
@@ -798,7 +843,8 @@
     "viewpoint": "look-lake-boats",
     "title": "A lake and its sails in Noordung",
     "blurb": "A large lake in the park belt of Noordung seen from the lawn at its shore. Sailboats and a ferry cross it, the ring road runs over a causeway, and the city climbs the curve of the ring behind.",
-    "shot": "sc-look-lake-boats"
+    "shot": "sc-look-lake-boats",
+    "partOf": "south-shore-beach"
   },
   {
     "viewpoint": "south-shore-beach",
@@ -823,7 +869,8 @@
     "viewpoint": "look-tower-core",
     "title": "The formed towers of Tsiolkovsky",
     "blurb": "The core of Tsiolkovsky from 160 m up: glass slabs, twin towers with a skybridge, tapered stone towers and lantern blocks, with the park belt and two lakes opening behind them.",
-    "shot": "sc-look-tower-core"
+    "shot": "sc-look-tower-core",
+    "partOf": "tower-core-sunset"
   },
   {
     "viewpoint": "street-park-cycle-lane",
@@ -949,12 +996,14 @@
     "viewpoint": "street-core-noon",
     "title": "Tower core at noon",
     "blurb": "On foot in the Tsiolkovsky core at noon: shops at street level, towers above them on both sides and a long walk ahead.",
-    "shot": "sc-street-core-noon"
+    "shot": "sc-street-core-noon",
+    "place": "Tower core street"
   },
   {
     "viewpoint": "street-core-night",
     "title": "Tower core at night",
     "blurb": "The Tsiolkovsky core at nine in the evening, with windows lit up the towers and people still out.",
-    "shot": "sc-street-core-night"
+    "shot": "sc-street-core-night",
+    "partOf": "street-core-noon"
   }
 ]
