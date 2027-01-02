@@ -3134,6 +3134,16 @@
       "name": "Skyhook: Wide View"
     }
   ],
+  "viewpointAliases": {
+    "spaceport-terminus": "spaceport-arrival",
+    "spaceport-rim-street-a": "spaceport-rim-street",
+    "spaceport-gate-hall": "passenger-terminal",
+    "megaframe-plate-district": "end-wall-upper-terrace",
+    "metro-beam-625": "ascender-cabin",
+    "shuttle-bay-2-interior": "shuttle-bay-interior",
+    "shuttle-bay-3-interior": "shuttle-bay-interior",
+    "aft-thruster-ring": "aft-power-landing"
+  },
   "chapters": [
     {
       "index": 0,
